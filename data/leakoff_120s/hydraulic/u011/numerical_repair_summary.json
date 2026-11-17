@@ -1,0 +1,151 @@
+{
+  "method": "area_floor_continuation",
+  "job": {
+    "case_id": "u011",
+    "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u011",
+    "checkpoint_file": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u011\\accepted_history\\full_state_00060.000.dill",
+    "checkpoint_time_s": 60.0,
+    "checkpoint_sha256": "c2454da6e72919a4e8e9abd64bb1df1a59c114835477d15f0d2a8255d6296cd5",
+    "checkpoint_state_key": [
+      60.0,
+      "3be2b7b679c2144f03300097cf3d060cc586be8db1e939c863c6c28bf85ae2e8",
+      "cdfdd3a9541f914e63256f958cf7b7e82e4d60fdddcbc479466da998112c08fa"
+    ],
+    "source_config": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u011\\config.json",
+    "source_config_sha256": "f61527c6e8047c681b7ae36f699c1d74dce122bd4d5e8963eef151499975eb45",
+    "rate_m3_s": 0.025,
+    "target_s": 120.0,
+    "max_dt_s": 0.5,
+    "injection_depth_m": 11.0,
+    "output": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\batch_v2\\r\\u011",
+    "physical_configuration_unchanged": true,
+    "passed": true,
+    "audit_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\batch_v2\\planning_jobs\\checkpoint_audits\\u011\\c00\\checkpoint_selection.json",
+    "audit_sha256": "7a33987961128f459313f046a05fa2a1e9e98408bbde228b68a2f5ff287ab9b5",
+    "method": "area_floor_continuation",
+    "mode": "continuation",
+    "config": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u011\\config.json",
+    "config_sha256": "f61527c6e8047c681b7ae36f699c1d74dce122bd4d5e8963eef151499975eb45",
+    "snapshot_times_s": [
+      3.0,
+      10.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0
+    ],
+    "selected_config_evidence": {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u011\\config.json",
+      "sha256": "f61527c6e8047c681b7ae36f699c1d74dce122bd4d5e8963eef151499975eb45",
+      "geology_sources": [
+        {
+          "field": "geometry_file",
+          "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\section_geometry.npz",
+          "sha256": "a9f159be0f5f0f4ed45f895002633ae89cdbee4b44a3fda612fe58ac56ad2102"
+        },
+        {
+          "field": "properties_file",
+          "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\production_properties.json",
+          "sha256": "b76a55de794069264f9bfb21f384272b38fdf4fcbb09d624395234cb72e2e163"
+        },
+        {
+          "field": "parent_file",
+          "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\random_field_parent.npz",
+          "sha256": "a7d515a036d8a3f38f402483e1daa5fc7e771df51b6c06f6e81677017ad05511"
+        },
+        {
+          "field": "field_file",
+          "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\B106_stress_heterogeneous.npz",
+          "sha256": "a209865af45248ddd1c0feb1b5caf706986a4647ffbf772ca2b83f60a98a36f2"
+        },
+        {
+          "field": "carter_layer_file",
+          "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\layer_carter.csv",
+          "sha256": "1dee28ec8fab66b4af0f0384d11e7b29961d927309e115bb63aa90fb524ef694"
+        }
+      ]
+    },
+    "original_config": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\formal134_run_20261112\\inputs\\u011.json",
+    "original_config_sha256": "6bc129fc88b44326576bca45cfea01159234dd06057d1da868f41c3a54a90abe",
+    "source_configuration_changes": [],
+    "caller_terminal_gate_passed": true,
+    "physical_state_accepted": false,
+    "source_fingerprints": [
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\code\\run_hydraulic.py",
+        "sha256": "049734722e745019b657cc7f4056241232490e2b1fabd928526d661762c40213"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\formal134_run_20261112\\inputs\\u011.json",
+        "sha256": "6bc129fc88b44326576bca45cfea01159234dd06057d1da868f41c3a54a90abe"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\B106_stress_heterogeneous.npz",
+        "sha256": "a209865af45248ddd1c0feb1b5caf706986a4647ffbf772ca2b83f60a98a36f2"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\production_properties.json",
+        "sha256": "b76a55de794069264f9bfb21f384272b38fdf4fcbb09d624395234cb72e2e163"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\random_field_parent.npz",
+        "sha256": "a7d515a036d8a3f38f402483e1daa5fc7e771df51b6c06f6e81677017ad05511"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\section_geometry.npz",
+        "sha256": "a9f159be0f5f0f4ed45f895002633ae89cdbee4b44a3fda612fe58ac56ad2102"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\layer_carter.csv",
+        "sha256": "1dee28ec8fab66b4af0f0384d11e7b29961d927309e115bb63aa90fb524ef694"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u011\\accepted_history\\full_state_00060.000.dill",
+        "sha256": "c2454da6e72919a4e8e9abd64bb1df1a59c114835477d15f0d2a8255d6296cd5"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u011\\accepted_history\\index.json",
+        "sha256": "a5e3f22fa0a69e646cc0ee15a8fbff52362188f200970aef1f78dd40626d9e1a"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u011\\accepted_history\\t0060.00000000_3be2b7b679.npz",
+        "sha256": "edbd7eadcada0e78bb8d7fa32d05384ebd72eb55a33dc4567606950ebf7e8d8b"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u011\\config.json",
+        "sha256": "f61527c6e8047c681b7ae36f699c1d74dce122bd4d5e8963eef151499975eb45"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u011\\numerical_evidence\\accepted_supply_guard\\accepted_supply.jsonl",
+        "sha256": "028ca843284c72a3b4e646557ebf6282b24b6fdd8268500351b52fd8c6c67f53"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u011\\summary.json",
+        "sha256": "524a3b8e546b1f5b048e03a0148ef8d2b6d429050057b5b0c546e67573dfbdf8"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\batch_v2\\planning_jobs\\checkpoint_audits\\u011\\c00\\checkpoint_selection.json",
+        "sha256": "7a33987961128f459313f046a05fa2a1e9e98408bbde228b68a2f5ff287ab9b5"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\recovery134\\checkpoint_select.py",
+        "sha256": "102ee2b48cf391a526dde674c0502714e30ee930d07bba868ba63dead4234a58"
+      }
+    ],
+    "execution_root": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\batch_v2",
+    "manifest_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\manifest_batch_v2.json",
+    "manifest_sha256": "96045aa97e521e43f8176263b0cc72433995bb12c41e7a9603850f04ab10005b",
+    "planning_job_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\batch_v2\\planning_jobs\\u011.json",
+    "planning_job_sha256": "f437b2518805c9cc692c80bd4a4351bd29fe443170eb5fef3023fca7fe193a4b"
+  },
+  "manifest_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\manifest_batch_v2.json",
+  "manifest_sha256": "96045aa97e521e43f8176263b0cc72433995bb12c41e7a9603850f04ab10005b",
+  "scientific_fork_source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\source_copy.json",
+  "physical_wc_m": 1e-08,
+  "effective_partial_floor": "wc * old FillF, same-footprint only",
+  "nonlinear_tolerance_changed": false,
+  "release_criterion_changed": false,
+  "front_geometry_changed": false,
+  "minimum_context_cleared": true,
+  "failure_reuse_count": 0
+}

@@ -1,0 +1,38 @@
+{
+  "numerical_variant": "native_implicit_v11_deep_retry24_factor08",
+  "installed": false,
+  "observed_advance_calls": 197,
+  "actual_child_controls_observed": true,
+  "first_call": {
+    "before": {
+      "maxReattempts": 8,
+      "reAttemptFactor": 0.8
+    },
+    "actual_maxReattempts": 24,
+    "actual_reAttemptFactor": 0.8,
+    "old_time_s": 30.0,
+    "proposed_dt_s": 0.5
+  },
+  "last_call": {
+    "before": {
+      "maxReattempts": 24,
+      "reAttemptFactor": 0.8
+    },
+    "actual_maxReattempts": 24,
+    "actual_reAttemptFactor": 0.8,
+    "old_time_s": 119.61079239806487,
+    "proposed_dt_s": 0.3892076019351265
+  },
+  "original_advance_time_step": {
+    "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\controller.py",
+    "sha256": "e967bfe307dde475f0d118b06299def82c488eca87540b9bc967a7fac26542dd",
+    "method": "Controller.advance_time_step"
+  },
+  "original_method_called_unchanged": true,
+  "PDE_function_changed": false,
+  "guard_changed": false,
+  "scheduler_changed": false,
+  "pressure_or_width_tolerance_changed": false,
+  "stock_rollback_counters_changed": false,
+  "note": "Only public maxReattempts=24 and reAttemptFactor=0.8 are set immediately before native Controller.advance_time_step. A candidate numerical retry policy, not validated physics."
+}

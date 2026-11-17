@@ -1,0 +1,46 @@
+{
+  "job": {
+    "case_id": "u004",
+    "config": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\inputs\\u004.json",
+    "config_sha256": "b1efdc49322ffe2c737a0caa9053f9056139bc64463c92970a94fa78d2938a16",
+    "source_config": "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/formal134_run_20261112/inputs/u004.json",
+    "source_config_sha256": "b1efdc49322ffe2c737a0caa9053f9056139bc64463c92970a94fa78d2938a16",
+    "output": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u004",
+    "fresh_seed_run": true,
+    "target_s": 120,
+    "rate_m3_s": 0.025,
+    "max_dt_s": 0.5,
+    "source_changes": [],
+    "geology_sources": [
+      {
+        "field": "geometry_file",
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\section_geometry.npz",
+        "sha256": "a9f159be0f5f0f4ed45f895002633ae89cdbee4b44a3fda612fe58ac56ad2102"
+      },
+      {
+        "field": "properties_file",
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\production_properties.json",
+        "sha256": "b76a55de794069264f9bfb21f384272b38fdf4fcbb09d624395234cb72e2e163"
+      },
+      {
+        "field": "parent_file",
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\random_field_parent.npz",
+        "sha256": "a7d515a036d8a3f38f402483e1daa5fc7e771df51b6c06f6e81677017ad05511"
+      },
+      {
+        "field": "field_file",
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\B106_stress_heterogeneous.npz",
+        "sha256": "a209865af45248ddd1c0feb1b5caf706986a4647ffbf772ca2b83f60a98a36f2"
+      },
+      {
+        "field": "carter_layer_file",
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\layer_carter.csv",
+        "sha256": "1dee28ec8fab66b4af0f0384d11e7b29961d927309e115bb63aa90fb524ef694"
+      }
+    ]
+  },
+  "manifest": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\implementation_manifest.json",
+  "manifest_sha256": "bc4b97f7db960813e93ffd35fdfbf3e239553ce8f696038cb8200e55d093363d",
+  "fresh_seed_run": true,
+  "original_case_output_unchanged": true
+}

@@ -1,0 +1,114 @@
+{
+  "recorded_local": "2026-11-12T05:58:39.792209+08:00",
+  "record_note": "Launch-time source copies before material initialization and PDE run.",
+  "solver_commit": "1d405d09cf41c59bb652df7f35ec2f5d276bc9c5",
+  "python": "3.11.13",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.1",
+    "numba": "0.65.1",
+    "cupy": "13.6.0"
+  },
+  "threads": {
+    "NUMBA_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "config_source": {
+    "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\formal134_run_20261112\\inputs\\u081.json",
+    "sha256": "cb338ac11c0f304eadf149cbe2e6366d7e223ba954c7a2aa7c7cb1a8714ef330"
+  },
+  "code_files": [
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\run.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\run.py",
+      "sha256": "d995f0c4ca96dd01ca1c64de01008d175b8062c425eaa7de9277bf90d816990f"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\bootstrap.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\bootstrap.py",
+      "sha256": "560d1a779e07043d54e01221cd09e84d19a94a20abc0fbcbb23cd2c1fd6e7ed4"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\mesh_config.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\mesh_config.py",
+      "sha256": "16babc0996ec5fed0f483e05529236b4efad21c1e8c00958669648762a20aebe"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\solver_compat.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\solver_compat.py",
+      "sha256": "fc44edd3c494c041f84c1e20dce05b8131d9d02f289a118d3d39d574a10929e7"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\geology.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\geology.py",
+      "sha256": "7bd16c9aae704c9e7146e9131d6321baa068e6f391f29d14c847ae3de900e7a0"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\mapped_geology.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\mapped_geology.py",
+      "sha256": "cae92d07d66d09752781381d63fcfeda5d85708ea51fc6d202b6179868e7d7a7"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\geology_factory.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\geology_factory.py",
+      "sha256": "311c922b6b1a4b60a6fa0e8cbda2240b7008da21470a1baa4fec5aeef7461c63"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\tabulated_geology.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\tabulated_geology.py",
+      "sha256": "29372c466aa1f60fbc11b8a2b13bd4e6f8053f49fb8fad143dba285cb0be133e"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\front_state_consistency.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\front_state_consistency.py",
+      "sha256": "31672559ee0f972d6802fce84b63e905f9c12df160358c3cee9260a631a71683"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\cellwise_material_adapter.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\cellwise_material_adapter.py",
+      "sha256": "ed4ecc155b0cb02b3cc77a4364ff6a8ab2ac60d7a4ff1542ea6a460af30d0c9a"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\output_history.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\output_history.py",
+      "sha256": "7d64b173eb675b99435dc1708a69f91bf60bcfae354dbdc574e4eaed4768f7f8"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\scheduled_time_steps.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\scheduled_time_steps.py",
+      "sha256": "17cf2b9f5a31d38ab9c2e12722b2c4fa4aeb7aa38082080a075ff581a97f41f8"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\validate_results.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\validate_results.py",
+      "sha256": "e4f75b7a3b183587db7e2b0592829042d7a4c817afa52e6072770374bdcbfa77"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\ehl_operator_cache.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\ehl_operator_cache.py",
+      "sha256": "e60a5dce1960c54a5e2d86f50ae57fa933e8b9d3cf386b8a2428d1a4cf826a46"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\gpu_elasticity.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\gpu_elasticity.py",
+      "sha256": "7a0807fbdb704c1205ebb4b7ad653924caa7bb0d6e335a0f6bb7f9c2f94e60bf"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\b106_geology.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\b106_geology.py",
+      "sha256": "6cf8bfb0adabeff5778c3e2e80f874d4a070539ed90e12cd0dc9abbda5f33aa9"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\b106_extended_geology.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\b106_extended_geology.py",
+      "sha256": "61a00d4107ce5642efc5b33a86d9fd6d996982c103983ac892304ba577312bb9"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\active_index_cache.py",
+      "snapshot_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\fresh_support\\u081\\source_snapshot\\active_index_cache.py",
+      "sha256": "8cf2c0bd736ba914997bf4398f51478b411a071e6bd2750489ce5d3fb52cc5c7"
+    }
+  ]
+}

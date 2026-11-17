@@ -1,0 +1,12 @@
+﻿方法,说明,位置数
+area_floor_continuation,部分裂尖面积口径修正，检查点续算并含前缘暂缓,20
+recovery_front_pause,前缘暂缓检查点恢复,56
+fresh_front_pause,从种子计算，前缘暂缓,40
+pilot_front_pause,前缘暂缓恢复试例,1
+same_operator_linear_fallback_nonlinear20_area_floor_continuation,同算子线性后备，单次非线性迭代上限20（原140），含前缘暂缓,4
+native6_front_pause_area_floor_continuation,原生前缘迭代耗尽后同轮廓重解，含部分裂尖面积口径修正,2
+original,原方法,2
+domain_extended_area_floor_fresh,数值域下扩（同网格间距与原材料），从种子计算并含前缘暂缓,5
+shared_edge_terminal_boundary_limited_continuation,共享边异常同轮廓重解及最后0.5秒内数值域边界暂停，含部分裂尖面积口径修正,1
+shared_edge_front_pause_area_floor_continuation,共享边多根几何异常后同轮廓重解，含前缘暂缓与部分裂尖面积口径修正,1
+boundary_limited_area_floor_continuation,计算域受限近似：域边界暂停前缘，检查点续算,2

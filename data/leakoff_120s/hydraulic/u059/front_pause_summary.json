@@ -1,0 +1,37 @@
+{
+  "recovery_call_count": 4,
+  "recovered_internal_candidate_count": 4,
+  "accepted_recovery_steps": 2,
+  "accepted_recovery_time_s": 1.0,
+  "accepted_tail_time_s": 29.999999999999986,
+  "recovery_fraction_of_accepted_tail_time": 0.03333333333333335,
+  "accepted_state_keys": [
+    [
+      117.9,
+      "5c6c0c28b202ebee307ba54fa1c987611600374fb3f3d893e13c57618eb3d25a",
+      "b7fc9ed1b70b99b37e295651712a33395b44d506a206101d7e06239079d9d5dc"
+    ],
+    [
+      118.4,
+      "b4df7ac718eae8c4eb5d9deace869b57e8a3ba1d0a715d90225291e716beb247",
+      "ed7e55f02ea51dc50d36cef4501045a5a7ccc98b63c94825d0d54f36e38b384f"
+    ]
+  ],
+  "approximation": "Front temporarily held only when original extended solve returns status5; native same-footprint equations re-solved. Not original propagation convergence.",
+  "calls_are_not_accepted_step_counts": true,
+  "pressure_clipped": false,
+  "outer_guards_and_supply_certificate_retained": true,
+  "checkpoint_time_s": 90.0,
+  "new_segment": {
+    "checkpoint_time_s": 90.0,
+    "accepted_recovery_steps": 2,
+    "accepted_recovery_time_s": 1.0,
+    "accepted_tail_time_s": 29.999999999999986,
+    "recovery_fraction_of_accepted_tail_time": 0.03333333333333335
+  },
+  "selected_recovery_start_s": 90.0,
+  "inherited_prefix_known": true,
+  "approximation_scope": "Cumulative selected recovery interval; inherited prefix filtered by accepted state_key",
+  "inherited_segments": [],
+  "inherited_accepted_state_keys": []
+}

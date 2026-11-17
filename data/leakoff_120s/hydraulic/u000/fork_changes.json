@@ -1,0 +1,50 @@
+{
+  "PDE_calls": 0,
+  "scientific_candidate_not_validated": true,
+  "original_running_sources_modified": false,
+  "outer_threshold_sites": 4,
+  "inner_threshold_sites": {
+    "comparisons": 8,
+    "assignments": 8
+  },
+  "context": "same-footprint only, old EltTip+FillF; other contexts use original scalar value at each cell",
+  "new_ehl_source_sha256": "1995d58db8a6178196c7925dcae719e3c7321e479ea49b400253475b84bba0d9",
+  "changes": [
+    {
+      "file": "numerics_v15/repairs.py",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\numerics_v15\\repairs.py",
+      "source_sha256": "287361337c989d6cc28ea5f962f2c8adcf81d050d1828664eeabde62bf3b6174",
+      "fork_sha256": "3d07d46db24dd5176a37425c7119796ba93c42869dd835e281f331f1e8e38927"
+    },
+    {
+      "file": "numerics_v15/upstream_v11/base_repairs.py",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\numerics_v15\\upstream_v11\\base_repairs.py",
+      "source_sha256": "3020165acae7efd7beb1e0fc86a52b4a85ee6bf2ece32f8349b20ca2003bc290",
+      "fork_sha256": "66a6e7650a7793c1410ea202e850a81f4186a8099a2ccb5616ffa8890c64ecfe"
+    },
+    {
+      "file": "partial_tip_minimum.py",
+      "source": null,
+      "source_sha256": null,
+      "fork_sha256": "c1ebfd1fc32c41659deea16625503d8c7335dd25add87876e9469229ed3e07f8"
+    },
+    {
+      "file": "single_fracture/active_index_cache.py",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\active_index_cache.py",
+      "source_sha256": "8cf2c0bd736ba914997bf4398f51478b411a071e6bd2750489ce5d3fb52cc5c7",
+      "fork_sha256": "1e8e71ec6db191ee28701d153914bac3b727ffd5472ad83e5a961aead0ffa34b"
+    },
+    {
+      "file": "single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/systems/make_sys_back_subst_EHL.py",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\make_sys_back_subst_EHL.py",
+      "source_sha256": "60b55fd89081d75396760e1ebcbd7890edab8271a23dbacfe1dcaa8c064f58d1",
+      "fork_sha256": "2969e6e2e732493e6d451f1dfea2846e58d12f2b1056f241b9452de892188b1b"
+    },
+    {
+      "file": "single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/systems/sol_sys_EHL.py",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\sol_sys_EHL.py",
+      "source_sha256": "99231a0ccbdc7ee186e50caeea9df4af75a953e760466bad51f6cc53e7d0b259",
+      "fork_sha256": "1995d58db8a6178196c7925dcae719e3c7321e479ea49b400253475b84bba0d9"
+    }
+  ]
+}

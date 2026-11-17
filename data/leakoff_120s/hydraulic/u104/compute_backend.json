@@ -1,0 +1,36 @@
+{
+  "name": "cpu_cached",
+  "setup_wall_s": 0.06559280000510626,
+  "gpu_elasticity": null,
+  "ehl_operator_cache": {
+    "schema_version": 1,
+    "hook": "pyfrac.systems.sol_sys_EHL.EHL_sys_obj",
+    "counts": {
+      "operator_instances": 4481,
+      "cache_builds": 25234,
+      "cached_matvecs": 463530
+    },
+    "scope": "Cache nine original CSC blocks once per nonlinear system update; FP64 and original arithmetic order. Original elasticity, tip correction, ILU, BiCGSTAB, Anderson and front/contact logic retained.",
+    "supported": "Newtonian laminar sparse pressure-substitution deltaP EHL operator without boundary effects; injection-line and monolithic constructors are not replaced.",
+    "fallback": "Unsupported operator/vector inputs use the original _matvec and are counted.",
+    "installed": true
+  },
+  "active_index_cache": {
+    "schema_version": 1,
+    "installed": true,
+    "hook": "pyfrac.systems.sol_sys_EHL.sol_sys_EHL: corr_nei construction only",
+    "source_sha256": "99231a0ccbdc7ee186e50caeea9df4af75a953e760466bad51f6cc53e7d0b259",
+    "ast_change": "Exactly one corr_nei allocation plus four-np.where loop replaced by one helper call; all other AST nodes retained.",
+    "algorithm": "mesh-sized global-to-local integer map rebuilt every call",
+    "ghost_column": "len(EltCrack_k), exactly matching stock implementation",
+    "duplicate_id_policy": "first local occurrence, matching np.where(...)[0][0]",
+    "counts": {
+      "calls": 4481,
+      "max_active_cells": 3768,
+      "lookup_allocations": 1,
+      "mapping_rebuilds": 4481
+    },
+    "lookup_bytes": 233288
+  },
+  "cleanup_errors": []
+}

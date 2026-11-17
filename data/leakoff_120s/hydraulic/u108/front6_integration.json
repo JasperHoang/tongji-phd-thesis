@@ -1,0 +1,399 @@
+{
+  "launch": {
+    "case_id": "u108",
+    "job_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\f108\\jobs\\u108.json",
+    "job_sha256": "79f3a0fbe9f437d6e6992e09a2fad629f5587a47e43c3c9ca38d4838bef490c0",
+    "utc": "2026-11-12T07:00:27.317885+00:00",
+    "external_gate": {
+      "passed": true,
+      "case_id": "u108",
+      "job_sha256": "79f3a0fbe9f437d6e6992e09a2fad629f5587a47e43c3c9ca38d4838bef490c0",
+      "checked_utc": "2026-11-12T07:00:27.317885+00:00",
+      "role": "worker",
+      "prior_exit_sha256": "b0be7091113575d88bd25354e47c9cb76e3d3194e876ffe1d8c43dda80defeb1",
+      "fixed_finite_queue": true,
+      "all_32_launched": true,
+      "pending": 0,
+      "batch_state": {
+        "local": "2026-11-12T15:00:23.184226+08:00",
+        "active_slots": 3,
+        "pending": 0,
+        "capacity": 24,
+        "available_GiB": 64.5180549621582
+      },
+      "science_positions_including_trial": 8,
+      "same_case_processes_excluded": [
+        64196,
+        66088
+      ],
+      "python_process_census": [
+        {
+          "pid": 4788,
+          "ppid": 10764,
+          "create_time": 1794465653.21143,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\nonlinear_budget_u060_preparation_20261112\\run_trial.py",
+            "--execute-trial",
+            "--job",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n60\\jobs\\u060.json",
+            "--job-sha",
+            "4d38d6b6f50821924b197229d039d0763ff87829d22be207c5be0014985d231c",
+            "--root-gate",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\root_runtime_control_1345\\gate_n60.py",
+            "--root-gate-sha",
+            "2883ab9f5a0711d8faad6d55df7db2b8c7fa5ec50f00f8a87b2241461a272d93"
+          ]
+        },
+        {
+          "pid": 10764,
+          "ppid": 11224,
+          "create_time": 1794465652.8414059,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/nonlinear_budget_u060_preparation_20261112/manage_trial.py",
+            "--launch",
+            "--job",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/domain_extension_recovery_20261112/n60/jobs/u060.json",
+            "--job-sha",
+            "4d38d6b6f50821924b197229d039d0763ff87829d22be207c5be0014985d231c",
+            "--root-gate",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/root_runtime_control_1345/gate_n60.py",
+            "--root-gate-sha",
+            "2883ab9f5a0711d8faad6d55df7db2b8c7fa5ec50f00f8a87b2241461a272d93"
+          ]
+        },
+        {
+          "pid": 14356,
+          "ppid": 66804,
+          "create_time": 1794461352.5477016,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\case_entry_batch.py",
+            "--job",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\batch_v2\\jobs\\u111.json",
+            "--job-sha",
+            "8a46c58435031303f34381ecc3066ddbab78223dae09d055ddca5cd604249a49"
+          ]
+        },
+        {
+          "pid": 20832,
+          "ppid": 57148,
+          "create_time": 1794466433.7202399,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\nonlinear_budget_followups_preparation_20261112\\u109\\run_trial.py",
+            "--execute-trial",
+            "--job",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n109\\jobs\\u109.json",
+            "--job-sha",
+            "e2630fcd70e558632331f49d7836e3868d97b3ab2f23fb93de60a78ee678c060",
+            "--root-gate",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\root_runtime_control_1345\\gate_followups.py",
+            "--root-gate-sha",
+            "85156648020494fe8fa0b84884925ae394bcac67b92af4dba7322313f6edba93"
+          ]
+        },
+        {
+          "pid": 24964,
+          "ppid": 2828,
+          "create_time": 1794466409.6411464,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/nonlinear_budget_followups_preparation_20261112/u027/manage_trial.py",
+            "--launch",
+            "--job",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/domain_extension_recovery_20261112/n27/jobs/u027.json",
+            "--job-sha",
+            "58f4ee0929b8b8b0164718056fd1c1f2e5be9283588289e5f15a87695fd16592",
+            "--root-gate",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/root_runtime_control_1345/gate_followups.py",
+            "--root-gate-sha",
+            "85156648020494fe8fa0b84884925ae394bcac67b92af4dba7322313f6edba93"
+          ]
+        },
+        {
+          "pid": 34644,
+          "ppid": 27456,
+          "create_time": 1794465163.8701131,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/gallery_registry_v7/publish_gallery.py",
+            "--watch",
+            "--publish-current"
+          ]
+        },
+        {
+          "pid": 40748,
+          "ppid": 67840,
+          "create_time": 1794466450.7222488,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\nonlinear_budget_followups_preparation_20261112\\u106\\run_trial.py",
+            "--execute-trial",
+            "--job",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106\\jobs\\u106.json",
+            "--job-sha",
+            "36b54d157e963df75e28543e42ec9e86a9680f3fd91d796707d3f4c052dcf005",
+            "--root-gate",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\root_runtime_control_1345\\gate_followups.py",
+            "--root-gate-sha",
+            "85156648020494fe8fa0b84884925ae394bcac67b92af4dba7322313f6edba93"
+          ]
+        },
+        {
+          "pid": 52544,
+          "ppid": 66804,
+          "create_time": 1794459035.3439777,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\case_entry_batch.py",
+            "--job",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\batch_v2\\jobs\\u094.json",
+            "--job-sha",
+            "27a09510d7f06739dff75f8656b6141fd3fb4931cf09d991ffa9252a1d95a71c"
+          ]
+        },
+        {
+          "pid": 53416,
+          "ppid": 2872,
+          "create_time": 1794465184.3336215,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/downstream_registry_v6/code/run_downstream_study.py",
+            "--wait-for-hydraulics"
+          ]
+        },
+        {
+          "pid": 54948,
+          "ppid": 66804,
+          "create_time": 1794459035.3451312,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\case_entry_batch.py",
+            "--job",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\batch_v2\\jobs\\u097.json",
+            "--job-sha",
+            "77612eb62044ac18fa17ab05c1ca1ecc1d3d03420c7786d13c00d7d11dfa92e4"
+          ]
+        },
+        {
+          "pid": 56328,
+          "ppid": 24964,
+          "create_time": 1794466409.9610295,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\nonlinear_budget_followups_preparation_20261112\\u027\\run_trial.py",
+            "--execute-trial",
+            "--job",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n27\\jobs\\u027.json",
+            "--job-sha",
+            "58f4ee0929b8b8b0164718056fd1c1f2e5be9283588289e5f15a87695fd16592",
+            "--root-gate",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\root_runtime_control_1345\\gate_followups.py",
+            "--root-gate-sha",
+            "85156648020494fe8fa0b84884925ae394bcac67b92af4dba7322313f6edba93"
+          ]
+        },
+        {
+          "pid": 57148,
+          "ppid": 23824,
+          "create_time": 1794466433.360242,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/nonlinear_budget_followups_preparation_20261112/u109/manage_trial.py",
+            "--launch",
+            "--job",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/domain_extension_recovery_20261112/n109/jobs/u109.json",
+            "--job-sha",
+            "e2630fcd70e558632331f49d7836e3868d97b3ab2f23fb93de60a78ee678c060",
+            "--root-gate",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/root_runtime_control_1345/gate_followups.py",
+            "--root-gate-sha",
+            "85156648020494fe8fa0b84884925ae394bcac67b92af4dba7322313f6edba93"
+          ]
+        },
+        {
+          "pid": 60816,
+          "ppid": 69776,
+          "create_time": 1794424769.389108,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\formal134_run_20261112\\gallery_tools\\publish_gallery.py",
+            "--watch"
+          ]
+        },
+        {
+          "pid": 64196,
+          "ppid": 33904,
+          "create_time": 1794466826.4446807,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/root_runtime_control_1345/u108_runtime.py",
+            "--launch",
+            "--job",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/domain_extension_recovery_20261112/f108/jobs/u108.json",
+            "--job-sha",
+            "79f3a0fbe9f437d6e6992e09a2fad629f5587a47e43c3c9ca38d4838bef490c0"
+          ]
+        },
+        {
+          "pid": 66088,
+          "ppid": 64196,
+          "create_time": 1794466826.830315,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\root_runtime_control_1345\\u108_runtime.py",
+            "--worker",
+            "--job",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\f108\\jobs\\u108.json",
+            "--job-sha",
+            "79f3a0fbe9f437d6e6992e09a2fad629f5587a47e43c3c9ca38d4838bef490c0"
+          ]
+        },
+        {
+          "pid": 66804,
+          "ppid": 33960,
+          "create_time": 1794446659.5141816,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/domain_extension_recovery_20261112/batch_v2_driver.py",
+            "--launch"
+          ]
+        },
+        {
+          "pid": 67840,
+          "ppid": 40096,
+          "create_time": 1794466450.3275642,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/nonlinear_budget_followups_preparation_20261112/u106/manage_trial.py",
+            "--launch",
+            "--job",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/domain_extension_recovery_20261112/n106/jobs/u106.json",
+            "--job-sha",
+            "36b54d157e963df75e28543e42ec9e86a9680f3fd91d796707d3f4c052dcf005",
+            "--root-gate",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/root_runtime_control_1345/gate_followups.py",
+            "--root-gate-sha",
+            "85156648020494fe8fa0b84884925ae394bcac67b92af4dba7322313f6edba93"
+          ]
+        },
+        {
+          "pid": 68264,
+          "ppid": 51300,
+          "create_time": 1794465174.1111023,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/report_registry_v6/report_combined_v2.py",
+            "--watch",
+            "--publish-current"
+          ]
+        }
+      ],
+      "root_coordination": "Root alone launches this pinned u108 native6 continuation; manager and worker independently check current OS capacity and duplicate absence"
+    },
+    "pins_sha256": "c358a1ad653e1d9b0808e9c001ab78b45563fdbd8d9fac6d03ba8c076a760f40",
+    "hydraulic_validation_passed": false
+  },
+  "receipt": {
+    "returncode": 0,
+    "adapter_active": false,
+    "audit_errors": [],
+    "native6_calls": 2,
+    "external_runtime_gate_required": true,
+    "original_verify_required": true,
+    "hydraulic_validation_passed": false,
+    "original_status5_pause_summary_untouched": true
+  }
+}

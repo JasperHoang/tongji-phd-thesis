@@ -1,0 +1,396 @@
+{
+  "launch": {
+    "status": "starting_candidate_not_validated",
+    "case_id": "u106",
+    "method": "same_operator_linear_fallback_nonlinear20_area_floor_continuation",
+    "inherited_numerical_prefix": {
+      "source_summary_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106\\r\\u106\\summary.json",
+      "source_summary_sha256": "2c8503bb4cab4ae476cba26206decb0dbb84366365f57d789e3db43011140fec",
+      "selected_prefix_end_s": 90.0,
+      "inherited_method_start_s": 70.0,
+      "parent_last_accepted_time_s": 93.80004404283639,
+      "parent_additional_scientific_provenance": {
+        "method": "same_operator_linear_fallback_nonlinear20_area_floor_continuation",
+        "job_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106\\jobs\\u106.json",
+        "job_sha256": "36b54d157e963df75e28543e42ec9e86a9680f3fd91d796707d3f4c052dcf005",
+        "prefix_scientific_history_retained": true,
+        "scope": {
+          "start_s": 70.0,
+          "last_accepted_s": 93.80004404283639,
+          "selected_checkpoint_s": 90.0
+        },
+        "linear_launch_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106\\linear_launch.json",
+        "linear_lifecycle_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106\\linear_lifecycle.jsonl",
+        "linear_audit_path": "C:\\Users\\CJHoang\\.codex\\visualizations\\2026\\11\\10\\01a1c56b-294a-7561-a7b0-2c8699e01506\\B106_120s_evidence_spool\\e0096a695f58_74a7255f6584\\same_operator_linear_fallback\\calls.jsonl",
+        "nonlinear_budget_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106\\nonlinear_budget\\calls.jsonl",
+        "numerical_budget": {
+          "old_maxSolverItrs": 140,
+          "new_maxSolverItrs": 20,
+          "toleranceEHL": 0.0001,
+          "adapter_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\nonlinear_budget_preparation_20261112\\nonlinear_budget.py",
+          "adapter_sha256": "9d81f91a0809a34fa23ed617daf6216f0fa54963f9db46af032495e83fd6f4d6",
+          "audit_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106\\nonlinear_budget\\calls.jsonl",
+          "original_failure_contract_retained": true
+        },
+        "budget_constructed": {
+          "schema": "nonlinear_iteration_budget_v1",
+          "event": "constructed",
+          "recorded_utc": "2026-11-12T06:54:14.388330+00:00",
+          "adapter_sha256": "9d81f91a0809a34fa23ed617daf6216f0fa54963f9db46af032495e83fd6f4d6",
+          "construction": 1,
+          "old_maxSolverItrs": 140,
+          "new_maxSolverItrs": 20,
+          "toleranceEHL_before": 0.0001,
+          "toleranceEHL_after": 0.0001,
+          "gmres_tol": 1e-09,
+          "gmres_maxiter": 1000,
+          "elastohydrSolver": "implicit_Anderson",
+          "relaxation_factor": 1.0,
+          "changed_attributes": [
+            "maxSolverItrs"
+          ],
+          "existing_objects_modified": false,
+          "original_failure_contract_retained": true,
+          "physical_state_accepted": false
+        },
+        "linear_lifecycle_events": [
+          "entry_started",
+          "installed"
+        ],
+        "budget_lifecycle_events": [
+          "installed",
+          "constructed"
+        ],
+        "uninstall_confirmed": false,
+        "crash_cleanup_incomplete": true,
+        "notice": "Original linear and maxSolverItrs20 evidence retained; crash prevented finally/uninstall and output integration. This administrative record does not certify successful cleanup or 120 s completion."
+      },
+      "parent_uninstall_confirmed": false,
+      "parent_crash_cleanup_incomplete": true,
+      "parent_tail_after_90_inherited": false
+    },
+    "numerical_budget": {
+      "old_maxSolverItrs": 140,
+      "new_maxSolverItrs": 20,
+      "toleranceEHL": 0.0001,
+      "adapter_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\nonlinear_budget_preparation_20261112\\nonlinear_budget.py",
+      "adapter_sha256": "9d81f91a0809a34fa23ed617daf6216f0fa54963f9db46af032495e83fd6f4d6",
+      "audit_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106s\\nonlinear_budget\\calls.jsonl",
+      "original_failure_contract_retained": true
+    },
+    "job_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106s\\jobs\\u106.json",
+    "job_sha256": "c11b787f3017f024b2f8b4150eccc5f370d736cddb6a2933fed0ba63d07dc83b",
+    "checkpoint_audit_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106s\\checkpoint_audit\\checkpoint_selection.json",
+    "checkpoint_audit_sha256": "c5e16f68f9171a3a7cd08b17f149a20395ad21d6e5425a2d4018e129aeb1fad9",
+    "preparation_pins_sha256": "91e6b42ef64904c11c32f2a50aa647ac7e359e84fa3558061a920f2ea45c0d16",
+    "files": [
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\nonlinear_budget_u106_stable_preparation_20261112\\run_trial.py",
+        "sha256": "7737c806d78adc97469e264bf1923f5689b096cb05bf7ece50f9cc58cfba9d40"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\nonlinear_budget_u106_stable_preparation_20261112\\manage_trial.py",
+        "sha256": "71b1b6bb428c0ce0a8e75078b649c5d82da81dd2a68e64261afdf207748100bd"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\nonlinear_budget_preparation_20261112\\nonlinear_budget.py",
+        "sha256": "9d81f91a0809a34fa23ed617daf6216f0fa54963f9db46af032495e83fd6f4d6"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\nonlinear_budget_preparation_20261112\\implementation_manifest.json",
+        "sha256": "32ff0edcd9c0afbc48d0126f653368ceabed38bb80c358eb3ef217031d80b92d"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\linear_fallback_candidate_20261112\\linear_fallback.py",
+        "sha256": "bfd7b1ba3a61cd095f384266cf460cfef0694ef29fe63ef46d1c13377f5cddc7"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\recovery134\\checkpoint_select.py",
+        "sha256": "102ee2b48cf391a526dde674c0502714e30ee930d07bba868ba63dead4234a58"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\manifest_batch_v2.json",
+        "sha256": "96045aa97e521e43f8176263b0cc72433995bb12c41e7a9603850f04ab10005b"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\case_entry_batch.py",
+        "sha256": "4afd81bf48d9318fa413a613924f1ce1f44947e85420bd0f04c34f1f49cddd45"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\manager_batch.py",
+        "sha256": "6262cdc4ec91b254164c944d164e08ed601390f1ff175a176495d7646ffd1954"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\common.py",
+        "sha256": "92f1e47cfdc0fab48de2b1ef84e850abd410eb465c52e3fb100b649bab223222"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\batch_v2_driver.py",
+        "sha256": "8d20beafb580d202f170b56269ba49b19a070e82b1746c0fe005ad420fa36438"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106\\r\\u106\\summary.json",
+        "sha256": "2c8503bb4cab4ae476cba26206decb0dbb84366365f57d789e3db43011140fec"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106\\r\\u106\\front_pause_summary.json",
+        "sha256": "59372afe4e9ad874f28433b1275a507b6ad8b8d04285a4d29757f97d032f5297"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106\\r\\u106\\accepted_history\\full_state_00090.000.dill",
+        "sha256": "f590ef35245b5cee1152d7a32af76edaa56312576a54fd129216aaa79e1e013d"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106\\logs\\u106_exit.json",
+        "sha256": "2a2e29f5f5fc8fad70f3b678f4b39e7981fdab227a109514385a5b2807830b5e"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106\\manager_completed.json",
+        "sha256": "685089ddf9fef37606d8394beabf644080d34287118b073f6ef94c3b3dccb96c"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\stable_kernel_runtime_preparation_v2_1701\\stable_kernel_mode.py",
+        "sha256": "fde76b7615f5f926aa653ae1a11761567262a77b37b9e969cf016ff7c94f6bbf"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\stable_kernel_runtime_preparation_v2_1701\\implementation_manifest.json",
+        "sha256": "2bce8d28f9674623d037482b2b4166edbb62cee11ab5499137210b347a86f2e0"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\native_geometry_capture_preparation_1640\\geometry_capture.py",
+        "sha256": "3a768e304512524f736dc7e169a018de96605c4eee070afe1fc9ab15b53d8a7a"
+      },
+      {
+        "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\native_geometry_capture_preparation_1640\\delivery_manifest.json",
+        "sha256": "082b6dcff01d9116b39093e5b7ddabe8f80a11b5b2503fab83903fe6581656a1"
+      }
+    ],
+    "original_manifest_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\manifest_batch_v2.json",
+    "original_manifest_sha256": "96045aa97e521e43f8176263b0cc72433995bb12c41e7a9603850f04ab10005b",
+    "external_root_gate": {
+      "passed": true,
+      "case_id": "u106",
+      "job_sha256": "c11b787f3017f024b2f8b4150eccc5f370d736cddb6a2933fed0ba63d07dc83b",
+      "checked_utc": "2026-11-12T10:42:57.491018+00:00",
+      "role": "worker",
+      "prior_exit_sha256": "2a2e29f5f5fc8fad70f3b678f4b39e7981fdab227a109514385a5b2807830b5e",
+      "fixed_finite_queue": true,
+      "all_32_launched": true,
+      "pending": 0,
+      "batch_state": {
+        "local": "2026-11-12T15:51:39.961045+08:00",
+        "active_slots": 0,
+        "pending": 0,
+        "capacity": 24,
+        "available_GiB": 66.86966705322266
+      },
+      "batch_state_after": {
+        "local": "2026-11-12T15:51:39.961045+08:00",
+        "active_slots": 0,
+        "pending": 0,
+        "capacity": 24,
+        "available_GiB": 66.86966705322266
+      },
+      "batch_evidence": {
+        "kind": "actual_batch_final",
+        "completed_sha256": "033cede1f18cdb3a7426fcf030c9582a1573b57b3746cdc2f20233a235a61e74",
+        "final_process_check_sha256": "c34709657e8e40f4fb224b68d11332c3811c6e88de77cfb0d40b88ed6fb151c5"
+      },
+      "batch_evidence_after": {
+        "kind": "actual_batch_final",
+        "completed_sha256": "033cede1f18cdb3a7426fcf030c9582a1573b57b3746cdc2f20233a235a61e74",
+        "final_process_check_sha256": "c34709657e8e40f4fb224b68d11332c3811c6e88de77cfb0d40b88ed6fb151c5"
+      },
+      "science_positions_including_trial": 3,
+      "same_case_processes_excluded": [
+        29848,
+        37704
+      ],
+      "python_process_census": [
+        {
+          "pid": 3956,
+          "ppid": 16304,
+          "create_time": 1794479713.8193872,
+          "command": [
+            "H:/efm_conda_stable/python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-X",
+            "faulthandler",
+            "-u",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\root_runtime_control_1345\\u097_stable_runtime.py",
+            "--worker",
+            "--job",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\e97s\\jobs\\u097.json",
+            "--job-sha",
+            "5aab8c701d1c6f7ebac462a049ebbebb0d56816b50137e1653519268520d87d3"
+          ]
+        },
+        {
+          "pid": 12640,
+          "ppid": 41656,
+          "create_time": 1794479973.7059739,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/root_runtime_control_1345/u094_stable3_runtime.py",
+            "--launch",
+            "--job",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/domain_extension_recovery_20261112/e94s3/jobs/u094.json",
+            "--job-sha",
+            "a2594670af3cfc546aea5e82ba706eb239a7dd99f8af31788a014c45ec66d774"
+          ]
+        },
+        {
+          "pid": 16304,
+          "ppid": 16080,
+          "create_time": 1794479713.589346,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/root_runtime_control_1345/u097_stable_runtime.py",
+            "--launch",
+            "--job",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/domain_extension_recovery_20261112/e97s/jobs/u097.json",
+            "--job-sha",
+            "5aab8c701d1c6f7ebac462a049ebbebb0d56816b50137e1653519268520d87d3"
+          ]
+        },
+        {
+          "pid": 29272,
+          "ppid": 2856,
+          "create_time": 1794479730.1676025,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/report_registry_v9/report_combined_v2.py",
+            "--preflight"
+          ]
+        },
+        {
+          "pid": 29848,
+          "ppid": 37704,
+          "create_time": 1794480175.3998935,
+          "command": [
+            "H:/efm_conda_stable/python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-X",
+            "faulthandler",
+            "-u",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\nonlinear_budget_u106_stable_preparation_20261112\\run_trial.py",
+            "--execute-trial",
+            "--job",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106s\\jobs\\u106.json",
+            "--job-sha",
+            "c11b787f3017f024b2f8b4150eccc5f370d736cddb6a2933fed0ba63d07dc83b",
+            "--root-gate",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\nonlinear_budget_u106_stable_preparation_20261112\\gate_n106s.py",
+            "--root-gate-sha",
+            "526992e0590ab568dda530c5411f9c697f6a9d1d7cfb8cf06fc633954a287768"
+          ]
+        },
+        {
+          "pid": 37704,
+          "ppid": 42976,
+          "create_time": 1794480174.7464988,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/nonlinear_budget_u106_stable_preparation_20261112/manage_trial.py",
+            "--launch",
+            "--job",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/domain_extension_recovery_20261112/n106s/jobs/u106.json",
+            "--job-sha",
+            "c11b787f3017f024b2f8b4150eccc5f370d736cddb6a2933fed0ba63d07dc83b",
+            "--root-gate",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/nonlinear_budget_u106_stable_preparation_20261112/gate_n106s.py",
+            "--root-gate-sha",
+            "526992e0590ab568dda530c5411f9c697f6a9d1d7cfb8cf06fc633954a287768"
+          ]
+        },
+        {
+          "pid": 38968,
+          "ppid": 20988,
+          "create_time": 1794479730.1182876,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/gallery_registry_v10/publish_gallery.py",
+            "--preflight"
+          ]
+        },
+        {
+          "pid": 39884,
+          "ppid": 12640,
+          "create_time": 1794479974.043553,
+          "command": [
+            "H:/efm_conda_stable/python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-X",
+            "faulthandler",
+            "-u",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\root_runtime_control_1345\\u094_stable3_runtime.py",
+            "--worker",
+            "--job",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\e94s3\\jobs\\u094.json",
+            "--job-sha",
+            "a2594670af3cfc546aea5e82ba706eb239a7dd99f8af31788a014c45ec66d774"
+          ]
+        }
+      ],
+      "root_coordination": "Root alone launches this pinned u106 linear+n20 retry after checking other prepared owners; manager and worker check actual host capacity and duplicate absence",
+      "external_gate_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\nonlinear_budget_u106_stable_preparation_20261112\\gate_n106s.py",
+      "external_gate_sha256": "526992e0590ab568dda530c5411f9c697f6a9d1d7cfb8cf06fc633954a287768",
+      "root_coordination_trust_boundary": true,
+      "autonomous_owner_scan_claimed": false
+    },
+    "root_gate_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\nonlinear_budget_u106_stable_preparation_20261112\\gate_n106s.py",
+    "root_gate_sha256": "526992e0590ab568dda530c5411f9c697f6a9d1d7cfb8cf06fc633954a287768",
+    "original_native_codes_retained": true,
+    "native_info0_extra_operator_calls": 0,
+    "max_unknowns": 4096,
+    "max_dense_workspace_estimate_bytes": 268435456,
+    "memory_limit_is_estimate_not_RSS": true,
+    "hydraulic_validation_passed": false
+  },
+  "receipt": {
+    "returncode": 0,
+    "original_composite_restored": true,
+    "all_adapters_inactive": true,
+    "all_adapter_method_owners_released": true,
+    "cleanup_errors": [],
+    "hydraulic_validation_passed": false,
+    "original_verify_still_required": true,
+    "source_snapshot": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106s\\linear_sources"
+  },
+  "lifecycle_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106s\\linear_lifecycle.jsonl",
+  "native_info0_no_extra_matvec_or_residual": true,
+  "fallback_failure_retains_original_tuple": true,
+  "original_native_acceptance_behavior_retained": true
+}

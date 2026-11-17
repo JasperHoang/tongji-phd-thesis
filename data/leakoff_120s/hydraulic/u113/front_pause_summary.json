@@ -1,0 +1,41 @@
+{
+  "recovery_call_count": 10,
+  "recovered_internal_candidate_count": 10,
+  "accepted_recovery_steps": 5,
+  "accepted_recovery_time_s": 2.014437894790434,
+  "accepted_tail_time_s": 119.69709367365826,
+  "recovery_fraction_of_accepted_tail_time": 0.016829463715155778,
+  "accepted_state_keys": [
+    [
+      0.317344221,
+      "9d2ca1190c8a404074bc868dd07f3d66ea22cded2b2472099a9eb8d052cad52d",
+      "4602a1a94b30a662a72e48d5b2673981fdfc02a552109b454767ce83165b3b08"
+    ],
+    [
+      113.975003362,
+      "954069623b04d8bdd17399c388441a227851c5bc57f81a84a5264049a0f037d4",
+      "de3d9af1361bb99b701dded5a4cbca866b5857735b415258cc1fe5bc555179fc"
+    ],
+    [
+      114.475003362,
+      "50b8c2337d60d4ef794ad1581d52d606d616028767a228a2b3be25bf2656a974",
+      "b3fa0799916b719db60c8e9a7776c8dd724797bdf4564b48829f64c1bc6aa58d"
+    ],
+    [
+      114.975003362,
+      "8080e52aef9495d42d293448e4031de6d447b49f6035c46d41a80f807a22da37",
+      "cd8de6cbfc4bca4d37470551767a8519879b8d758f5aa4a526234f00dccc6ca2"
+    ],
+    [
+      115.475003362,
+      "25c16949ae39ff5ceeed8b17b7dc871ff400ee35d8b6ee65d797ab9ed65b1db7",
+      "22df4bbb371569517fac5c2a78152179984ea19c4fd0d8f53b19b378b71accef"
+    ]
+  ],
+  "approximation": "Front temporarily held only when original extended solve returns status5; native same-footprint equations re-solved. Not original propagation convergence.",
+  "calls_are_not_accepted_step_counts": true,
+  "pressure_clipped": false,
+  "outer_guards_and_supply_certificate_retained": true,
+  "seed_time_s": 0.3029063263417362,
+  "fresh_seed_run": true
+}

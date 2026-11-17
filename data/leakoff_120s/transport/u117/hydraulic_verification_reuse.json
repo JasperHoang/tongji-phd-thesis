@@ -1,0 +1,14 @@
+{
+  "contract_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v14\\inputs\\hydraulic_contracts\\u117.json",
+  "contract_sha256": "ab1583f28e5f761cd8ea8d169443ef7ee35515db50a2677f2c61790a93ad4af4",
+  "prior_hydraulic_reverification": {
+    "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u117\\hydraulic_reverification.json",
+    "sha256": "8fbf255cf6a04128d6f474536ba79efb0cf8b7b7421b817196ecf0c46101d563"
+  },
+  "selected_registry": {
+    "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\selected_input_registry.json",
+    "sha256": "1b4b9b89cb8be41b9c10ad987c1feca81f26c2d63c1d6bd578620682658d84b7"
+  },
+  "fresh_independent_hydraulic_verification": false,
+  "scope": "Reuse DS11 actual passed hydraulic verification bound to final selected registry, eligibility and unchanged critical non-NPZ fingerprints. Existing NPZ hashes are historical references, not newly checked here. Transport must still read actual accepted states for replay."
+}

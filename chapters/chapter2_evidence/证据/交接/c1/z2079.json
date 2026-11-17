@@ -1,0 +1,113 @@
+{
+  "source_type": "new_variant",
+  "case": 2079,
+  "definition": {
+    "case": 2079,
+    "original_run": "z2079_76582d11",
+    "t_B": 21.127801868031835,
+    "t_eval": 31.69170280204775,
+    "T_stop": 60.34448833020528,
+    "snapshot_index": 2,
+    "source_config": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\configs_heterogeneous_q030_t120\\z2079.json",
+    "source_sha256": "1349d4809125692b9954c6ba34473a8759f8107b6109960858fad378131ea14c",
+    "layers": [
+      {
+        "name": "C15 本溪组局部薄层灰岩",
+        "top_depth_m": 2072.0,
+        "bottom_depth_m": 2074.0,
+        "stress_pa": 42000000.0,
+        "stress_background_reference_pa": 0.0,
+        "toughness_pa_sqrt_m": 600000.0,
+        "carter_m_sqrt_s": 3e-06
+      }
+    ],
+    "replacement_stress_pa": 41000000.0,
+    "intervention_is_synthetic": true,
+    "source_type": "derived"
+  },
+  "outcome": "O1",
+  "support": true,
+  "reproduction": {
+    "exact": true,
+    "supply_rows": 1,
+    "attempt_rows": 119,
+    "supply_difference": null,
+    "attempt_difference": null,
+    "float_comparison": "original JSON decimal tokens, wall durations ignored"
+  },
+  "baseline_stable": true,
+  "B_failure": {
+    "time_s": 21.127801868031835,
+    "cell_ids": [
+      14889
+    ],
+    "depths_m": [
+      2073.0
+    ]
+  },
+  "T_failure": {
+    "time_s": 55.903456278058435,
+    "cell_ids": [
+      15052
+    ],
+    "depths_m": [
+      2072.5
+    ]
+  },
+  "T_interface_relation": [
+    {
+      "depth_m": 2072.5,
+      "nearest_interface_m": 2072.0,
+      "direction": -1,
+      "signed_rows_after_interface": -1.0,
+      "upper_stress_MPa": 40.0,
+      "lower_stress_MPa": 42.0,
+      "crossing_type": "drop",
+      "sampled_segment": 22,
+      "nearest_interface_tie": false
+    }
+  ],
+  "T_empty_supply_certificate": null,
+  "divergence": {
+    "attempt": 54,
+    "t_div": 4.196208403884865,
+    "difference": {
+      "path": ".dt_s",
+      "original": 0.1639171655634822,
+      "replay": 0.1639171655700505,
+      "reason": "value"
+    }
+  },
+  "prefix_geometry": {
+    "status": "同步前缀未核验",
+    "abnormal": false,
+    "note": "逐步前缘位置不可得：未记录单元编号"
+  },
+  "endings": {
+    "B": {
+      "accepted_time_s": 21.736891195427344,
+      "return_code": 1,
+      "timed_out": false,
+      "exception": {
+        "type": "SystemExit",
+        "message": "Simulation failed."
+      },
+      "parse_counts": {
+        "lines": 124
+      },
+      "finished_utc": "2026-11-07T17:09:02.938245+00:00"
+    },
+    "T": {
+      "accepted_time_s": 60.34448833020528,
+      "return_code": 0,
+      "timed_out": false,
+      "exception": null,
+      "parse_counts": {
+        "lines": 188
+      },
+      "finished_utc": "2026-11-07T17:15:50.673964+00:00"
+    }
+  },
+  "active_count_ratio_T_over_B": 1.0030364372469636,
+  "intervention_is_synthetic": true
+}

@@ -1,0 +1,1216 @@
+{
+  "config": {
+    "name": "u063_layered_120s_pi",
+    "description": "Prospective 134-position layered-Carter 120-s run, with explicit native/synthetic provenance; formal launch awaits pilot and convergence review.",
+    "injection_depth_m": 63.0,
+    "injection_x_m": 0.0,
+    "young_modulus_pa": 33743200000.0,
+    "poisson_ratio": 0.240491,
+    "viscosity_pa_s": 0.03,
+    "injection_rate_m3_s": 0.025,
+    "initial_radius_m": 2.0,
+    "seed_initialization": "elastic_equilibrated_M_width",
+    "final_time_s": 120.0,
+    "snapshot_times_s": [
+      3.0,
+      10.0,
+      30.0,
+      60.0,
+      90.0,
+      120.0
+    ],
+    "mesh": {
+      "depth_reference_m": 63.0,
+      "x_bounds_m": [
+        -60,
+        60
+      ],
+      "y_bounds_m": [
+        -40,
+        40
+      ],
+      "nx": 121,
+      "ny": 161
+    },
+    "layers": [
+      {
+        "name": "Compatibility envelope only; native provider supplies all material fields",
+        "top_depth_m": -80.0,
+        "bottom_depth_m": 150.0,
+        "stress_pa": 25000000.0,
+        "toughness_pa_sqrt_m": 600000.0,
+        "carter_m_sqrt_s": 0.0
+      }
+    ],
+    "geology": {
+      "provider": "b106_native_frozen",
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 0.0,
+      "stress_residual_sd_pa": 800000.0,
+      "geometry_file": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\section_geometry.npz",
+      "geometry_sha256": "a9f159be0f5f0f4ed45f895002633ae89cdbee4b44a3fda612fe58ac56ad2102",
+      "properties_file": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\production_properties.json",
+      "properties_sha256": "b76a55de794069264f9bfb21f384272b38fdf4fcbb09d624395234cb72e2e163",
+      "parent_file": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\random_field_parent.npz",
+      "parent_sha256": "a7d515a036d8a3f38f402483e1daa5fc7e771df51b6c06f6e81677017ad05511",
+      "field_file": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\B106_stress_heterogeneous.npz",
+      "field_sha256": "a209865af45248ddd1c0feb1b5caf706986a4647ffbf772ca2b83f60a98a36f2",
+      "scenario_assumptions": {
+        "source": "Frozen B106 Petrel native-cell stress plus synthetic 8m/1.5m correlated residual",
+        "KIC": "Uniform 0.6MPa sqrt(m), exploratory inherited reference, not measured B106",
+        "Carter": "Per-layer G0 estimates; single-face CL, Cprime=2CL; not measured calibration",
+        "elasticity": "Uniform E=33.7432GPa and nu=.240491; medians of Chang7 grid samples",
+        "orientation": "Grid-I section; actual fracture azimuth not calibrated",
+        "scope": "User-authorized exploratory predictions, not field-calibrated fracture forecasts"
+      },
+      "carter_layer_file": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\layer_carter.csv",
+      "carter_layer_sha256": "1dee28ec8fab66b4af0f0384d11e7b29961d927309e115bb63aa90fb524ef694",
+      "carter_multiplier": 1.0
+    },
+    "material_sampling": "cellwise",
+    "strict_final_time": true,
+    "front_state_guard": true,
+    "enforce_scheduled_times": true,
+    "time_step_prefactor": 0.5,
+    "max_time_steps": 10000,
+    "compute_backend": "cpu_cached",
+    "active_index_optimization": true,
+    "scan_metadata": {
+      "source_relative_depth_m": 63,
+      "approximate_MD_m": 1881.0307724513293,
+      "reference_interval_relative_m": [
+        0.0,
+        143.31
+      ],
+      "excluded_perforation_margin_m": 10.0,
+      "scan_spacing_coordinate": "physical relative u, not strict MD",
+      "window_shifted_upward": false,
+      "layer_list_role": "input-validation envelope, not a homogenized geology"
+    },
+    "actual_max_dt_s": 0.5,
+    "leakoff_constraint": "bounded_outflow_valve_no_inflow_with_absolute_pressure_guard",
+    "leakoff_pressure_model": "bounded_outflow_valve"
+  },
+  "seed_time_s": 0.3029063263417362,
+  "seed_volume_m3": 0.007218947395216849,
+  "wall_time_s": 6178.559502899996,
+  "reached_final_time": true,
+  "final": {
+    "time_s": 120.0,
+    "elapsed_from_seed_s": 119.69709367365826,
+    "length_m": 54.86643412505033,
+    "height_m": 34.57821723988917,
+    "top_depth_m": 45.72662102989655,
+    "bottom_depth_m": 80.3048382697857,
+    "area_m2": 1251.137420497283,
+    "volume_m3": 1.3172377948356286,
+    "leakoff_m3": 1.6824084937430994,
+    "pumped_since_seed_m3": 2.9924273418414566,
+    "expected_volume_m3": 1.3172377954935741,
+    "mass_relative_error": 2.1934101971959579e-10,
+    "max_aperture_mm": 2.1483542644131886,
+    "source_net_pressure_mpa": 3.0339115165166444,
+    "n_crack_cells": 2673,
+    "n_closed_cells": 42,
+    "last_step_closed_leakoff_m3": 0.00010571048642673609,
+    "finite_fields": true,
+    "nonnegative_aperture": true,
+    "boundary_clear": true
+  },
+  "continuation": {
+    "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\formal134_run_20261112\\r\\u063",
+    "checkpoint": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\formal134_run_20261112\\r\\u063\\accepted_history\\full_state_00030.000.dill",
+    "checkpoint_sha256": "a3ce09765dcdd38b4367b0ff4baa149574d79972f2bcdf1599e77795036f6fb7",
+    "checkpoint_time_s": 30.0,
+    "prefix_max_dt_s": 0.5,
+    "tail_max_dt_s": 0.5,
+    "target_absolute_time_s": 120.0,
+    "complete_fracture_state_restored": true,
+    "controller_rollback_queue_rebuilt": true,
+    "seed_budget_preserved": true,
+    "layer_Carter_coefficients_unchanged": true,
+    "pressure_model_before": "bounded_outflow_valve",
+    "pressure_model_after": "bounded_outflow_valve",
+    "constitutive_parameters_unchanged": true,
+    "history_segments": [
+      {
+        "start_s": 0.3029063263417362,
+        "end_s": 30.0,
+        "max_dt_s": 0.5,
+        "pressure_model": "bounded_outflow_valve",
+        "wet_face_mobility_candidate": false
+      },
+      {
+        "start_s": 30.0,
+        "end_s": 120.0,
+        "max_dt_s": 0.5,
+        "pressure_model": "bounded_outflow_valve",
+        "wet_face_mobility_candidate": false
+      }
+    ],
+    "started_utc": "2026-11-12T04:51:05.845964+00:00",
+    "code": [
+      {
+        "path": "batch_driver.py",
+        "snapshot": "s\\batch_driver.py",
+        "sha256": "fae66e2e9e1ef9d33ad0889a92dae66a09b0373f4bd828a4e3809df6b0cad54b"
+      },
+      {
+        "path": "batch_manifest_adapter.py",
+        "snapshot": "s\\batch_manifest_adapter.py",
+        "sha256": "c0a80b6ca8c6eaf0bab6d09d8fa73accf6996894eb0d15028329e31a695d40eb"
+      },
+      {
+        "path": "batch_plan.py",
+        "snapshot": "s\\batch_plan.py",
+        "sha256": "ab4b3ea8212596403b9eb0b528a4669a03ddcff4b6b9a32055eea0771495b03c"
+      },
+      {
+        "path": "batch_v2_driver.py",
+        "snapshot": "s\\batch_v2_driver.py",
+        "sha256": "8d20beafb580d202f170b56269ba49b19a070e82b1746c0fe005ad420fa36438"
+      },
+      {
+        "path": "batch_v2_plan.py",
+        "snapshot": "s\\batch_v2_plan.py",
+        "sha256": "2603c099ae2ac89fe98030d7838df1cd8797550f0bb9998face3898ff8a75516"
+      },
+      {
+        "path": "case_entry.py",
+        "snapshot": "s\\case_entry.py",
+        "sha256": "614f246bf000ba7441335dfe979c9c43bbeef2e2881560544134ab82425ee3d4"
+      },
+      {
+        "path": "case_entry_batch.py",
+        "snapshot": "s\\case_entry_batch.py",
+        "sha256": "4afd81bf48d9318fa413a613924f1ce1f44947e85420bd0f04c34f1f49cddd45"
+      },
+      {
+        "path": "case_entry_v2.py",
+        "snapshot": "s\\case_entry_v2.py",
+        "sha256": "2ecd3f6d675ec4e637e0f3bd3e7178e184bd9f9d890f8ad31afcd1e3148ec2aa"
+      },
+      {
+        "path": "check_install.py",
+        "snapshot": "s\\check_install.py",
+        "sha256": "b49b77eb0e493f454c4d0a49d3fe03bf0077ef9b816f27c2f101c7dfc00c7353"
+      },
+      {
+        "path": "check_numba_cache.py",
+        "snapshot": "s\\check_numba_cache.py",
+        "sha256": "81efeffd74204da88e0ec768ed09e36ab89e8d713a056a6729bfebde5c53bbad"
+      },
+      {
+        "path": "code/actual_attempt_limit.py",
+        "snapshot": "s\\code\\actual_attempt_limit.py",
+        "sha256": "9fd3bd0a2a02e38544be7d055fbb7a7e6f4b0c32a724572071002305078ce8fb"
+      },
+      {
+        "path": "code/assess_injection_budget.py",
+        "snapshot": "s\\code\\assess_injection_budget.py",
+        "sha256": "9ebe1ad9733fe8369e547afbee425cf99514342c4ad6aa448bf277f92cdf768e"
+      },
+      {
+        "path": "code/audit_campaign.py",
+        "snapshot": "s\\code\\audit_campaign.py",
+        "sha256": "514d26404420dfb80feec6da4eafbcc36304a406de3302da143d9bfd38fb2ea2"
+      },
+      {
+        "path": "code/audit_wet_candidate.py",
+        "snapshot": "s\\code\\audit_wet_candidate.py",
+        "sha256": "a5dd1be3532f5ef2aef3b68abacde2fc088fc57648c2cf4f5444dc29e9c567ca"
+      },
+      {
+        "path": "code/build_gallery.py",
+        "snapshot": "s\\code\\build_gallery.py",
+        "sha256": "1a0e36ae6b74b402caeef9f797a1d147c0dfeb47e884a6592a11d62b4bb7410a"
+      },
+      {
+        "path": "code/check_formal_inputs.py",
+        "snapshot": "s\\code\\check_formal_inputs.py",
+        "sha256": "77a4fd46a595431bfa17a1da005cfc91aceb2f24bf68a905bc8c1cecb26480d7"
+      },
+      {
+        "path": "code/check_rejected_evidence.py",
+        "snapshot": "s\\code\\check_rejected_evidence.py",
+        "sha256": "1e94e64632de98be999ba36007d7a8c2553d44f5b0944adde6903dc2dff9f963"
+      },
+      {
+        "path": "code/check_wet_candidate.py",
+        "snapshot": "s\\code\\check_wet_candidate.py",
+        "sha256": "724a6330426c4e63de3e7e26fc2d90a969bcc1141ff3178adab4c733594c5d64"
+      },
+      {
+        "path": "code/continuation_segments.py",
+        "snapshot": "s\\code\\continuation_segments.py",
+        "sha256": "e9ecaa8fcec3e7eabcc5b7cfa5758171c12e8f69ca8b57824662864d790ee89d"
+      },
+      {
+        "path": "code/continue_hydraulic.py",
+        "snapshot": "s\\code\\continue_hydraulic.py",
+        "sha256": "afcdec5a0eb74c32dc455fc7539847df03cc7e57eeaecf75bae2a62544e2d8f4"
+      },
+      {
+        "path": "code/finalize_flow_assessment_record.py",
+        "snapshot": "s\\code\\finalize_flow_assessment_record.py",
+        "sha256": "d79f9009bd6ff88a89d4d6c7823a5603a5b09399adb648ee5b980ae42ee8ac84"
+      },
+      {
+        "path": "code/freeze_pc.py",
+        "snapshot": "s\\code\\freeze_pc.py",
+        "sha256": "f2960165fb76c21ee01f7d8eb58430b7b6d9c1a427ed1baeaf73fe6366b28452"
+      },
+      {
+        "path": "code/front_pause_recovery.py",
+        "snapshot": "s\\code\\front_pause_recovery.py",
+        "sha256": "ae3ef5161c360298fc4e7760d61756533fbe6294ae3272f286844a2930952a9c"
+      },
+      {
+        "path": "code/live_report.py",
+        "snapshot": "s\\code\\live_report.py",
+        "sha256": "da37a4e8aab72dc7a8468700828a7e225e5c43eb737a42e0b1efab46a1b3c61b"
+      },
+      {
+        "path": "code/numerics_v15/accepted_guard.py",
+        "snapshot": "s\\code\\numerics_v15\\accepted_guard.py",
+        "sha256": "5a0237cc8c64aea36c71fb7a1875543842a6f3a7d00c39d9b4ecb6f81b5529d4"
+      },
+      {
+        "path": "code/numerics_v15/assembly_consistency.py",
+        "snapshot": "s\\code\\numerics_v15\\assembly_consistency.py",
+        "sha256": "cc225fdf6809a3b791a3f5691ac9c36a7cbf72cc34d2359affde12972de55de2"
+      },
+      {
+        "path": "code/numerics_v15/correct_fmm.py",
+        "snapshot": "s\\code\\numerics_v15\\correct_fmm.py",
+        "sha256": "34c46b3a6cb11471ff82dd902a5c6750d7b41766525cbfa7827a04ff45620bbf"
+      },
+      {
+        "path": "code/numerics_v15/evidence_spool.py",
+        "snapshot": "s\\code\\numerics_v15\\evidence_spool.py",
+        "sha256": "700fabef7ff03ab0fdfb2fee1e4a0fbfd85c58b1c91278c5f2443d8347dc57f6"
+      },
+      {
+        "path": "code/numerics_v15/numerical_guards.py",
+        "snapshot": "s\\code\\numerics_v15\\numerical_guards.py",
+        "sha256": "eed5970e49350aafdb7dd58998aa24937d96b6e9507ca7b188dce4bfe05a0531"
+      },
+      {
+        "path": "code/numerics_v15/pressure_supply.py",
+        "snapshot": "s\\code\\numerics_v15\\pressure_supply.py",
+        "sha256": "6203b6cdde34bf35b11aa9117699a3715ae70dd9f6a53f3457c2069de4ce4c37"
+      },
+      {
+        "path": "code/numerics_v15/repairs.py",
+        "snapshot": "s\\code\\numerics_v15\\repairs.py",
+        "sha256": "3d07d46db24dd5176a37425c7119796ba93c42869dd835e281f331f1e8e38927"
+      },
+      {
+        "path": "code/numerics_v15/retry_settings.py",
+        "snapshot": "s\\code\\numerics_v15\\retry_settings.py",
+        "sha256": "6e8f9b82193bb2b9ed266dc9846d38579b848ee111b87c7c44159232b096b89e"
+      },
+      {
+        "path": "code/numerics_v15/upstream_v11/balanced_time_steps.py",
+        "snapshot": "s\\code\\numerics_v15\\upstream_v11\\balanced_time_steps.py",
+        "sha256": "7edf65fda277ccb9192653b1378700ad8f5471c3b83d6b56beaae1208274a074"
+      },
+      {
+        "path": "code/numerics_v15/upstream_v11/base_repairs.py",
+        "snapshot": "s\\code\\numerics_v15\\upstream_v11\\base_repairs.py",
+        "sha256": "66a6e7650a7793c1410ea202e850a81f4186a8099a2ccb5616ffa8890c64ecfe"
+      },
+      {
+        "path": "code/numerics_v15/upstream_v11/contact_traction.py",
+        "snapshot": "s\\code\\numerics_v15\\upstream_v11\\contact_traction.py",
+        "sha256": "fb42af138bdf31b79d8659272901bd2d234ede99ab4eca8f2d4f547203ccadbf"
+      },
+      {
+        "path": "code/numerics_v15/upstream_v11/front_adapter.py",
+        "snapshot": "s\\code\\numerics_v15\\upstream_v11\\front_adapter.py",
+        "sha256": "539492a582bc3989ca7677c68c82f6d6c60d6ca754aab00e35cce088aaaead23"
+      },
+      {
+        "path": "code/numerics_v15/upstream_v11/implicit_front_adapter.py",
+        "snapshot": "s\\code\\numerics_v15\\upstream_v11\\implicit_front_adapter.py",
+        "sha256": "613a435a7485d07338d2959a7c268d90e4e8df2bb3980aa04d7845ae2cda6da0"
+      },
+      {
+        "path": "code/numerics_v15/upstream_v11/incremental_edge_front.py",
+        "snapshot": "s\\code\\numerics_v15\\upstream_v11\\incremental_edge_front.py",
+        "sha256": "e29b7e605581a51c494f5792fb432514db84d01761422dbca4e112495fe30dfc"
+      },
+      {
+        "path": "code/numerics_v15/upstream_v11/incremental_front_contract.py",
+        "snapshot": "s\\code\\numerics_v15\\upstream_v11\\incremental_front_contract.py",
+        "sha256": "a636179d4cb1ed6b0dfa67eec560283c14591fbc569bc7f02c834e6f2c397076"
+      },
+      {
+        "path": "code/numerics_v15/upstream_v11/pressure_observer.py",
+        "snapshot": "s\\code\\numerics_v15\\upstream_v11\\pressure_observer.py",
+        "sha256": "98ad6555ecd639998e59a111bf229ba9db540a34143b736ba0046311b4205a6f"
+      },
+      {
+        "path": "code/numerics_v15/upstream_v11/repairs.py",
+        "snapshot": "s\\code\\numerics_v15\\upstream_v11\\repairs.py",
+        "sha256": "bd2da2307e5a5dfebcaaa537c1e77ed9616e031c31490238b145cbed9dacbadd"
+      },
+      {
+        "path": "code/numerics_v15/upstream_v11/stable_area.py",
+        "snapshot": "s\\code\\numerics_v15\\upstream_v11\\stable_area.py",
+        "sha256": "4d1472a387bf01d69fe1cb542b1526bfd0bb832bf125ae3542c4e43b50038f9a"
+      },
+      {
+        "path": "code/numerics_v15/upstream_v11/stable_area_implicit.py",
+        "snapshot": "s\\code\\numerics_v15\\upstream_v11\\stable_area_implicit.py",
+        "sha256": "ed531c52a7eda3041f1e6c2724bf005c0fba97c55505d86a82986939dcd22407"
+      },
+      {
+        "path": "code/numerics_v15/wet_flux_candidate.py",
+        "snapshot": "s\\code\\numerics_v15\\wet_flux_candidate.py",
+        "sha256": "7ac7372d28aa64c2609a8a8684588ac88e6b1788f1a9bfacbdf80630059bb44a"
+      },
+      {
+        "path": "code/partial_tip_minimum.py",
+        "snapshot": "s\\code\\partial_tip_minimum.py",
+        "sha256": "c1ebfd1fc32c41659deea16625503d8c7335dd25add87876e9469229ed3e07f8"
+      },
+      {
+        "path": "code/plot_campaign.py",
+        "snapshot": "s\\code\\plot_campaign.py",
+        "sha256": "c2425fadc09c601b988822e303b5caa00972ae163866d9915c3d88b604ad0046"
+      },
+      {
+        "path": "code/plot_position_details.py",
+        "snapshot": "s\\code\\plot_position_details.py",
+        "sha256": "a9e456fb82931be0cef3d32b5fda28e3b111915f514360c0527720efa1985747"
+      },
+      {
+        "path": "code/prepare_downstream.py",
+        "snapshot": "s\\code\\prepare_downstream.py",
+        "sha256": "3f30bcd8518d40342471fa39d980130990beb08edec2a1c54f4236c78bb97f80"
+      },
+      {
+        "path": "code/prepare_formal134.py",
+        "snapshot": "s\\code\\prepare_formal134.py",
+        "sha256": "431a9e327fbc642bfbd8c54bff1cde3b1f717996b918e8e23915543b183bebaa"
+      },
+      {
+        "path": "code/productivity/case_input.py",
+        "snapshot": "s\\code\\productivity\\case_input.py",
+        "sha256": "bc2803a36301ef6aa21fd100edbd3d80ccf7ab59f1978587102e177e69333691"
+      },
+      {
+        "path": "code/productivity/conductivity.py",
+        "snapshot": "s\\code\\productivity\\conductivity.py",
+        "sha256": "bf7358366c8be219bbe70fe6bf2edf0d5334997a048987b28d88c4545ec275b5"
+      },
+      {
+        "path": "code/productivity/config.py",
+        "snapshot": "s\\code\\productivity\\config.py",
+        "sha256": "26270137bf61955f2cf5a936b945de97f03fc0fe23ba761de17950132fa03e31"
+      },
+      {
+        "path": "code/productivity/diagnostics.py",
+        "snapshot": "s\\code\\productivity\\diagnostics.py",
+        "sha256": "4cf66ef41fa035bf3d990c47394f1d17ca72ffb3be5caa2a0f04b1c46d3befd8"
+      },
+      {
+        "path": "code/productivity/layer_props.py",
+        "snapshot": "s\\code\\productivity\\layer_props.py",
+        "sha256": "7a98922dab30f1a3c06689135f02cd7a1b1707b9603c7ea7e20752b368bd4ac1"
+      },
+      {
+        "path": "code/productivity/model.py",
+        "snapshot": "s\\code\\productivity\\model.py",
+        "sha256": "13776357308eeeb244dbdd697db8ee9178e544844d6d01deb6b3b261cd1604ae"
+      },
+      {
+        "path": "code/productivity/run_productivity.py",
+        "snapshot": "s\\code\\productivity\\run_productivity.py",
+        "sha256": "0b134a41a53a0d87a433a04aab89cd5debe477edc912b6172656a3d4493f01f0"
+      },
+      {
+        "path": "code/productivity/simulate.py",
+        "snapshot": "s\\code\\productivity\\simulate.py",
+        "sha256": "244ea3f8062c2be7e918d1a96f6cf518bd65a738682e61fbecc4dfe33779544f"
+      },
+      {
+        "path": "code/productivity/system.py",
+        "snapshot": "s\\code\\productivity\\system.py",
+        "sha256": "049c10995557532874a59e392707ce726e9ffc01ba9802a4ea5176e7a5c854d9"
+      },
+      {
+        "path": "code/proppant_closures.py",
+        "snapshot": "s\\code\\proppant_closures.py",
+        "sha256": "7cbcc346dde0b350b1352fb19a398fd0e0a03ff625d860ce0021f7a9c0db485e"
+      },
+      {
+        "path": "code/record_flow_references.py",
+        "snapshot": "s\\code\\record_flow_references.py",
+        "sha256": "1fd739af62bc29c47f14e119c12cffe24ab9d88f88b7bdf5516bec9df6893550"
+      },
+      {
+        "path": "code/run_formal134.py",
+        "snapshot": "s\\code\\run_formal134.py",
+        "sha256": "1052b30f6ef9d95a07e42cdd1be9b3d83adc4b291dffb82483d98e90b9c3c779"
+      },
+      {
+        "path": "code/run_hydraulic.py",
+        "snapshot": "s\\code\\run_hydraulic.py",
+        "sha256": "049734722e745019b657cc7f4056241232490e2b1fabd928526d661762c40213"
+      },
+      {
+        "path": "code/run_pilot_batch.py",
+        "snapshot": "s\\code\\run_pilot_batch.py",
+        "sha256": "a807e6756ae6b9a569c01decf8874d6ff91d9efecde1ea33800948c06fdbe57a"
+      },
+      {
+        "path": "code/run_pilot_chain.py",
+        "snapshot": "s\\code\\run_pilot_chain.py",
+        "sha256": "40e29db98e06ae8b5fe2d5392c5cddcf991209d463e2d30278dc7312b3331f30"
+      },
+      {
+        "path": "code/run_productivity_job.py",
+        "snapshot": "s\\code\\run_productivity_job.py",
+        "sha256": "e291d6ef1c1270ca0dab8b83a8bd31ca8c97758aaa999e05589b601f218a728f"
+      },
+      {
+        "path": "code/run_proppant_history.py",
+        "snapshot": "s\\code\\run_proppant_history.py",
+        "sha256": "17ef4b1311f766c27b851a45483a35941e3dd56990f92b1bad29bee7c9113b6c"
+      },
+      {
+        "path": "code/run_rate_case.py",
+        "snapshot": "s\\code\\run_rate_case.py",
+        "sha256": "70e5daffd4282a2ab737c8884ab36d118d15444bc803f56fe46c7b93ff182f92"
+      },
+      {
+        "path": "code/run_rate_sensitivity.py",
+        "snapshot": "s\\code\\run_rate_sensitivity.py",
+        "sha256": "954767c36ad2bb8059da4692ccb7a763ad585a07aa9ca0e120c1e51ca1b7a26e"
+      },
+      {
+        "path": "code/single_fracture/active_index_cache.py",
+        "snapshot": "s\\code\\single_fracture\\active_index_cache.py",
+        "sha256": "1e8e71ec6db191ee28701d153914bac3b727ffd5472ad83e5a961aead0ffa34b"
+      },
+      {
+        "path": "code/single_fracture/analyze_morphology.py",
+        "snapshot": "s\\code\\single_fracture\\analyze_morphology.py",
+        "sha256": "5cf6a399d036efefb91a440f24a3fbaafc2dce33f289496307466c3da2a4fa6d"
+      },
+      {
+        "path": "code/single_fracture/analyze_vertical_sections.py",
+        "snapshot": "s\\code\\single_fracture\\analyze_vertical_sections.py",
+        "sha256": "281117af1c28986ffe7a3c656e634f1da52e1f519d815a93e350ccdfecee7ae9"
+      },
+      {
+        "path": "code/single_fracture/b106_extended_geology.py",
+        "snapshot": "s\\code\\single_fracture\\b106_extended_geology.py",
+        "sha256": "61a00d4107ce5642efc5b33a86d9fd6d996982c103983ac892304ba577312bb9"
+      },
+      {
+        "path": "code/single_fracture/b106_geology.py",
+        "snapshot": "s\\code\\single_fracture\\b106_geology.py",
+        "sha256": "6cf8bfb0adabeff5778c3e2e80f874d4a070539ed90e12cd0dc9abbda5f33aa9"
+      },
+      {
+        "path": "code/single_fracture/benchmark_backends.py",
+        "snapshot": "s\\code\\single_fracture\\benchmark_backends.py",
+        "sha256": "d375d615daedb118029f12675d5ce607e2c2ca4132ab25f65ae39e7c45b73504"
+      },
+      {
+        "path": "code/single_fracture/benchmark_elasticity.py",
+        "snapshot": "s\\code\\single_fracture\\benchmark_elasticity.py",
+        "sha256": "6e09611a5f31d1502c2425f69c8887dc75752683874e68cd294476596e34da7a"
+      },
+      {
+        "path": "code/single_fracture/bootstrap.py",
+        "snapshot": "s\\code\\single_fracture\\bootstrap.py",
+        "sha256": "560d1a779e07043d54e01221cd09e84d19a94a20abc0fbcbb23cd2c1fd6e7ed4"
+      },
+      {
+        "path": "code/single_fracture/cellwise_material_adapter.py",
+        "snapshot": "s\\code\\single_fracture\\cellwise_material_adapter.py",
+        "sha256": "ed4ecc155b0cb02b3cc77a4364ff6a8ab2ac60d7a4ff1542ea6a460af30d0c9a"
+      },
+      {
+        "path": "code/single_fracture/check_heterogeneous_delivery.py",
+        "snapshot": "s\\code\\single_fracture\\check_heterogeneous_delivery.py",
+        "sha256": "7376952798f036c6e36c4dceab8cde3c9b718a241aecf6d5617e2127448ac01d"
+      },
+      {
+        "path": "code/single_fracture/compare_heterogeneous.py",
+        "snapshot": "s\\code\\single_fracture\\compare_heterogeneous.py",
+        "sha256": "391f67b82d19d7eab35a3da2fd0ff3c3d9d4bb73ce8fccbcc2ad3fd9825bf47c"
+      },
+      {
+        "path": "code/single_fracture/ehl_operator_cache.py",
+        "snapshot": "s\\code\\single_fracture\\ehl_operator_cache.py",
+        "sha256": "e60a5dce1960c54a5e2d86f50ae57fa933e8b9d3cf386b8a2428d1a4cf826a46"
+      },
+      {
+        "path": "code/single_fracture/fetch_pyfrac.py",
+        "snapshot": "s\\code\\single_fracture\\fetch_pyfrac.py",
+        "sha256": "e5563709cbce957d59a031f5ce07411f0fd44bf8817db20343ff1d52a8e274b9"
+      },
+      {
+        "path": "code/single_fracture/front_state_consistency.py",
+        "snapshot": "s\\code\\single_fracture\\front_state_consistency.py",
+        "sha256": "31672559ee0f972d6802fce84b63e905f9c12df160358c3cee9260a631a71683"
+      },
+      {
+        "path": "code/single_fracture/geology.py",
+        "snapshot": "s\\code\\single_fracture\\geology.py",
+        "sha256": "7bd16c9aae704c9e7146e9131d6321baa068e6f391f29d14c847ae3de900e7a0"
+      },
+      {
+        "path": "code/single_fracture/geology_factory.py",
+        "snapshot": "s\\code\\single_fracture\\geology_factory.py",
+        "sha256": "311c922b6b1a4b60a6fa0e8cbda2240b7008da21470a1baa4fec5aeef7461c63"
+      },
+      {
+        "path": "code/single_fracture/gpu_elasticity.py",
+        "snapshot": "s\\code\\single_fracture\\gpu_elasticity.py",
+        "sha256": "7a0807fbdb704c1205ebb4b7ad653924caa7bb0d6e335a0f6bb7f9c2f94e60bf"
+      },
+      {
+        "path": "code/single_fracture/mapped_geology.py",
+        "snapshot": "s\\code\\single_fracture\\mapped_geology.py",
+        "sha256": "cae92d07d66d09752781381d63fcfeda5d85708ea51fc6d202b6179868e7d7a7"
+      },
+      {
+        "path": "code/single_fracture/mesh_config.py",
+        "snapshot": "s\\code\\single_fracture\\mesh_config.py",
+        "sha256": "16babc0996ec5fed0f483e05529236b4efad21c1e8c00958669648762a20aebe"
+      },
+      {
+        "path": "code/single_fracture/output_history.py",
+        "snapshot": "s\\code\\single_fracture\\output_history.py",
+        "sha256": "7d64b173eb675b99435dc1708a69f91bf60bcfae354dbdc574e4eaed4768f7f8"
+      },
+      {
+        "path": "code/single_fracture/plot_heterogeneous_comparison.py",
+        "snapshot": "s\\code\\single_fracture\\plot_heterogeneous_comparison.py",
+        "sha256": "e00fc96edbbce550fea1645afb3cb683dfd36254a39625a1ea8fee628034b779"
+      },
+      {
+        "path": "code/single_fracture/plot_morphology_comparison.py",
+        "snapshot": "s\\code\\single_fracture\\plot_morphology_comparison.py",
+        "sha256": "9b304141026317eb3ab5524122bae15d55e35511546d11c5823030c6b1ed1224"
+      },
+      {
+        "path": "code/single_fracture/plot_multilobe_comparison.py",
+        "snapshot": "s\\code\\single_fracture\\plot_multilobe_comparison.py",
+        "sha256": "12cc8f8dd4fcd7d62d851769aa3f0b714d8a203362b51613c0c32aa0fab9dd43"
+      },
+      {
+        "path": "code/single_fracture/plot_results.py",
+        "snapshot": "s\\code\\single_fracture\\plot_results.py",
+        "sha256": "b87fd489ba786fd291bac4a97a375088a113d0f986c6a8679f4e72ee359cde23"
+      },
+      {
+        "path": "code/single_fracture/prepare_same_field_layers.py",
+        "snapshot": "s\\code\\single_fracture\\prepare_same_field_layers.py",
+        "sha256": "3a4c5a437faed889f2c087e37f4ac9481d5a394bf2c2ac8407209c7183285448"
+      },
+      {
+        "path": "code/single_fracture/prepare_same_field_thickness.py",
+        "snapshot": "s\\code\\single_fracture\\prepare_same_field_thickness.py",
+        "sha256": "c11054aeb54730950aac98ea3a607cc51a3297e05edf63f9fb9060f4396a98cf"
+      },
+      {
+        "path": "code/single_fracture/run.py",
+        "snapshot": "s\\code\\single_fracture\\run.py",
+        "sha256": "d995f0c4ca96dd01ca1c64de01008d175b8062c425eaa7de9277bf90d816990f"
+      },
+      {
+        "path": "code/single_fracture/scheduled_time_steps.py",
+        "snapshot": "s\\code\\single_fracture\\scheduled_time_steps.py",
+        "sha256": "17cf2b9f5a31d38ab9c2e12722b2c4fa4aeb7aa38082080a075ff581a97f41f8"
+      },
+      {
+        "path": "code/single_fracture/solver_compat.py",
+        "snapshot": "s\\code\\single_fracture\\solver_compat.py",
+        "sha256": "fc44edd3c494c041f84c1e20dce05b8131d9d02f289a118d3d39d574a10929e7"
+      },
+      {
+        "path": "code/single_fracture/tabulated_geology.py",
+        "snapshot": "s\\code\\single_fracture\\tabulated_geology.py",
+        "sha256": "29372c466aa1f60fbc11b8a2b13bd4e6f8053f49fb8fad143dba285cb0be133e"
+      },
+      {
+        "path": "code/single_fracture/test_active_index_cache.py",
+        "snapshot": "s\\code\\single_fracture\\test_active_index_cache.py",
+        "sha256": "aa7b71779e1c4b606ffbbe3711954a19f9e4890cb8ebf74f78b3c9440c29cd8f"
+      },
+      {
+        "path": "code/single_fracture/test_b106_extended_geology.py",
+        "snapshot": "s\\code\\single_fracture\\test_b106_extended_geology.py",
+        "sha256": "70772ee649de35dc1ce1ad4bcaff8c94c2346f393c87b66f14ae98a5ebcfd52d"
+      },
+      {
+        "path": "code/single_fracture/test_b106_geology.py",
+        "snapshot": "s\\code\\single_fracture\\test_b106_geology.py",
+        "sha256": "48f62dff418ebe5852299b2338d2afd1b0a0a0385acac27fb8e60ac0546912cd"
+      },
+      {
+        "path": "code/single_fracture/test_backend_lifecycle.py",
+        "snapshot": "s\\code\\single_fracture\\test_backend_lifecycle.py",
+        "sha256": "9c1d350eec9d7865976f06ff30b9c0a195962d9a4d7035e56b48154e41a4875b"
+      },
+      {
+        "path": "code/single_fracture/test_cellwise_material_adapter.py",
+        "snapshot": "s\\code\\single_fracture\\test_cellwise_material_adapter.py",
+        "sha256": "cfcf88ddfa626765b8fda5f6a9b00d5d456611f73ecdf940a46bd615691ee1b1"
+      },
+      {
+        "path": "code/single_fracture/test_ehl_operator_cache.py",
+        "snapshot": "s\\code\\single_fracture\\test_ehl_operator_cache.py",
+        "sha256": "c01708399b402b4a645268850d3f2a1b3d88d8c946a05b0b4af43239314f555d"
+      },
+      {
+        "path": "code/single_fracture/test_front_state_consistency.py",
+        "snapshot": "s\\code\\single_fracture\\test_front_state_consistency.py",
+        "sha256": "12830ec78aa633633d83d6b9cb2817b3347e28736629f3674167febe11366f66"
+      },
+      {
+        "path": "code/single_fracture/test_geology.py",
+        "snapshot": "s\\code\\single_fracture\\test_geology.py",
+        "sha256": "2674d1f96548dbf4788aa463ab7aeab67999d2701a478dffb71767e2981ae8a8"
+      },
+      {
+        "path": "code/single_fracture/test_gpu_elasticity.py",
+        "snapshot": "s\\code\\single_fracture\\test_gpu_elasticity.py",
+        "sha256": "aeaf938aab44dc726bbb6d315f306d7d3a2e4a1bb985d124ad6239312682f91b"
+      },
+      {
+        "path": "code/single_fracture/test_mapped_geology.py",
+        "snapshot": "s\\code\\single_fracture\\test_mapped_geology.py",
+        "sha256": "e1501ce4923aaa6dec83211e71f5c4bd3bd6c1c5b01e94c2900325b9a43ec146"
+      },
+      {
+        "path": "code/single_fracture/test_material_sampling.py",
+        "snapshot": "s\\code\\single_fracture\\test_material_sampling.py",
+        "sha256": "fc1eee8439089af0d222f93c4e6ea8602adb6db5ea37a69c497e849fc2c3ffc3"
+      },
+      {
+        "path": "code/single_fracture/test_output_history.py",
+        "snapshot": "s\\code\\single_fracture\\test_output_history.py",
+        "sha256": "5efc344ce7cc094a4317c7c432f2a52dd4946658eb9ce60d9bdaf519c64fcb7f"
+      },
+      {
+        "path": "code/single_fracture/test_scheduled_time_steps.py",
+        "snapshot": "s\\code\\single_fracture\\test_scheduled_time_steps.py",
+        "sha256": "5d4ce567ff7f027812cf29dfb190706a3a215f9878fbdfa57d5a065719d7fb79"
+      },
+      {
+        "path": "code/single_fracture/test_solver_compat.py",
+        "snapshot": "s\\code\\single_fracture\\test_solver_compat.py",
+        "sha256": "d756000041852a851875295fd82f95f5c1f4e839a3e4fef0cc433aa4aa4631b8"
+      },
+      {
+        "path": "code/single_fracture/test_validation_geometry.py",
+        "snapshot": "s\\code\\single_fracture\\test_validation_geometry.py",
+        "sha256": "efddd03237131c908b7564662dd4eaafb264cdb065187876a8bcc793e3d7e41f"
+      },
+      {
+        "path": "code/single_fracture/test_validation_material_coefficients.py",
+        "snapshot": "s\\code\\single_fracture\\test_validation_material_coefficients.py",
+        "sha256": "001e43dfd76aa818821052821efa09849e6bce51812498a1997b3a759e3b4235"
+      },
+      {
+        "path": "code/single_fracture/test_vertical_sections.py",
+        "snapshot": "s\\code\\single_fracture\\test_vertical_sections.py",
+        "sha256": "65f8920e0820188edcca351ec42795e16e64168b8e7f2fdc9acf060061fa54c3"
+      },
+      {
+        "path": "code/single_fracture/validate_results.py",
+        "snapshot": "s\\code\\single_fracture\\validate_results.py",
+        "sha256": "e4f75b7a3b183587db7e2b0592829042d7a4c817afa52e6072770374bdcbfa77"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/HF_reference_solutions.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\HF_reference_solutions.py",
+        "sha256": "0303a1c86c826546942ac26a1d65968721c97ab2c3ee71de057446c31ea899bc"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/__init__.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/controller.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\controller.py",
+        "sha256": "e967bfe307dde475f0d118b06299def82c488eca87540b9bc967a7fac26542dd"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/custom_functions.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\custom_functions.py",
+        "sha256": "964e4b236ca6c7a0e7855cd8aa117c9b9139c0dbc5494989392d2140a838cc92"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/default_parameters.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\default_parameters.py",
+        "sha256": "f64de8673307d43905e72b4ba96c3cac09f7351d4ac36703522deda7941bf582"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/fluid/__init__.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fluid\\__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/fluid/fluid_model.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fluid\\fluid_model.py",
+        "sha256": "fcbd513b26d620dd0c99549d4386b0bc7da839d4869c3a7f9774fd852fe598c4"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/fluid/fluid_prop.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fluid\\fluid_prop.py",
+        "sha256": "f2dbba36802aee3617535c40c203bd9b2fc36e8dd6242b8358109cb6cb50ce3f"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/fluid/reyNumb.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fluid\\reyNumb.py",
+        "sha256": "21c33337f8e8f428ad063618f2e676ed2bc69435cdd9b742da18d09ef62639e9"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/fracture.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fracture.py",
+        "sha256": "3e5ec08d151a25e428e55642575da8ceaa09fd8ac6e34f8dc839546b2abf7561"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/fracture_obj/__init__.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fracture_obj\\__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/fracture_obj/fracture.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fracture_obj\\fracture.py",
+        "sha256": "854b2736805d3e80ff13cc8bfb5264a53776fd4edbb1f22665d23c41e0010d1d"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/fracture_obj/fracture_initialization.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fracture_obj\\fracture_initialization.py",
+        "sha256": "bef12e46929ad1280a16047c7e66f1c217b37c792052897865e80726797c79c0"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/level_set/FMM.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\level_set\\FMM.py",
+        "sha256": "54c731bcd5787e4d2629aaa9d7d903908d452e885ba13b957ac1fff9cd11a227"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/level_set/__init__.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\level_set\\__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/level_set/anisotropy.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\level_set\\anisotropy.py",
+        "sha256": "ba4f7a998228a4bef62dd5a75f2844801429c9d92fccbfe095c321ec56c9ed85"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/level_set/continuous_front_reconstruction.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\level_set\\continuous_front_reconstruction.py",
+        "sha256": "41583ca07945dbcf4deaf5638eda9bfbeff74e8b8409a332b74ac9875c3ac6d0"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/level_set/discontinuous_front_reconstruction.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\level_set\\discontinuous_front_reconstruction.py",
+        "sha256": "b2e5ca6af263f36cb845673a2b6d753cf15a3b1b9451c14381883849cc5703e2"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/level_set/level_set_utils.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\level_set\\level_set_utils.py",
+        "sha256": "4aa594b995ca425c8458d10162bb1bba116b9707936e409fba1ba46db4dd31cc"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/linear_solvers/__init__.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\linear_solvers\\__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/linear_solvers/linear_direct_solver.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\linear_solvers\\linear_direct_solver.py",
+        "sha256": "bafc89fcf04b33dcd0ce72a71e248d9353e4072be497c36a2c2b198463a5c342"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/linear_solvers/linear_iterative_solver.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\linear_solvers\\linear_iterative_solver.py",
+        "sha256": "066eea9099a4695ed7365c4ed0cabd5f077583e19c07b267c1a377180c33f0f4"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/linear_solvers/linear_solver.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\linear_solvers\\linear_solver.py",
+        "sha256": "3df338efddbe9ebf0401476e549f9f28ebc767eb157dc1c34411c5283ce69ae0"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/linear_solvers/preconditioners/__init__.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\linear_solvers\\preconditioners\\__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/linear_solvers/preconditioners/prec_back_subst_EHL.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\linear_solvers\\preconditioners\\prec_back_subst_EHL.py",
+        "sha256": "9b670d92e603a29d963d7ed1a013393003cfdf20f9d0af4bc9d53d1f2e790769"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/linear_solvers/preconditioners/preconditioner.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\linear_solvers\\preconditioners\\preconditioner.py",
+        "sha256": "1346493dc476ed0c831b3adde4a3693975e16c824d8f2435db9d945c96e2d4a1"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/mesh.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\mesh.py",
+        "sha256": "0794a1cae054301f0cbec7660798a2e7ef1f160aa7fd30d184ee7a59021543d5"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/mesh_obj/__init__.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\mesh_obj\\__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/mesh_obj/mesh.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\mesh_obj\\mesh.py",
+        "sha256": "11e305e31c177317fb05b73231bb9cb6cbc18b20ca51388bcdf4c65b624d89b3"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/mesh_obj/remesh.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\mesh_obj\\remesh.py",
+        "sha256": "a90303bd6adf5611f1f44ecfe1206587601e2c2c9d116c86390d7b6ecc9854f5"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/mesh_obj/symmetry.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\mesh_obj\\symmetry.py",
+        "sha256": "955d5a801a221cbaf9ec476b8fa673c76af89b7f01aff658998826d7c767e2e7"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/non_linear_solvers/__init__.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\non_linear_solvers\\__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/non_linear_solvers/anderson.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\non_linear_solvers\\anderson.py",
+        "sha256": "e8b1f69f6f971ed656863b40aefa7d3da9d5421f7905377933d4a5a3a4f0e372"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/non_linear_solvers/picard_newton.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\non_linear_solvers\\picard_newton.py",
+        "sha256": "3d55f0af7f86752b3791dad967ffa556bb5da2e26db1a42cf28cf1db16971ef6"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/properties.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\properties.py",
+        "sha256": "216d4132f1cb006f7e245b420ccb7599e1ff2eac0207a12319f1afb44007f693"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/solid/__init__.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/solid/elasticity_Transv_Isotropic.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_Transv_Isotropic.py",
+        "sha256": "ec3e0c534bf6c7a4db841719111683a7c2c2145355ff2f531626f4b7f84bb475"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/solid/elasticity_boundary_effect_HMAT_hook.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_boundary_effect_HMAT_hook.py",
+        "sha256": "4a9a9389b0136fe29a95f83c57bb44454819f3db969ae87f49d6bc8b0f0be082"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/solid/elasticity_boundary_effect_get_traction.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_boundary_effect_get_traction.py",
+        "sha256": "17d7144d35c46ed444dcf09e15a01fdd2a9d9465c8015d014ed38fc1dbb2c41f"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/solid/elasticity_isotropic.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_isotropic.py",
+        "sha256": "a39f8fefe13c334858bc2a473505cb0f6e9b789ff4a88e04565cfe8bd58cf7ff"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/solid/elasticity_isotropic_HMAT_hook.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_isotropic_HMAT_hook.py",
+        "sha256": "3e3242560b9a35f7650a380a71e1c6c29a763bcfce2de8236ad4282da8e74801"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/solid/elasticity_isotropic_symmetric.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_isotropic_symmetric.py",
+        "sha256": "c4db49b74169d8c59d9c5163d32fe14939e96027b6b2c0a3d7048fff20e55555"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/solid/elasticity_kernels/__init__.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/solid/elasticity_kernels/isotropic_R0_elem.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R0_elem.py",
+        "sha256": "300cd8b24fdb9c1a6fa91026393c13a354010f379093550761a313ff75aabf75"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/solid/elasticity_kernels/isotropic_R4_elem.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+        "sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/solid/elasticity_tip_correction.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_tip_correction.py",
+        "sha256": "e9f93d45a5ea55fc67695c2939e7789ec9fca4deb62bfebbb9d80695d542d327"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/solid/elasticity_toeplitz.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_toeplitz.py",
+        "sha256": "d300c058a46719b35a5c39b7082dde0795a2c517405a4d9fb466549adbcb0ca7"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/solid/solid_prop.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\solid_prop.py",
+        "sha256": "2aaa9c5cd86f56432c0cbc9f683528a28f228e4ac08aa232dd7b77b2ffb7c66f"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/systems/__init__.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/systems/explicit_RKL.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\explicit_RKL.py",
+        "sha256": "ac5772a108db27b60cb4324ab6cc1dfc55d156e8987024ebdf81d45345a42427"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/systems/make_sys_back_subst_EHL.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\make_sys_back_subst_EHL.py",
+        "sha256": "2969e6e2e732493e6d451f1dfea2846e58d12f2b1056f241b9452de892188b1b"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/systems/make_sys_common_fun.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\make_sys_common_fun.py",
+        "sha256": "c161c062436217d8c5dd504667a810e960bbd2dbacaade57d2aeaa7ac5f138f5"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/systems/make_sys_monolithic_EHL.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\make_sys_monolithic_EHL.py",
+        "sha256": "02d243f950b5966eca3440d69b5c2df61eb09f690e636947ec0c9c7902411046"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/systems/make_sys_volume_and_load_control.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\make_sys_volume_and_load_control.py",
+        "sha256": "7cf91407c1b232a12c8da2a1dba19217fc375dda3608e2a7cd914780b082a6ff"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/systems/sol_sys_EHL.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\sol_sys_EHL.py",
+        "sha256": "1995d58db8a6178196c7925dcae719e3c7321e479ea49b400253475b84bba0d9"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/systems/sol_sys_dispatcher.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\sol_sys_dispatcher.py",
+        "sha256": "8060379f22ddbe096e04d1a7fde00fb786d33a8e8395735b87f2b0d4b666a0b9"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/systems/sol_sys_volume_and_load_control.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\sol_sys_volume_and_load_control.py",
+        "sha256": "c2a0f8aca4046b889406f20b86a7d8908a64ee415b1fd1a68a4038a7dbde70e6"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/time_step/__init__.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\time_step\\__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/time_step/ts_explicit_front.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\time_step\\ts_explicit_front.py",
+        "sha256": "9aa71d8196485a489a6e5d7bf97bfaa87b4afd6379a6fdeaee4c1aa8e6eb5e15"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/time_step/ts_implicit_front/__init__.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\time_step\\ts_implicit_front\\__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/time_step/ts_implicit_front/inj_extended_footprint.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\time_step\\ts_implicit_front\\inj_extended_footprint.py",
+        "sha256": "afb1f9adc52559c257c887edc65eb721921b7777997da67bb6246400bbc31855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/time_step/ts_implicit_front/inj_same_footprint.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\time_step\\ts_implicit_front\\inj_same_footprint.py",
+        "sha256": "164ce4cb7a7be6779784463ea63652ce5414053909aec279def5753f958ad39d"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/time_step/ts_solution.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\time_step\\ts_solution.py",
+        "sha256": "40dcb6fe30ea349089855a52d78d56a039a0e2545378ee7466abb604ec260e47"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/time_step/ts_toughess_direction_loop.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\time_step\\ts_toughess_direction_loop.py",
+        "sha256": "eb853907043ecdc0ee19e605e69385ac0c838a73071a004ff0514f9d1cc0df1c"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/tip/__init__.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\tip\\__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/tip/tip_inversion.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\tip\\tip_inversion.py",
+        "sha256": "7a0899126f8afd8706a5bd82cb924ea9161c84ff26418e55bb00d966a155f68c"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/tip/volume_integral.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\tip\\volume_integral.py",
+        "sha256": "a1fc630064158367ec700ffec7a45fa526a8b9df84089b15cf2636dd861c32c6"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/utilities/__init__.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\utilities\\__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/utilities/labels.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\utilities\\labels.py",
+        "sha256": "d4588cd7b7ba86a879a2e31da35865c2fee892db1d95e86c889585b963572054"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/utilities/postprocess_fracture.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\utilities\\postprocess_fracture.py",
+        "sha256": "e716e47b018f16a3d052d2a48b58c5c6d93a68032e67e5a300111c0e275fe712"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/utilities/postprocess_performance.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\utilities\\postprocess_performance.py",
+        "sha256": "7e356f0abe33e883d7189502348af37022224ab40be8b48e5f648bb3b98055e0"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/utilities/utility.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\utilities\\utility.py",
+        "sha256": "3db9603b20b729d3cf29c9efab6f8a322e0e391283d2e45f853d2f58ccce6ec2"
+      },
+      {
+        "path": "code/single_fracture/vendor/PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5/pyfrac/utilities/visualization.py",
+        "snapshot": "s\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\utilities\\visualization.py",
+        "sha256": "686d669586554a1ada8f1f6ff27400b47acaaca5eb13e3640c20c5dcffe03849"
+      },
+      {
+        "path": "code/stop_numeric_floor_pilot.py",
+        "snapshot": "s\\code\\stop_numeric_floor_pilot.py",
+        "sha256": "22ffd963c618092612f14e40bf6b568d79d7d6667897f710d9915dd100c79b22"
+      },
+      {
+        "path": "code/test_chain_invariants.py",
+        "snapshot": "s\\code\\test_chain_invariants.py",
+        "sha256": "e031b19da4fe931ac158e2093612015829867fc1001b814821482499a6793426"
+      },
+      {
+        "path": "code/verified_linear_fallback.py",
+        "snapshot": "s\\code\\verified_linear_fallback.py",
+        "sha256": "14da8c330f4499cd604b0f2bf3174827210b73609275600009cca54e4c5e6070"
+      },
+      {
+        "path": "code/verify_hydraulic.py",
+        "snapshot": "s\\code\\verify_hydraulic.py",
+        "sha256": "d3ed3e56604939d9f202ff3877b5b5d70cfb96e4273db86c3323befd8a28431a"
+      },
+      {
+        "path": "code/verify_productivity.py",
+        "snapshot": "s\\code\\verify_productivity.py",
+        "sha256": "430e449df2257a587d41919c443f12267112860fa71218b86ada288cb5a4a90a"
+      },
+      {
+        "path": "common.py",
+        "snapshot": "s\\common.py",
+        "sha256": "92f1e47cfdc0fab48de2b1ef84e850abd410eb465c52e3fb100b649bab223222"
+      },
+      {
+        "path": "cumulative_pause.py",
+        "snapshot": "s\\cumulative_pause.py",
+        "sha256": "867e40e0e2b4fa4e121c6d25b6c72285b94356e2176768802570a1863fcd797a"
+      },
+      {
+        "path": "failed_attempt_memo.py",
+        "snapshot": "s\\failed_attempt_memo.py",
+        "sha256": "98a1e6c06dfef2e35301f90c3d13d73d46333400313ea3de5ff39fdb3a8834c2"
+      },
+      {
+        "path": "manager.py",
+        "snapshot": "s\\manager.py",
+        "sha256": "152c26f4c014e78c0bcbb3ccde3d29cede752954803e0498b77f16d93a8b0789"
+      },
+      {
+        "path": "manager_batch.py",
+        "snapshot": "s\\manager_batch.py",
+        "sha256": "6262cdc4ec91b254164c944d164e08ed601390f1ff175a176495d7646ffd1954"
+      },
+      {
+        "path": "manager_v2.py",
+        "snapshot": "s\\manager_v2.py",
+        "sha256": "0928c31dc72c392c91cd2b98bf5a0b6fe15ca32a900e2d0586a1e6b52c86f5b1"
+      },
+      {
+        "path": "prepare_batch.py",
+        "snapshot": "s\\prepare_batch.py",
+        "sha256": "352e885d9e914d371fd90129fc52fbe375c2ff1c6ac5305454a4a0296dade151"
+      },
+      {
+        "path": "prepare_batch_v2.py",
+        "snapshot": "s\\prepare_batch_v2.py",
+        "sha256": "fa7f9e6173922367fc4b2ece8b708b416ae2bf54000697a10a349fc22aa07968"
+      },
+      {
+        "path": "prepare_inputs.py",
+        "snapshot": "s\\prepare_inputs.py",
+        "sha256": "04ef15b0671d16a487433abc5d28f306bfb8e3b3b603b39b3bf2b0e4b925c9cc"
+      },
+      {
+        "path": "prepare_trial.py",
+        "snapshot": "s\\prepare_trial.py",
+        "sha256": "039a0a0f08cc5c881270523853c483940fc66b6ff8f9a128067db3452253c719"
+      },
+      {
+        "path": "prepare_trial2.py",
+        "snapshot": "s\\prepare_trial2.py",
+        "sha256": "f89a469c2f6dd5f9ca3e113d6f8862dafc48cab8a36d0d06febfccb04cf70524"
+      },
+      {
+        "path": "prepare_u099.py",
+        "snapshot": "s\\prepare_u099.py",
+        "sha256": "fbbbc3ed4970438e03efc0df319675cbbfb63521b9bab14ab102d1a99a7eefb3"
+      },
+      {
+        "path": "reporting.py",
+        "snapshot": "s\\reporting.py",
+        "sha256": "9f2edc4c56d801b3142daa59ba19ac7ddb793eb80bf6703a5e9cefaa29497b61"
+      },
+      {
+        "path": "short_numba_cache.py",
+        "snapshot": "s\\short_numba_cache.py",
+        "sha256": "8c09ea7a9181a905a921610c1f22ae08e67d056edbe6bcf03a45ade9cc8c9eed"
+      },
+      {
+        "path": "snapshot_path_adapter.py",
+        "snapshot": "s\\snapshot_path_adapter.py",
+        "sha256": "74e90efb5ee81ac63dba45b82b52020b2ef9393bd4821cb5144fa727ebb2e26b"
+      },
+      {
+        "path": "terminal_inputs.py",
+        "snapshot": "s\\terminal_inputs.py",
+        "sha256": "c84f4c57965dc15e2d4ba55c16aba9967e16a8357cae6d602dacd0915fad685a"
+      },
+      {
+        "path": "trial_runner.py",
+        "snapshot": "s\\trial_runner.py",
+        "sha256": "b8127c487cbcd5504f0b39499024404aaa2f6399fa07ee75cca38c314030ba49"
+      },
+      {
+        "path": "trial_runner_v2.py",
+        "snapshot": "s\\trial_runner_v2.py",
+        "sha256": "7d900adfee3478cdcfb13c61bd5ced7adf04062371a0577fc93d24d5e69af30c"
+      }
+    ]
+  },
+  "failure": null
+}

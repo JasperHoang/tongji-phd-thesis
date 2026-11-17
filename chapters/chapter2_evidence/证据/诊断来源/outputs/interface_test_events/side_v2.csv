@@ -1,0 +1,11 @@
+﻿events,class,test,n_cases,n_parents,n_cells,T_obs,T_null_mean,direction,parent_level_p_two_sided_overstates_independence,case_sign_effect_vs_against,case_sign_ties,case_sign_p_two_sided,case_wilcoxon_p_two_sided,top3_cases_share_of_excess
+any,barrier_ahead,side,36,2713,8624,0.0133,0.0831,depleted,0.0,"[1, 32]",3,0.0,2e-06,
+any,drop_ahead,side,36,2713,0,0.0319,0.0452,depleted,0.0024,"[7, 15]",14,0.133801,0.011484,
+any,in_after_rise,side,36,2713,0,0.7388,0.3375,enriched,0.0,"[29, 7]",0,0.000313,1e-06,0.167
+any,in_after_drop,side,36,2713,0,0.0831,0.038,enriched,0.0,"[10, 9]",17,1.0,0.566305,1.07
+any,none,side,36,2713,0,0.133,0.4962,depleted,0.0,"[4, 32]",0,2e-06,0.0,
+infeasible,barrier_ahead,side,36,1056,1543,0.0016,0.0944,depleted,0.0,"[1, 28]",7,0.0,0.0,
+infeasible,drop_ahead,side,36,1056,0,0.041,0.045,depleted,0.6192,"[8, 11]",17,0.647606,0.220852,
+infeasible,in_after_rise,side,36,1056,0,0.7779,0.3426,enriched,0.0,"[30, 6]",0,7e-05,0.0,0.16
+infeasible,in_after_drop,side,36,1056,0,0.0921,0.0393,enriched,0.0,"[7, 9]",20,0.803619,0.872118,0.996
+infeasible,none,side,36,1056,0,0.0875,0.4787,depleted,0.0,"[1, 35]",0,0.0,0.0,

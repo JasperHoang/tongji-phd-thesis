@@ -1,0 +1,52 @@
+{
+  "recovery_call_count": 10,
+  "recovered_internal_candidate_count": 10,
+  "accepted_recovery_steps": 5,
+  "accepted_recovery_time_s": 2.299999999999997,
+  "accepted_tail_time_s": 19.999999999999993,
+  "recovery_fraction_of_accepted_tail_time": 0.1149999999999999,
+  "accepted_state_keys": [
+    [
+      117.9,
+      "8baa4ad363aaf8a6051d131ca91cc4672b4d0f2103e79e40d205270ae43154e9",
+      "bdd284f7d7e04d47da469cbc1ddc458cfb5b53e3f8568f102c2916661bfe75c2"
+    ],
+    [
+      118.4,
+      "146f981d9649dcace9193cf3354c59663b4fda3aad6ee2f39ec8895d446efb5c",
+      "2cc8290108b1f5b577a456cc04d433c9a5ea4fde3794bcca9cb86b21916fbd55"
+    ],
+    [
+      118.9,
+      "7a08635ed876ed5332d0ced29b0016daab09baf90b3182ffe8c3ae7d82cb3c3b",
+      "26acb0bbc6949178fbe47af831b1aab5d55478501c0f90cd6172d1cfd140fed2"
+    ],
+    [
+      119.4,
+      "d709830eb4a6b16e4db55e18307a640d55ef64e6786fdbe61cf4e43d5bb71b33",
+      "932c6622056f174c137efa480627b3dbe8ea96492a7f0521fd669c0af9fea67a"
+    ],
+    [
+      120.0,
+      "cf2dd611756020e8572ae511886a073cc940097cbf5144e9977437bf2c84b00d",
+      "a1625fc9a21c026d10a530d4b548dd08ad18d8d0435ff3e21be0d09e0c51ceea"
+    ]
+  ],
+  "approximation": "Front temporarily held only when original extended solve returns status5; native same-footprint equations re-solved. Not original propagation convergence.",
+  "calls_are_not_accepted_step_counts": true,
+  "pressure_clipped": false,
+  "outer_guards_and_supply_certificate_retained": true,
+  "checkpoint_time_s": 100.0,
+  "new_segment": {
+    "checkpoint_time_s": 100.0,
+    "accepted_recovery_steps": 5,
+    "accepted_recovery_time_s": 2.299999999999997,
+    "accepted_tail_time_s": 19.999999999999993,
+    "recovery_fraction_of_accepted_tail_time": 0.1149999999999999
+  },
+  "selected_recovery_start_s": 100.0,
+  "inherited_prefix_known": true,
+  "approximation_scope": "Cumulative selected recovery interval; inherited prefix filtered by accepted state_key",
+  "inherited_segments": [],
+  "inherited_accepted_state_keys": []
+}

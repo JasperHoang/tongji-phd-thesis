@@ -1,0 +1,20 @@
+{
+  "scope": "new_native6_continuation_segment_only",
+  "checkpoint_time_s": 100.0,
+  "native6_call_count": 1,
+  "recovered_candidate_count": 1,
+  "accepted_recovery_steps": 1,
+  "accepted_recovery_time_s": 0.34252981313737535,
+  "accepted_tail_time_s": 19.999999999999993,
+  "recovery_fraction_of_accepted_tail_time": 0.017126490656868772,
+  "accepted_state_keys": [
+    [
+      117.600457087,
+      "ffc6fe7598c15305cef5ca0a8fee9e57a7187ee709a6765000d7690220fc4e87",
+      "e29192dc1f3f19ae647cad0d38162e0421451ede8cb2c98e7c04d802f3b6094e"
+    ]
+  ],
+  "calls_are_not_accepted_steps": true,
+  "original_status5_summary_remains_separate": true,
+  "approximation": "Native status6 remains recorded; same-footprint EHL re-solved at the real dt. Not native front convergence."
+}

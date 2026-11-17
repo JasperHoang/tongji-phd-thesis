@@ -1,0 +1,110 @@
+{
+  "source_type": "derived",
+  "cases": {
+    "2019": {
+      "case": 2019,
+      "original_run": "z2019_5ff6424b",
+      "t_B": 43.457444023521184,
+      "t_eval": 65.18616603528177,
+      "T_stop": 90.34448833020528,
+      "snapshot_index": 3,
+      "source_config": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\configs_heterogeneous_q030_t120\\z2019.json",
+      "source_sha256": "1811bfb9ab1473afc721ea78a279f10f0c441da3b04076204693ed96d4ebc4dd",
+      "layers": [
+        {
+          "name": "D25 9号煤泥质主夹矸",
+          "top_depth_m": 2028.0,
+          "bottom_depth_m": 2028.25,
+          "stress_pa": 36500000.0,
+          "stress_background_reference_pa": 0.0,
+          "toughness_pa_sqrt_m": 600000.0,
+          "carter_m_sqrt_s": 3e-06
+        },
+        {
+          "name": "D26 9号煤砂质主夹矸",
+          "top_depth_m": 2028.25,
+          "bottom_depth_m": 2028.5,
+          "stress_pa": 36500000.0,
+          "stress_background_reference_pa": 0.0,
+          "toughness_pa_sqrt_m": 600000.0,
+          "carter_m_sqrt_s": 3e-06
+        }
+      ],
+      "replacement_stress_pa": 34200000.0,
+      "intervention_is_synthetic": true,
+      "source_type": "derived"
+    },
+    "2067": {
+      "case": 2067,
+      "original_run": "z2067_d31c901d",
+      "t_B": 15.08484755977079,
+      "t_eval": 22.627271339656183,
+      "T_stop": 30.34448833020528,
+      "snapshot_index": 1,
+      "source_config": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\configs_heterogeneous_q030_t120\\z2067.json",
+      "source_sha256": "3428ffd37547add949fe0d0e8a0dbbda96ce3175a7da97d9c17f7c9f0f101b7b",
+      "layers": [
+        {
+          "name": "C15 本溪组局部薄层灰岩",
+          "top_depth_m": 2072.0,
+          "bottom_depth_m": 2074.0,
+          "stress_pa": 42000000.0,
+          "stress_background_reference_pa": 0.0,
+          "toughness_pa_sqrt_m": 600000.0,
+          "carter_m_sqrt_s": 3e-06
+        }
+      ],
+      "replacement_stress_pa": 40000000.0,
+      "intervention_is_synthetic": true,
+      "source_type": "derived"
+    },
+    "2070": {
+      "case": 2070,
+      "original_run": "z2070_ceea3cdb",
+      "t_B": 5.640649551714971,
+      "t_eval": 10.640649551714972,
+      "T_stop": 30.34448833020528,
+      "snapshot_index": 1,
+      "source_config": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\configs_heterogeneous_q030_t120\\z2070.json",
+      "source_sha256": "3a5d28e3dcaa1b51c06559b8d99c9f77f6e489b0bdcaaba1063dc6d589a2faf2",
+      "layers": [
+        {
+          "name": "C15 本溪组局部薄层灰岩",
+          "top_depth_m": 2072.0,
+          "bottom_depth_m": 2074.0,
+          "stress_pa": 42000000.0,
+          "stress_background_reference_pa": 0.0,
+          "toughness_pa_sqrt_m": 600000.0,
+          "carter_m_sqrt_s": 3e-06
+        }
+      ],
+      "replacement_stress_pa": 40000000.0,
+      "intervention_is_synthetic": true,
+      "source_type": "derived"
+    },
+    "2079": {
+      "case": 2079,
+      "original_run": "z2079_76582d11",
+      "t_B": 21.127801868031835,
+      "t_eval": 31.69170280204775,
+      "T_stop": 60.34448833020528,
+      "snapshot_index": 2,
+      "source_config": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\configs_heterogeneous_q030_t120\\z2079.json",
+      "source_sha256": "1349d4809125692b9954c6ba34473a8759f8107b6109960858fad378131ea14c",
+      "layers": [
+        {
+          "name": "C15 本溪组局部薄层灰岩",
+          "top_depth_m": 2072.0,
+          "bottom_depth_m": 2074.0,
+          "stress_pa": 42000000.0,
+          "stress_background_reference_pa": 0.0,
+          "toughness_pa_sqrt_m": 600000.0,
+          "carter_m_sqrt_s": 3e-06
+        }
+      ],
+      "replacement_stress_pa": 41000000.0,
+      "intervention_is_synthetic": true,
+      "source_type": "derived"
+    }
+  }
+}

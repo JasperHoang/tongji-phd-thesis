@@ -1,0 +1,50 @@
+﻿case,cell_id,tier,mechanism,evidence_quote
+1965m,12782,A,true_multi_root,m 短边被约 7.5946e−8 m 的端点合并阈值抹去；12782 的四个交点是真根；12944 真实部分湿润面积
+1965m,12944,A,geometry_rejection_area_rounding,−8 m 的端点合并阈值抹去；12782 的四个交点是真根；12944 真实部分湿润面积被 binary64 舍入为满
+1968m,13749,A,multi_segment_unsupported,m：单个网格需要多条前缘线段，当前表示不支持  Cell 13749 requires more than one
+1989m,6545,A,contact_cycle,上一轮 below_wc 标记锁住重开格的流动系数；修正后 6545 仍在第二步接触循环。  **处理、验证和边界：
+1998m,14574,A,supply_infeasible,最终7格负压min−1.9273e15Pa，limited中14574–76供液不可行且release空。原有效3.4008
+1998m,14575,A,supply_infeasible,最终7格负压min−1.9273e15Pa，limited中14574–76供液不可行且release空。原有效3.4008
+1998m,14576,A,supply_infeasible,最终7格负压min−1.9273e15Pa，limited中14574–76供液不可行且release空。原有效3.4008
+1998m,2201,A,negative_required_leakoff,于末接受步的 256 倍，跨推进/停滞分支；较短试算又转到 2201 所需漏失为负。  **处理、验证和边界：**
+2016m,14420,A,contact_cycle,](../README.md)  **难点与现场证据：** 14420 反复加入/释放，未进入外层前缘迭代；问题在内层
+2019m,9874,A,contact_set_switch,于1；9个迭代锚点全部为临时负压。9875为供液不可行单元、9874闭合集切换，均不能冒称残差最大单元。47个前缘试
+2019m,9875,A,supply_infeasible,d)  **难点与现场证据：** 13634 闭合/释放与 9875 尖端供液是不同问题；无证负压试点的低残差不能作
+2019m,9876,A,supply_infeasible,6.0804s自然状态6，0接受；R停56.0036，末供液9876不可行且release空；1403源SHA未变。
+2019m,13634,A,contact_cycle,](../README.md)  **难点与现场证据：** 13634 闭合/释放与 9875 尖端供液是不同问题；无
+2034m,13791,A,supply_infeasible,status5，14705–14708 接触集合重复，另有 13791 供液不足；倍步也有 status6 回溯失败。
+2034m,14705,A,contact_cycle,现场证据：** 固定足迹曾连续 120 次 status5，14705–14708 接触集合重复，另有 13791 供液不足；倍步
+2034m,14706,A,contact_cycle,现场证据：** 固定足迹曾连续 120 次 status5，14705–14708 接触集合重复，另有 13791 供液不足；倍步
+2034m,14707,A,contact_cycle,现场证据：** 固定足迹曾连续 120 次 status5，14705–14708 接触集合重复，另有 13791 供液不足；倍步
+2034m,14708,A,contact_cycle,现场证据：** 固定足迹曾连续 120 次 status5，14705–14708 接触集合重复，另有 13791 供液不足；倍步
+2049m,16481,A,contact_cycle,步长在原same-footprint predictor出现16481接触集合循环，尚未进入组件extended。 |
+2049m,18603,A,supply_infeasible,* 18604 真四根，27850 另试点含伪根；拆组件后 18603/3796 仍缺液，R=0.14983 也不通过。继承格
+2049m,18604,A,true_multi_root,](../README.md)  **难点与现场证据：** 18604 真四根，27850 另试点含伪根；拆组件后 1
+2049m,21979,A,geometry_rejection_inherited_quad,3/3796 仍缺液，R=0.14983 也不通过。继承格 21979 成四边形，旧 U1 只支持三角形；贴边积分点浮
+2052m,6186,A,supply_infeasible,](../README.md)  **难点与现场证据：** 6186 储液超过实际流入；R 下降不保证供液。q96
+2052m,6338,A,negative_required_leakoff,"tip 6186, later tips 6369 and 6338 | Queue behind the sing"
+2052m,6369,A,negative_required_leakoff,"e; first tip 6186, later tips 6369 and 6338 | Queue behind"
+2052m,6358,A,negative_pressure,| | 242 | 2052 | q384原同足迹预测先触发6358–6361负压约束，随后接触14888加入/释放造成精确活
+2052m,6359,A,negative_pressure,| | 242 | 2052 | q384原同足迹预测先触发6358–6361负压约束，随后接触14888加入/释放造成精确活
+2052m,6360,A,negative_pressure,| | 242 | 2052 | q384原同足迹预测先触发6358–6361负压约束，随后接触14888加入/释放造成精确活
+2052m,6361,A,negative_pressure,| | 242 | 2052 | q384原同足迹预测先触发6358–6361负压约束，随后接触14888加入/释放造成精确活
+2052m,8104,A,supply_infeasible,尖端，负required合计−8.60861e-6m³；最坏8104储液1.17620e-6/真实流入1.15247
+2052m,14888,A,contact_cycle,384原同足迹预测先触发6358–6361负压约束，随后接触14888加入/释放造成精确活动集循环，原压力约束EHL拒
+2055m,7151,A,supply_infeasible,.md)  **难点与现场证据：** 早期 7304，后来 7151 成主导：一候选 R=0.639533，但储液
+2055m,7304,A,negative_required_leakoff,./README.md)  **难点与现场证据：** 早期 7304，后来 7151 成主导：一候选 R=0.639
+2058m,8290,A,negative_pressure,99945777 m³，1277行及163完整尾态保留。4格8290–8293；12个已完成失败call的末记录有new-ne
+2058m,8291,A,negative_pressure,99945777 m³，1277行及163完整尾态保留。4格8290–8293；12个已完成失败call的末记录有new-ne
+2058m,8292,A,negative_pressure,99945777 m³，1277行及163完整尾态保留。4格8290–8293；12个已完成失败call的末记录有new-ne
+2058m,8293,A,negative_pressure,99945777 m³，1277行及163完整尾态保留。4格8290–8293；12个已完成失败call的末记录有new-ne
+2058m,14750,A,extreme_local_pressure,600.563秒、0新接受，1301有效源与冻结SHA不变。14750实际当前组装w/f为7247.8981m，两条巨
+2061m,9083,A,supply_infeasible,](../README.md)  **难点与现场证据：** 9083 尖端缺液；一轮 20 次映射 R 从 29.1
+2067m,11189,A,supply_infeasible,./README.md)  **难点与现场证据：** 微步 11189 缺液，另有两格待释放，均在原停滞分支；外残差停
+2019m,10036,B,residual_dominant,3临时负压无证，最佳R30.7729。所有有证点主导残差单元10036；原R≤1未通过、0接受。 | 2026-10-
+2055m,13475,B,residual_dominant,266.344秒；最后R=3.30970722e−5由远端13475主导，7151实际storage=2.88717
+2055m,7624,B,width_coupling_perturbation,018e−9 m³ 大于流入 2.88655e−10 m³；7624/7625 的扰动曾跨受限集合。  **处理、验证和边界：
+2055m,7625,B,width_coupling_perturbation,018e−9 m³ 大于流入 2.88655e−10 m³；7624/7625 的扰动曾跨受限集合。  **处理、验证和边界：
+2052m,6346,B,advance_increase_diagnostic,成／未获得物理可行候选 | 6508/6509目标可闭合，但6346推进增大、固定旧流入下6186缺口扩大至7.80
+2052m,6508,B,perturbation_target,行。 | 已完成一次同源q192/.016有限实际输入配对，6508/6509各±1e-4，保留全部原F/收支/完整signe
+2052m,6509,B,perturbation_target,行。 | 已完成一次同源q192/.016有限实际输入配对，6508/6509各±1e-4，保留全部原F/收支/完整signe
+2049m,18763,B,perturbation_column,R迭代不能解释联合可行输入。 | a172 准备同一新基准的18763/18925两列真实响应：先完整byte回放，再各正负1e-
+2049m,18925,B,perturbation_column,R迭代不能解释联合可行输入。 | a172 准备同一新基准的18763/18925两列真实响应：先完整byte回放，再各正负1e-

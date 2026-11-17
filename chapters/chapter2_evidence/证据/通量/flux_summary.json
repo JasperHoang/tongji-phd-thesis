@@ -1,0 +1,57 @@
+{
+  "protocol_sha256": "236c8cdfd6e0b2095c7ba9d42d3a7ac6cfdea8158c18c3bf8d4c8bb332d8179d",
+  "analytic_checks": [
+    {
+      "case": "constant",
+      "passed": true
+    },
+    {
+      "case": "balanced_throughflow",
+      "passed": true
+    }
+  ],
+  "groups": {
+    "vendor": {
+      "runs": 30,
+      "systems": 494,
+      "rows": 746492,
+      "max_volume_change_m3": 4.815104478333998e-15,
+      "max_change_over_tolerance": 0.08470821380615234,
+      "infeasible_classification_changes": 0,
+      "release_classification_changes": 0,
+      "constant_old_max_m_s": 2.1316282072803006e-14,
+      "constant_new_max_m_s": 0.0,
+      "max_face_asymmetry_relative": 0.0,
+      "max_row_sum_relative": 2.1672146963652384e-16,
+      "high_precision_rows": 1975,
+      "high_precision_improved": 1583,
+      "high_precision_worsened": 116,
+      "max_old_volume_error_m3": 3.801183486906881e-15,
+      "max_new_volume_error_m3": 1.8461317579379032e-19,
+      "source_type": "derived_frozen_state",
+      "scope": "arithmetic evaluation only; no transient solver claim"
+    },
+    "wet_diagnostic": {
+      "runs": 3,
+      "systems": 30,
+      "rows": 93812,
+      "max_volume_change_m3": 6.7391838637353985e-15,
+      "max_change_over_tolerance": 0.11855697631835938,
+      "infeasible_classification_changes": 0,
+      "release_classification_changes": 0,
+      "constant_old_max_m_s": 1.7763568394002505e-14,
+      "constant_new_max_m_s": 0.0,
+      "max_face_asymmetry_relative": 0.0,
+      "max_row_sum_relative": 1.711944986683219e-16,
+      "high_precision_rows": 167,
+      "high_precision_improved": 112,
+      "high_precision_worsened": 15,
+      "max_old_volume_error_m3": 2.944997108555328e-15,
+      "max_new_volume_error_m3": 2.3972740591811116e-19,
+      "source_type": "derived_frozen_state",
+      "scope": "arithmetic evaluation only; no transient solver claim"
+    }
+  },
+  "wall_s": 4.83424599992577,
+  "original_inputs_unchanged": true
+}

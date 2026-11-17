@@ -1,0 +1,100 @@
+{
+  "launch": {
+    "case_id": "u094",
+    "method": "shared_edge_front_pause_area_floor_continuation",
+    "job_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\e94b\\jobs\\u094.json",
+    "job_sha256": "ddc777e2c19daa5aaeaaaac0911f8e34af672406b3294694b9b1f6546078eda9",
+    "utc": "2026-11-12T11:37:28.567290+00:00",
+    "external_gate": {
+      "passed": true,
+      "case_id": "u094",
+      "role": "worker",
+      "job_sha256": "ddc777e2c19daa5aaeaaaac0911f8e34af672406b3294694b9b1f6546078eda9",
+      "checked_utc": "2026-11-12T11:37:28.567290+00:00",
+      "prior_exit_sha256": "1c8d5d35db3701a96c8884ff6a4935b00d912afb89f611919dcb0cd2bf85bbb4",
+      "prior_exit_code_unknown": false,
+      "prior_termination_basis": "Actual e94s3 science1 plus completed/final cleanup and current old identity absence",
+      "host_observation_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\reboot_recovery_1829\\host_observation.json",
+      "host_observation_sha256": "61a2d696e1036778f6248faa41d1d6b9415a26f08186a283598d9ea579c0862c",
+      "current_boot_epoch": 1794474985.8234956,
+      "boot_api_tolerance_s": 2,
+      "fixed_finite_queue": true,
+      "all_32_launched": true,
+      "pending": 0,
+      "batch_state": {
+        "local": "2026-11-12T15:51:39.961045+08:00",
+        "active_slots": 0,
+        "pending": 0,
+        "capacity": 24,
+        "available_GiB": 66.86966705322266
+      },
+      "batch_state_after": {
+        "local": "2026-11-12T15:51:39.961045+08:00",
+        "active_slots": 0,
+        "pending": 0,
+        "capacity": 24,
+        "available_GiB": 66.86966705322266
+      },
+      "science_positions_including_trial": 1,
+      "same_case_processes_excluded": [
+        48452,
+        49232
+      ],
+      "python_process_census": [
+        {
+          "pid": 48452,
+          "ppid": 11360,
+          "create_time": 1794483446.0669525,
+          "command": [
+            "H:\\miniconda3\\envs\\sr311\\python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-u",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/shared_edge_terminal_boundary_u094_preparation_20261112/runtime.py",
+            "--launch",
+            "--job",
+            "G:/博士论文撰写/_模拟计算/B106_分层滤失_120s_20261111/practical_recovery_20261112/domain_extension_recovery_20261112/e94b/jobs/u094.json",
+            "--job-sha",
+            "ddc777e2c19daa5aaeaaaac0911f8e34af672406b3294694b9b1f6546078eda9"
+          ]
+        },
+        {
+          "pid": 49232,
+          "ppid": 48452,
+          "create_time": 1794483446.4261951,
+          "command": [
+            "H:/efm_conda_stable/python.exe",
+            "-I",
+            "-B",
+            "-X",
+            "utf8",
+            "-X",
+            "faulthandler",
+            "-u",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\shared_edge_terminal_boundary_u094_preparation_20261112\\runtime.py",
+            "--worker",
+            "--job",
+            "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\e94b\\jobs\\u094.json",
+            "--job-sha",
+            "ddc777e2c19daa5aaeaaaac0911f8e34af672406b3294694b9b1f6546078eda9"
+          ]
+        }
+      ],
+      "root_coordination": "Original batch is terminal; same boot as actual reboot evidence, visible self/parent, capacity and unique case checks. No dependency on a presentation process remaining alive."
+    },
+    "pins_sha256": "fd09305040533407eb793beaebcda55ea489faff89fb732481f74b78ee491c4e",
+    "hydraulic_validation_passed": false
+  },
+  "receipt": {
+    "returncode": 0,
+    "adapter_active": false,
+    "audit_errors": [],
+    "shared_edge_calls": 8,
+    "external_runtime_gate_required": true,
+    "original_verify_required": true,
+    "hydraulic_validation_passed": false,
+    "original_status5_pause_summary_untouched": true
+  }
+}

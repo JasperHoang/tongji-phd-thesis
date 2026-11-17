@@ -1,0 +1,34 @@
+{
+  "source_type": "derived",
+  "source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\configs_heterogeneous_q030_t120\\z2019.json",
+  "source_sha256": "1811bfb9ab1473afc721ea78a279f10f0c441da3b04076204693ed96d4ebc4dd",
+  "output_sha256": "43fadf6d70ac53be416e55438824943f353ebf34a5ac8e4331079b671eebf91c",
+  "changes": [
+    {
+      "path": [
+        "final_time_s"
+      ],
+      "old": 120.34448833020528,
+      "new": 90.34448833020528
+    },
+    {
+      "path": [
+        "layers",
+        34,
+        "stress_pa"
+      ],
+      "old": 36500000.0,
+      "new": 34200000.0
+    },
+    {
+      "path": [
+        "layers",
+        35,
+        "stress_pa"
+      ],
+      "old": 36500000.0,
+      "new": 34200000.0
+    }
+  ],
+  "intervention_is_synthetic": true
+}

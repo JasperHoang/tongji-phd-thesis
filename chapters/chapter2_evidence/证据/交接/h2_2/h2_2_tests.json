@@ -1,0 +1,645 @@
+{
+  "source_type": "derived",
+  "tests": [
+    {
+      "comparison": "rise",
+      "metric": "K_over_halfwidth_bound",
+      "n_total": 24,
+      "n": 21,
+      "below": 18,
+      "above": 3,
+      "ties": 3,
+      "direction": "lower",
+      "p": 0.0014896392822265625,
+      "wilcoxon_p": 0.0004125792105135785,
+      "holm_p": null
+    },
+    {
+      "comparison": "rise",
+      "metric": "min_edge_ratio",
+      "n_total": 24,
+      "n": 23,
+      "below": 19,
+      "above": 4,
+      "ties": 1,
+      "direction": "lower",
+      "p": 0.002599477767944336,
+      "wilcoxon_p": 0.0031594096032329733,
+      "holm_p": 0.01299738883972168
+    },
+    {
+      "comparison": "rise",
+      "metric": "w_m",
+      "n_total": 24,
+      "n": 24,
+      "below": 22,
+      "above": 2,
+      "ties": 0,
+      "direction": "lower",
+      "p": 3.5881996154785156e-05,
+      "wilcoxon_p": 2.6389717963660205e-05,
+      "holm_p": 0.00035881996154785156
+    },
+    {
+      "comparison": "rise",
+      "metric": "S",
+      "n_total": 24,
+      "n": 24,
+      "below": 18,
+      "above": 6,
+      "ties": 0,
+      "direction": "lower",
+      "p": 0.022655844688415527,
+      "wilcoxon_p": 0.020639111269528068,
+      "holm_p": 0.09062337875366211
+    },
+    {
+      "comparison": "rise",
+      "metric": "S_over_w",
+      "n_total": 24,
+      "n": 22,
+      "below": 10,
+      "above": 12,
+      "ties": 2,
+      "direction": "higher",
+      "p": 0.8318119049072266,
+      "wilcoxon_p": 0.5266540494119671,
+      "holm_p": 1.0
+    },
+    {
+      "comparison": "rise",
+      "metric": "K",
+      "n_total": 24,
+      "n": 24,
+      "below": 24,
+      "above": 0,
+      "ties": 0,
+      "direction": "lower",
+      "p": 1.1920928955078125e-07,
+      "wilcoxon_p": 4.0280012181619936e-06,
+      "holm_p": 1.3113021850585938e-06
+    },
+    {
+      "comparison": "rise",
+      "metric": "dsigma",
+      "n_total": 24,
+      "n": 23,
+      "below": 17,
+      "above": 6,
+      "ties": 1,
+      "direction": "lower",
+      "p": 0.03468966484069824,
+      "wilcoxon_p": 0.03854098469671811,
+      "holm_p": 0.10406899452209473
+    },
+    {
+      "comparison": "rise",
+      "metric": "old_FillF",
+      "n_total": 24,
+      "n": 24,
+      "below": 22,
+      "above": 2,
+      "ties": 0,
+      "direction": "lower",
+      "p": 3.5881996154785156e-05,
+      "wilcoxon_p": 2.8293674376803425e-05,
+      "holm_p": 0.00035881996154785156
+    },
+    {
+      "comparison": "rise",
+      "metric": "old_l",
+      "n_total": 24,
+      "n": 24,
+      "below": 22,
+      "above": 2,
+      "ties": 0,
+      "direction": "lower",
+      "p": 3.5881996154785156e-05,
+      "wilcoxon_p": 2.6464909183643905e-05,
+      "holm_p": 0.00035881996154785156
+    },
+    {
+      "comparison": "rise",
+      "metric": "old_v",
+      "n_total": 24,
+      "n": 24,
+      "below": 22,
+      "above": 2,
+      "ties": 0,
+      "direction": "lower",
+      "p": 3.5881996154785156e-05,
+      "wilcoxon_p": 0.000113616214720216,
+      "holm_p": 0.00035881996154785156
+    },
+    {
+      "comparison": "rise",
+      "metric": "abs_old_sgndDist",
+      "n_total": 24,
+      "n": 21,
+      "below": 12,
+      "above": 9,
+      "ties": 3,
+      "direction": "lower",
+      "p": 0.6636238098144531,
+      "wilcoxon_p": 0.1807753160724742,
+      "holm_p": 1.0
+    },
+    {
+      "comparison": "rise",
+      "metric": "delta_sigma_tr",
+      "n_total": 24,
+      "n": 21,
+      "below": 19,
+      "above": 2,
+      "ties": 3,
+      "direction": "lower",
+      "p": 0.00022125244140625,
+      "wilcoxon_p": 0.00031705274814716684,
+      "holm_p": 0.0013275146484375
+    },
+    {
+      "comparison": "all",
+      "metric": "K_over_halfwidth_bound",
+      "n_total": 29,
+      "n": 29,
+      "below": 22,
+      "above": 7,
+      "ties": 0,
+      "direction": "lower",
+      "p": 0.008130058646202087,
+      "wilcoxon_p": 0.001775235619377567,
+      "holm_p": null
+    },
+    {
+      "comparison": "all",
+      "metric": "min_edge_ratio",
+      "n_total": 29,
+      "n": 29,
+      "below": 24,
+      "above": 5,
+      "ties": 0,
+      "direction": "lower",
+      "p": 0.0005461126565933228,
+      "wilcoxon_p": 2.780929207801819e-05,
+      "holm_p": 0.002184450626373291
+    },
+    {
+      "comparison": "all",
+      "metric": "w_m",
+      "n_total": 29,
+      "n": 29,
+      "below": 29,
+      "above": 0,
+      "ties": 0,
+      "direction": "lower",
+      "p": 3.725290298461914e-09,
+      "wilcoxon_p": 3.725290298461914e-09,
+      "holm_p": 4.0978193283081055e-08
+    },
+    {
+      "comparison": "all",
+      "metric": "S",
+      "n_total": 29,
+      "n": 29,
+      "below": 25,
+      "above": 4,
+      "ties": 0,
+      "direction": "lower",
+      "p": 0.00010371580719947815,
+      "wilcoxon_p": 1.996755599975586e-06,
+      "holm_p": 0.0005185790359973907
+    },
+    {
+      "comparison": "all",
+      "metric": "S_over_w",
+      "n_total": 29,
+      "n": 28,
+      "below": 22,
+      "above": 6,
+      "ties": 1,
+      "direction": "lower",
+      "p": 0.0037191659212112427,
+      "wilcoxon_p": 0.0018104452978068022,
+      "holm_p": 0.011157497763633728
+    },
+    {
+      "comparison": "all",
+      "metric": "K",
+      "n_total": 29,
+      "n": 29,
+      "below": 29,
+      "above": 0,
+      "ties": 0,
+      "direction": "lower",
+      "p": 3.725290298461914e-09,
+      "wilcoxon_p": 9.71956326689035e-07,
+      "holm_p": 4.0978193283081055e-08
+    },
+    {
+      "comparison": "all",
+      "metric": "dsigma",
+      "n_total": 29,
+      "n": 29,
+      "below": 21,
+      "above": 8,
+      "ties": 0,
+      "direction": "lower",
+      "p": 0.0241195447742939,
+      "wilcoxon_p": 0.0029922761023044586,
+      "holm_p": 0.0241195447742939
+    },
+    {
+      "comparison": "all",
+      "metric": "old_FillF",
+      "n_total": 29,
+      "n": 29,
+      "below": 26,
+      "above": 3,
+      "ties": 0,
+      "direction": "lower",
+      "p": 1.5236437320709229e-05,
+      "wilcoxon_p": 9.313225746154785e-08,
+      "holm_p": 9.141862392425537e-05
+    },
+    {
+      "comparison": "all",
+      "metric": "old_l",
+      "n_total": 29,
+      "n": 29,
+      "below": 28,
+      "above": 1,
+      "ties": 0,
+      "direction": "lower",
+      "p": 1.1175870895385742e-07,
+      "wilcoxon_p": 2.8470023240046248e-06,
+      "holm_p": 7.82310962677002e-07
+    },
+    {
+      "comparison": "all",
+      "metric": "old_v",
+      "n_total": 29,
+      "n": 29,
+      "below": 29,
+      "above": 0,
+      "ties": 0,
+      "direction": "lower",
+      "p": 3.725290298461914e-09,
+      "wilcoxon_p": 2.5032614719211614e-06,
+      "holm_p": 4.0978193283081055e-08
+    },
+    {
+      "comparison": "all",
+      "metric": "abs_old_sgndDist",
+      "n_total": 29,
+      "n": 29,
+      "below": 29,
+      "above": 0,
+      "ties": 0,
+      "direction": "lower",
+      "p": 3.725290298461914e-09,
+      "wilcoxon_p": 2.5613577487758663e-06,
+      "holm_p": 4.0978193283081055e-08
+    },
+    {
+      "comparison": "all",
+      "metric": "delta_sigma_tr",
+      "n_total": 29,
+      "n": 29,
+      "below": 22,
+      "above": 7,
+      "ties": 0,
+      "direction": "lower",
+      "p": 0.008130058646202087,
+      "wilcoxon_p": 0.00047842259455922336,
+      "holm_p": 0.016260117292404175
+    }
+  ],
+  "primary": {
+    "comparison": "rise",
+    "metric": "K_over_halfwidth_bound",
+    "n_total": 24,
+    "n": 21,
+    "below": 18,
+    "above": 3,
+    "ties": 3,
+    "direction": "lower",
+    "p": 0.0014896392822265625,
+    "wilcoxon_p": 0.0004125792105135785,
+    "holm_p": null
+  },
+  "storage_secondary": {
+    "comparison": "rise",
+    "metric": "S_over_w",
+    "n_total": 24,
+    "n": 22,
+    "below": 10,
+    "above": 12,
+    "ties": 2,
+    "direction": "higher",
+    "p": 0.8318119049072266,
+    "wilcoxon_p": 0.5266540494119671,
+    "holm_p": 1.0
+  },
+  "paired_support": true,
+  "conclusion": "获配对支持",
+  "wet_family_separate": false,
+  "not_significant_is_not_equivalence": true,
+  "input_cases": 30,
+  "exploratory_layer_fraction": {
+    "analysis": "exploratory",
+    "parent_aggregation": "median of equation-group F minus C proportions",
+    "parents": [
+      {
+        "run_id": "c_z2010v17",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.0898876404494382
+      },
+      {
+        "run_id": "c_z2010v17",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.14285714285714285
+      },
+      {
+        "run_id": "c_z2049v17",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.05825242718446602
+      },
+      {
+        "run_id": "c_z2049v17",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.16666666666666666
+      },
+      {
+        "run_id": "c_z1965v17",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.0975609756097561
+      },
+      {
+        "run_id": "c_z1965v17",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.36666666666666664
+      },
+      {
+        "run_id": "c_z2028v18",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.0392156862745098
+      },
+      {
+        "run_id": "c_z2028v18",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.07692307692307693
+      },
+      {
+        "run_id": "c_z2043v18",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.22388059701492538
+      },
+      {
+        "run_id": "c_z2043v18",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.41379310344827586
+      },
+      {
+        "run_id": "c_z2067v18",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.3333333333333333
+      },
+      {
+        "run_id": "c_z2067v18",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.5
+      },
+      {
+        "run_id": "h_z2082v17",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.041237113402061855
+      },
+      {
+        "run_id": "h_z2082v17",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.2857142857142857
+      },
+      {
+        "run_id": "h_z2070v18",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.4375
+      },
+      {
+        "run_id": "h_z2040v17_r1",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.06930693069306931
+      },
+      {
+        "run_id": "h_z1962v16_r1",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.025974025974025976
+      },
+      {
+        "run_id": "h_z2007v18",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.40816326530612246
+      },
+      {
+        "run_id": "h_z2007v18",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.6363636363636364
+      },
+      {
+        "run_id": "h_z1998v18",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.13043478260869565
+      },
+      {
+        "run_id": "h_z1998v18",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.25
+      },
+      {
+        "run_id": "h_z2004v18",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.39473684210526316
+      },
+      {
+        "run_id": "h_z2004v18",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.8333333333333334
+      },
+      {
+        "run_id": "h_z1995v18",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.23684210526315788
+      },
+      {
+        "run_id": "h_z1995v18",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.16666666666666666
+      },
+      {
+        "run_id": "h_z1992v18",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.09615384615384616
+      },
+      {
+        "run_id": "h_z1992v18",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.2222222222222222
+      },
+      {
+        "run_id": "h_z1968v17",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.05405405405405406
+      },
+      {
+        "run_id": "h_z1968v17",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.25
+      },
+      {
+        "run_id": "h_z2034v17",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.038461538461538464
+      },
+      {
+        "run_id": "h_z2034v17",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.09523809523809523
+      },
+      {
+        "run_id": "h_z1974v17",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.07142857142857142
+      },
+      {
+        "run_id": "h_z1974v17",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.3333333333333333
+      },
+      {
+        "run_id": "h_z2055v18",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.07407407407407407
+      },
+      {
+        "run_id": "h_z2055v18",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.5454545454545454
+      },
+      {
+        "run_id": "h_z2001v16",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.15217391304347827
+      },
+      {
+        "run_id": "h_z2001v16",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.15789473684210525
+      },
+      {
+        "run_id": "h_z2019v16",
+        "comparison": "all",
+        "median_layer_fraction_difference": 0.935483870967742
+      },
+      {
+        "run_id": "h_z2061v18",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.014492753623188406
+      },
+      {
+        "run_id": "h_z2061v18",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.2
+      },
+      {
+        "run_id": "h_z2058v16",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.013888888888888888
+      },
+      {
+        "run_id": "h_z2058v16",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.16666666666666666
+      },
+      {
+        "run_id": "h_z2022v16",
+        "comparison": "all",
+        "median_layer_fraction_difference": 0.9438202247191011
+      },
+      {
+        "run_id": "h_z2079v16",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.07407407407407407
+      },
+      {
+        "run_id": "h_z2079v16",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.2222222222222222
+      },
+      {
+        "run_id": "h_z2064v18",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.20588235294117646
+      },
+      {
+        "run_id": "h_z2064v18",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.6363636363636364
+      },
+      {
+        "run_id": "h_z2052v16",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.013157894736842105
+      },
+      {
+        "run_id": "h_z2052v16",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.16666666666666666
+      },
+      {
+        "run_id": "h_z1989v16",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.11392405063291139
+      },
+      {
+        "run_id": "h_z1989v16",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.19047619047619047
+      },
+      {
+        "run_id": "h_z2016v17",
+        "comparison": "all",
+        "median_layer_fraction_difference": -0.1232876712328767
+      },
+      {
+        "run_id": "h_z2016v17",
+        "comparison": "rise",
+        "median_layer_fraction_difference": -0.23076923076923078
+      }
+    ],
+    "tests": {
+      "all": {
+        "n_total": 29,
+        "n": 29,
+        "below": 27,
+        "above": 2,
+        "ties": 0,
+        "direction": "lower",
+        "p": 1.6242265701293945e-06,
+        "wilcoxon_p": 0.0005192481940632937
+      },
+      "rise": {
+        "n_total": 24,
+        "n": 24,
+        "below": 24,
+        "above": 0,
+        "ties": 0,
+        "direction": "lower",
+        "p": 1.1920928955078125e-07,
+        "wilcoxon_p": 1.798354792980129e-05
+      }
+    }
+  },
+  "split_both_references_mobility_largest": {
+    "cells": 5,
+    "total": 26
+  }
+}

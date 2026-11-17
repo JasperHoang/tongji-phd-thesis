@@ -1,0 +1,72 @@
+{
+  "schema": "b106_ds11_verified_hydraulic_reference_v1",
+  "case_id": "u006",
+  "expected_time_s": 120.0,
+  "hydraulic_directory": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u006",
+  "selected_registry": {
+    "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\selected_input_registry.json",
+    "sha256": "1b4b9b89cb8be41b9c10ad987c1feca81f26c2d63c1d6bd578620682658d84b7"
+  },
+  "hydraulic_eligibility": {
+    "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\hydraulic_eligibility.json",
+    "sha256": "0b5b7bd2ba039c782ea0bb7f3b6b64ef9de76e0419a30dc8e1904c8059987c60"
+  },
+  "source_validation_map_sha256": "e538974ed82e2cdc994cdd991a40ae7fc30c3d454b5bd863df5277663cb08842",
+  "non_npz_source_pins": [
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u006\\config.json",
+      "sha256": "113f099228f75b8306e233faee42d33e867f5c157e43395c0a50894ac58ac58c"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u006\\summary.json",
+      "sha256": "1ad9c9edd5ba1cf5cc50ae7f3def73f56214db4c77a6b9c7bbf95483eb1ff28a"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u006\\accepted_history\\index.json",
+      "sha256": "e6f90db4331185ad9dea0b2c5becd3527dc9e77e796c42bffb99e545be569264"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u006\\hydraulic_acceptance.json",
+      "sha256": "6898e9aa3b7c6282c56e9b3ba96cee20d97fa4262051db7d053d0e0f22af6c22"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\logs\\u006_exit.json",
+      "sha256": "a2bef70ba1efc256131aa316c3ae2a5f60bf94728cb347fbf6a68df992371ce1"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\implementation_manifest.json",
+      "sha256": "cfbbacf2bf7b44643f8f5f62aaab4d5e2692b7bc5d7af2697e696eb1ed8837e3"
+    }
+  ],
+  "prior_hydraulic_reverification": {
+    "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u006\\hydraulic_reverification.json",
+    "sha256": "6c4ecace3e3c70ac05cf94048c500503e5ea914894e0387aa88aff0b0dae50a3"
+  },
+  "prior_verifier_code_pins": [
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\code\\verify_hydraulic.py",
+      "sha256": "4c70989eecf5a2a0273a31fba8b5a5c8270c29b0b95afca98141ee411f81584f"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\code\\continuation_segments.py",
+      "sha256": "e9ecaa8fcec3e7eabcc5b7cfa5758171c12e8f69ca8b57824662864d790ee89d"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\code\\atomic_reports.py",
+      "sha256": "84b3c51aa0aab514d72280b72307b6e3fdaf9261326efeeac0e81092b8129359"
+    }
+  ],
+  "prior_implementation_manifest": {
+    "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\implementation_manifest.json",
+    "sha256": "46e5869d60c7b402a295cedac98f810c12e9f154e678756c7e69c6c6e2a247f0"
+  },
+  "accepted_npz_sha256_from_existing_source_map": {},
+  "accepted_history_file_count": 359,
+  "accepted_history_files_with_existing_byte_hash": 0,
+  "final_snapshot_sha256_from_existing_source_map": "8e2309626dc140bd21929a573524b022628bab4ad18f193ea0cc33699169d3d0",
+  "fresh_hydraulic_verification": false,
+  "independent_accepted_npz_reads": 0,
+  "scope": "Reuse DS11 actual passed hydraulic verification bound to final selected registry, eligibility and unchanged critical non-NPZ fingerprints. Existing NPZ hashes are historical references, not newly checked here. Transport must still read actual accepted states for replay.",
+  "reuse_allowed_even_if_prior_transport_failed": true,
+  "prior_transport_result_reused": false
+}

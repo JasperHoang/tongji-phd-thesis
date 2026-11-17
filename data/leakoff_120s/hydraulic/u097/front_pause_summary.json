@@ -1,0 +1,48 @@
+{
+  "recovery_call_count": 0,
+  "recovered_internal_candidate_count": 0,
+  "accepted_recovery_steps": 1,
+  "accepted_recovery_time_s": 0.014437894790433697,
+  "accepted_tail_time_s": 119.69709367365826,
+  "recovery_fraction_of_accepted_tail_time": 0.0001206202619237951,
+  "accepted_state_keys": [
+    [
+      0.317344221,
+      "2dfbf7297159a7cf57e5570dbafa95b1a25e4c0029b5d6cce0ea4771d35a6589",
+      "112d5e5f72829093506bd2db3a4b6e7b35d74b136c0cf0893fc2cca7fec52362"
+    ]
+  ],
+  "approximation": "Front temporarily held only when original extended solve returns status5; native same-footprint equations re-solved. Not original propagation convergence.",
+  "calls_are_not_accepted_step_counts": true,
+  "pressure_clipped": false,
+  "outer_guards_and_supply_certificate_retained": true,
+  "checkpoint_time_s": 90.0,
+  "new_segment": {
+    "checkpoint_time_s": 90.0,
+    "accepted_recovery_steps": 0,
+    "accepted_recovery_time_s": 0,
+    "accepted_tail_time_s": 30.0,
+    "recovery_fraction_of_accepted_tail_time": 0.0
+  },
+  "selected_recovery_start_s": 0.3029063263417362,
+  "inherited_prefix_known": true,
+  "approximation_scope": "Cumulative selected recovery interval; inherited prefix filtered by accepted state_key",
+  "inherited_segments": [
+    {
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\batch_v2\\r\\u097",
+      "source_summary_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\batch_v2\\r\\u097\\front_pause_summary.json",
+      "source_summary_sha256": "ec8123ceec4db6e0c2c46d46d1568329f905edad5ae13d9b2a98cdff0e5dc1f3",
+      "selected_checkpoint_time_s": 90.0,
+      "source_recovery_start_s": 0.3029063263417362,
+      "accepted_recovery_steps": 1,
+      "accepted_recovery_time_s": 0.014437894790433697
+    }
+  ],
+  "inherited_accepted_state_keys": [
+    [
+      0.317344221,
+      "2dfbf7297159a7cf57e5570dbafa95b1a25e4c0029b5d6cce0ea4771d35a6589",
+      "112d5e5f72829093506bd2db3a4b6e7b35d74b136c0cf0893fc2cca7fec52362"
+    ]
+  ]
+}

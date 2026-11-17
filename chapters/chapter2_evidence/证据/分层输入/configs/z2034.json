@@ -1,0 +1,600 @@
+{
+  "name": "coal_heterogeneous_q030_z2034",
+  "description": "Frozen global B106-method 2D stress residual plus exact coal layer baseline; independent injection position.",
+  "injection_depth_m": 2034.0,
+  "injection_x_m": 0.0,
+  "young_modulus_pa": 11383333333.333332,
+  "poisson_ratio": 0.2849666666666666,
+  "viscosity_pa_s": 0.03,
+  "injection_rate_m3_s": 0.03,
+  "initial_radius_m": 2.0,
+  "seed_initialization": "elastic_equilibrated_M_width",
+  "final_time_s": 120.34448833020528,
+  "snapshot_times_s": [
+    3.3444883302052792,
+    30.34448833020528,
+    60.34448833020528,
+    90.34448833020528,
+    120.34448833020528
+  ],
+  "mesh": {
+    "depth_reference_m": 2034.0,
+    "x_bounds_m": [
+      -80.0,
+      80.0
+    ],
+    "y_bounds_m": [
+      -40.0,
+      40.0
+    ],
+    "nx": 161,
+    "ny": 161
+  },
+  "layers": [
+    {
+      "name": "Declared constant upper baseline extension",
+      "top_depth_m": 1890.0,
+      "bottom_depth_m": 1950.0,
+      "stress_pa": 37500000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C01 太原组区域砂质泥岩段",
+      "top_depth_m": 1950.0,
+      "bottom_depth_m": 1958.0,
+      "stress_pa": 37500000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C02 太原组区域细砂岩段",
+      "top_depth_m": 1958.0,
+      "bottom_depth_m": 1968.0,
+      "stress_pa": 38500000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C03 太原组区域灰黑色泥岩段",
+      "top_depth_m": 1968.0,
+      "bottom_depth_m": 1974.0,
+      "stress_pa": 37000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C04 太原组非目标薄煤层",
+      "top_depth_m": 1974.0,
+      "bottom_depth_m": 1975.0,
+      "stress_pa": 33500000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "C05 太原组区域粉砂岩段",
+      "top_depth_m": 1975.0,
+      "bottom_depth_m": 1985.0,
+      "stress_pa": 38000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C06 太原组区域细砂岩段",
+      "top_depth_m": 1985.0,
+      "bottom_depth_m": 1995.0,
+      "stress_pa": 39000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C07 太原组区域泥岩盖层",
+      "top_depth_m": 1995.0,
+      "bottom_depth_m": 2001.0,
+      "stress_pa": 37500000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C08 太原组区域炭质泥岩段",
+      "top_depth_m": 2001.0,
+      "bottom_depth_m": 2002.0,
+      "stress_pa": 36500000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C09 太原—本溪过渡砂质泥岩段",
+      "top_depth_m": 2002.0,
+      "bottom_depth_m": 2008.0,
+      "stress_pa": 37000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D01 上覆细砂岩段",
+      "top_depth_m": 2008.0,
+      "bottom_depth_m": 2009.0,
+      "stress_pa": 37000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D02 上覆粉砂岩段",
+      "top_depth_m": 2009.0,
+      "bottom_depth_m": 2010.1,
+      "stress_pa": 37000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D03 上覆砂质泥岩薄层",
+      "top_depth_m": 2010.1,
+      "bottom_depth_m": 2010.75,
+      "stress_pa": 37000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D04 上覆粉砂岩下段",
+      "top_depth_m": 2010.75,
+      "bottom_depth_m": 2012.0,
+      "stress_pa": 37000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D05 直接顶砂质泥岩",
+      "top_depth_m": 2012.0,
+      "bottom_depth_m": 2013.1,
+      "stress_pa": 36000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D06 直接顶泥岩上段",
+      "top_depth_m": 2013.1,
+      "bottom_depth_m": 2014.35,
+      "stress_pa": 36000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D07 直接顶炭质泥岩",
+      "top_depth_m": 2014.35,
+      "bottom_depth_m": 2014.8,
+      "stress_pa": 36000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D08 直接顶泥岩中段",
+      "top_depth_m": 2014.8,
+      "bottom_depth_m": 2016.3,
+      "stress_pa": 36000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D09 直接顶砂质泥岩下段",
+      "top_depth_m": 2016.3,
+      "bottom_depth_m": 2017.5,
+      "stress_pa": 36000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D10 8号煤顶煤",
+      "top_depth_m": 2017.5,
+      "bottom_depth_m": 2018.3,
+      "stress_pa": 33400000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D11 8号煤泥质夹矸",
+      "top_depth_m": 2018.3,
+      "bottom_depth_m": 2018.48,
+      "stress_pa": 33400000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D12 8号煤上分层",
+      "top_depth_m": 2018.48,
+      "bottom_depth_m": 2019.55,
+      "stress_pa": 33400000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D13 8号煤砂质夹矸",
+      "top_depth_m": 2019.55,
+      "bottom_depth_m": 2019.73,
+      "stress_pa": 33400000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D14 8号煤中分层",
+      "top_depth_m": 2019.73,
+      "bottom_depth_m": 2020.8,
+      "stress_pa": 33400000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D15 8号煤底煤",
+      "top_depth_m": 2020.8,
+      "bottom_depth_m": 2022.0,
+      "stress_pa": 33400000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D16 8-9煤泥质主夹矸",
+      "top_depth_m": 2022.0,
+      "bottom_depth_m": 2022.4,
+      "stress_pa": 35800000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D17 8-9煤砂质主夹矸",
+      "top_depth_m": 2022.4,
+      "bottom_depth_m": 2022.8,
+      "stress_pa": 35800000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D18 9号煤顶煤",
+      "top_depth_m": 2022.8,
+      "bottom_depth_m": 2023.75,
+      "stress_pa": 34200000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D19 9号煤泥质夹矸Ⅰ",
+      "top_depth_m": 2023.75,
+      "bottom_depth_m": 2023.92,
+      "stress_pa": 34200000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D20 9号煤上分层",
+      "top_depth_m": 2023.92,
+      "bottom_depth_m": 2025.05,
+      "stress_pa": 34200000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D21 9号煤砂质夹矸",
+      "top_depth_m": 2025.05,
+      "bottom_depth_m": 2025.25,
+      "stress_pa": 34200000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D22 9号煤中分层",
+      "top_depth_m": 2025.25,
+      "bottom_depth_m": 2026.45,
+      "stress_pa": 34200000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D23 9号煤炭质泥岩夹层",
+      "top_depth_m": 2026.45,
+      "bottom_depth_m": 2026.63,
+      "stress_pa": 34200000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D24 9号煤上部底煤",
+      "top_depth_m": 2026.63,
+      "bottom_depth_m": 2028.0,
+      "stress_pa": 34200000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D25 9号煤泥质主夹矸",
+      "top_depth_m": 2028.0,
+      "bottom_depth_m": 2028.25,
+      "stress_pa": 36500000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D26 9号煤砂质主夹矸",
+      "top_depth_m": 2028.25,
+      "bottom_depth_m": 2028.5,
+      "stress_pa": 36500000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D27 9号煤下部顶煤",
+      "top_depth_m": 2028.5,
+      "bottom_depth_m": 2029.2,
+      "stress_pa": 33800000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D28 9号煤下部泥质夹矸",
+      "top_depth_m": 2029.2,
+      "bottom_depth_m": 2029.38,
+      "stress_pa": 33800000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D29 9号煤下分层",
+      "top_depth_m": 2029.38,
+      "bottom_depth_m": 2030.35,
+      "stress_pa": 33800000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D30 9号煤底煤",
+      "top_depth_m": 2030.35,
+      "bottom_depth_m": 2031.0,
+      "stress_pa": 33800000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 1e-05
+    },
+    {
+      "name": "D31 直接底炭质泥岩",
+      "top_depth_m": 2031.0,
+      "bottom_depth_m": 2031.45,
+      "stress_pa": 37200000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D32 直接底泥岩上段",
+      "top_depth_m": 2031.45,
+      "bottom_depth_m": 2032.35,
+      "stress_pa": 37200000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D33 直接底砂质泥岩",
+      "top_depth_m": 2032.35,
+      "bottom_depth_m": 2033.2,
+      "stress_pa": 37200000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D34 直接底泥岩下段",
+      "top_depth_m": 2033.2,
+      "bottom_depth_m": 2034.0,
+      "stress_pa": 37200000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D35 底板粉砂岩上段",
+      "top_depth_m": 2034.0,
+      "bottom_depth_m": 2034.75,
+      "stress_pa": 38000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D36 底板细砂岩薄层",
+      "top_depth_m": 2034.75,
+      "bottom_depth_m": 2035.35,
+      "stress_pa": 38000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D37 底板粉砂岩中段",
+      "top_depth_m": 2035.35,
+      "bottom_depth_m": 2036.05,
+      "stress_pa": 38000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D38 底板砂质泥岩薄层",
+      "top_depth_m": 2036.05,
+      "bottom_depth_m": 2036.45,
+      "stress_pa": 38000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "D39 底板粉砂岩下段",
+      "top_depth_m": 2036.45,
+      "bottom_depth_m": 2037.0,
+      "stress_pa": 38000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C10 本溪组区域砂质泥岩段",
+      "top_depth_m": 2037.0,
+      "bottom_depth_m": 2044.0,
+      "stress_pa": 38000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C11 本溪组区域细砂岩段",
+      "top_depth_m": 2044.0,
+      "bottom_depth_m": 2054.0,
+      "stress_pa": 40000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C12 本溪组区域灰黑色泥岩段",
+      "top_depth_m": 2054.0,
+      "bottom_depth_m": 2062.0,
+      "stress_pa": 38500000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C13 本溪组区域炭质泥岩薄层",
+      "top_depth_m": 2062.0,
+      "bottom_depth_m": 2063.0,
+      "stress_pa": 37500000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C14 本溪组区域粉砂岩段",
+      "top_depth_m": 2063.0,
+      "bottom_depth_m": 2072.0,
+      "stress_pa": 40000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C15 本溪组局部薄层灰岩",
+      "top_depth_m": 2072.0,
+      "bottom_depth_m": 2074.0,
+      "stress_pa": 42000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C16 本溪组区域细砂岩段",
+      "top_depth_m": 2074.0,
+      "bottom_depth_m": 2084.0,
+      "stress_pa": 41000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C17 本溪组区域泥岩段",
+      "top_depth_m": 2084.0,
+      "bottom_depth_m": 2093.0,
+      "stress_pa": 40000000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "C18 本溪组底部铝土质泥岩",
+      "top_depth_m": 2093.0,
+      "bottom_depth_m": 2100.0,
+      "stress_pa": 40500000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    },
+    {
+      "name": "Declared constant lower baseline extension",
+      "top_depth_m": 2100.0,
+      "bottom_depth_m": 2160.0,
+      "stress_pa": 40500000.0,
+      "stress_background_reference_pa": 0.0,
+      "toughness_pa_sqrt_m": 600000.0,
+      "carter_m_sqrt_s": 3e-06
+    }
+  ],
+  "geology": {
+    "provider": "tabulated_layered",
+    "mode": "stress_2d",
+    "field_file": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\inputs\\heterogeneous_q030\\stress_field.npz",
+    "field_sha256": "02a18b9d966028a3a119c47feefd41b2f021d669a5c4101db5f95d152b3af38f",
+    "scenario_assumptions": {
+      "stress": "Exact original layer baseline plus frozen global 8m/1.5m residual, nominal SD0.8MPa",
+      "fine_scale_evidence": "Synthetic correlated scenario, not measured coal data",
+      "randomization": "One global frozen field, never resampled per perforation"
+    }
+  },
+  "material_sampling": "cellwise",
+  "strict_final_time": true,
+  "front_state_guard": true,
+  "enforce_scheduled_times": true,
+  "time_step_prefactor": 0.5,
+  "max_time_steps": 4000,
+  "compute_backend": "cpu_cached",
+  "active_index_optimization": true,
+  "scan_metadata": {
+    "nominal_depth_range_m": [
+      1950,
+      2100
+    ],
+    "step_m": 3,
+    "independent_case": true,
+    "input_model_sha256": "59257b4288afce81c43d6a6dbed4e546e7bdc0df88afc85a44ed945fcb79ca84",
+    "time_display_mode": "elapsed_from_seed",
+    "planned_seed_time_s": 0.344488330205279,
+    "target_injection_duration_s": 180.0,
+    "selected_rate_m3_s": 0.03,
+    "stress_field_sha256": "02a18b9d966028a3a119c47feefd41b2f021d669a5c4101db5f95d152b3af38f",
+    "heterogeneous_stress": true
+  }
+}

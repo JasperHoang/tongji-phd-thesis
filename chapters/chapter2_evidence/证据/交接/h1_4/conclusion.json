@@ -1,0 +1,24 @@
+{
+  "source_type": "derived",
+  "conclusion": "纳入暂存区日志后 H1 仍成立",
+  "primary": {
+    "subset": "T1",
+    "test": "dist|any|table|kc",
+    "n_cases": 36,
+    "direction": "closer",
+    "effect": 31,
+    "against": 5,
+    "ties": 0,
+    "sign_p_two_sided": 1.2913485988974571e-05,
+    "wilcoxon_p_two_sided": 0.0,
+    "supported": true,
+    "source_type": "derived",
+    "variant": "T1",
+    "role": "primary",
+    "holm_p": null
+  },
+  "changes_G1": false,
+  "stage_only_is_independent_replication": false,
+  "weighting": "unchanged equal-case means of each case's parent groups",
+  "source_scope": "one frozen field, layer table and mesh; shared cases and parent states"
+}

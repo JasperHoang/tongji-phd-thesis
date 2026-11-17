@@ -1,0 +1,1258 @@
+{
+  "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v13",
+  "prepared_local": "2026-11-12T21:34:04.734040+08:00",
+  "code": [
+    {
+      "path": "code/atomic_reports.py",
+      "sha256": "84b3c51aa0aab514d72280b72307b6e3fdaf9261326efeeac0e81092b8129359"
+    },
+    {
+      "path": "code/check_atomic_reports.py",
+      "sha256": "4ac505701f569f78a9676014334a7ef669c388c26a9510611c5b801462d4ffba"
+    },
+    {
+      "path": "code/check_final_downstream_setup.py",
+      "sha256": "26ed137a8aa38268536f721352c635c642d80660924d25e2d96f7af98a472f99"
+    },
+    {
+      "path": "code/continuation_segments.py",
+      "sha256": "e9ecaa8fcec3e7eabcc5b7cfa5758171c12e8f69ca8b57824662864d790ee89d"
+    },
+    {
+      "path": "code/freeze_pc.py",
+      "sha256": "8843b3a65ec05b88f7067b486ab0e571b2f01568300c5bb2672cfb7046bf5c3d"
+    },
+    {
+      "path": "code/local_capacity_repair.py",
+      "sha256": "ebd8977d089082cf498c97165037bf6b440af027426734f6323e0f7e29a8c4b1"
+    },
+    {
+      "path": "code/productivity/case_input.py",
+      "sha256": "bc2803a36301ef6aa21fd100edbd3d80ccf7ab59f1978587102e177e69333691"
+    },
+    {
+      "path": "code/productivity/conductivity.py",
+      "sha256": "bf7358366c8be219bbe70fe6bf2edf0d5334997a048987b28d88c4545ec275b5"
+    },
+    {
+      "path": "code/productivity/config.py",
+      "sha256": "26270137bf61955f2cf5a936b945de97f03fc0fe23ba761de17950132fa03e31"
+    },
+    {
+      "path": "code/productivity/diagnostics.py",
+      "sha256": "4cf66ef41fa035bf3d990c47394f1d17ca72ffb3be5caa2a0f04b1c46d3befd8"
+    },
+    {
+      "path": "code/productivity/layer_props.py",
+      "sha256": "7a98922dab30f1a3c06689135f02cd7a1b1707b9603c7ea7e20752b368bd4ac1"
+    },
+    {
+      "path": "code/productivity/model.py",
+      "sha256": "13776357308eeeb244dbdd697db8ee9178e544844d6d01deb6b3b261cd1604ae"
+    },
+    {
+      "path": "code/productivity/run_productivity.py",
+      "sha256": "0b134a41a53a0d87a433a04aab89cd5debe477edc912b6172656a3d4493f01f0"
+    },
+    {
+      "path": "code/productivity/simulate.py",
+      "sha256": "244ea3f8062c2be7e918d1a96f6cf518bd65a738682e61fbecc4dfe33779544f"
+    },
+    {
+      "path": "code/productivity/system.py",
+      "sha256": "049c10995557532874a59e392707ce726e9ffc01ba9802a4ea5176e7a5c854d9"
+    },
+    {
+      "path": "code/proppant_closures.py",
+      "sha256": "7cbcc346dde0b350b1352fb19a398fd0e0a03ff625d860ce0021f7a9c0db485e"
+    },
+    {
+      "path": "code/resource_admission.py",
+      "sha256": "3451c052cc0d4baab4aa92f81082ac36b3a4904193ac387b8fa4419fd0a1b864"
+    },
+    {
+      "path": "code/run_downstream_study.py",
+      "sha256": "c940c1aa6d46d4ac2d1ce028b56376f436730b30b1c277f1f24b83f02df2969e"
+    },
+    {
+      "path": "code/run_productivity_job.py",
+      "sha256": "90168c15dd9adf72c8f3d2bd37e61d0f1a26f0768b92e6597444b869146c0b89"
+    },
+    {
+      "path": "code/run_proppant_history.py",
+      "sha256": "6e2f30945b4e536b410bbe7ee99334ce1f7b5c3a63e6bb75ce5a758b115ed734"
+    },
+    {
+      "path": "code/selected_inputs.py",
+      "sha256": "d47a6d81dc11a6da65020070c52dbee6fd9f75306bef8f8aac8d1f3d3da171e6"
+    },
+    {
+      "path": "code/transport_eligibility.py",
+      "sha256": "355599f10521ffecafde361159accab28d5e890eba8600d92e14b02b9a4e65a0"
+    },
+    {
+      "path": "code/verified_hydraulic_reuse.py",
+      "sha256": "eb90114947e299d0e49a3ee18691f49a33f619c3624248cf78a8e743d7f0a2bf"
+    },
+    {
+      "path": "code/verify_hydraulic.py",
+      "sha256": "4c70989eecf5a2a0273a31fba8b5a5c8270c29b0b95afca98141ee411f81584f"
+    },
+    {
+      "path": "code/verify_productivity.py",
+      "sha256": "8ef1b5bb403e7175020d79282b44169bab77d0371c1eb7fe2ae8fa55d0f14c04"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "inputs/final_hydraulic_eligibility.json",
+      "sha256": "0b5b7bd2ba039c782ea0bb7f3b6b64ef9de76e0419a30dc8e1904c8059987c60"
+    },
+    {
+      "path": "inputs/final_hydraulic_selected_registry.json",
+      "sha256": "1b4b9b89cb8be41b9c10ad987c1feca81f26c2d63c1d6bd578620682658d84b7"
+    },
+    {
+      "path": "inputs/geology_layer_gK.csv",
+      "sha256": "b723d3e28940f2ee60f6a9986679e4c79c0bacc45c800aa0275f886cc6abef04"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/manifest.json",
+      "sha256": "56d1435635fcc23111fda053bef37099b404ad2f135b2fbf4d03e05aacbd0f98"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u000.json",
+      "sha256": "7a97b29c98e0dcd568166f40d60d2cd34edd68acb7fc6e7c77f5c5acddf04821"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u001.json",
+      "sha256": "464ffbab6f6fdd6cbda6ffb0f8cddd76a6d735700ffdbd3b642a06bba4afb4fd"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u002.json",
+      "sha256": "a5092ca34aaf7c13279f2e74b782836fa26eac55c43b2a0c2ea3023800d71d16"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u003.json",
+      "sha256": "e9393d6f2fe9c4c4ee3123edeb9869e8908d4ab6631700edb936c6a8551cce04"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u004.json",
+      "sha256": "e57cc89165534eba493c624d48839e8c558788874f321eaa8482703603684c6d"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u005.json",
+      "sha256": "2edc7f96274c04368dad228f999cadb821c2b9042ff473e310998b486343166e"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u006.json",
+      "sha256": "a8e4028567d69289bb2e4bf891d81c649048322d42f159373568f12b880177af"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u007.json",
+      "sha256": "ee5c41c2373846176923f949e81564669f3631b9f6e6fd7b93ca52dcdf4954ee"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u008.json",
+      "sha256": "c7ea637c100f90e0c952476d4156cb3919c036d9472345ea0ce372fab95946cb"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u009.json",
+      "sha256": "ef8781fb9c0ab97f48d2b5c9e66eccd5bc366190d56756349ceaa9e7deeb688f"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u010.json",
+      "sha256": "756e138baf1a0272fa1a58a1b7b18d9dcf5af0ed129fc46a808d3b30e2f2cd76"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u011.json",
+      "sha256": "3a31857a86b014d0aa1aa7aaca36c850fdcfcc2bce922d3d2eae4c1a62be2d82"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u012.json",
+      "sha256": "d0a572f2838ac31505a4a8080a3a6b88d9ca054450e963e66d5dbed3c0d82f3b"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u013.json",
+      "sha256": "793ce3b1db6a88b34e7f1e3b8fd43eec372ea5aad18c31a2c885b52bc77304a1"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u014.json",
+      "sha256": "bc22c8b09462587b62195d6562794e3fdd3ea16de9c30147ca149c9ae7c92a80"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u015.json",
+      "sha256": "f40204f7cc87f943c345bfe52ca06a1f8811472b98d7c5d28c173bc625a7dddc"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u016.json",
+      "sha256": "ef560837ff27d8e2efe37a27bc069b0f94d958df987cb013c401607aabf7f99c"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u017.json",
+      "sha256": "1e211ac3ee4c1450fc78506e69b19c50da632d6c8985671a9f50846afde15378"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u018.json",
+      "sha256": "9455be245ae0f1ca97bac91625a56125631e7c1bb74b5b80fa8ba638603fdf76"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u019.json",
+      "sha256": "685b8a6404bdf555130ff72ab67b32f9c00f57d922858d6dda3a7cb9a1f4b4f7"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u020.json",
+      "sha256": "4a2d742ed3a8b12c9d0eef14f9f62ef2291575baf57a9178a66ae387ca4e7d3c"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u021.json",
+      "sha256": "8e045231aba00d7cd6c83a2c6d58eca130c9bc10b1aa77b1ac8cd3790eaa3713"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u022.json",
+      "sha256": "295c31c8aa3e4e7455114c4588eb3ee9ead19a5223996d92589a8fe8f199cf6a"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u023.json",
+      "sha256": "19d41af68bcb47e3eaae73a9e8d1601a8e2f438742f86313557d0c2b1d3fd1e6"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u024.json",
+      "sha256": "3174f2ee51798adf57973ee9f87e676415f231ce2d3965fd0d6f82770d5bde4e"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u025.json",
+      "sha256": "684565a215bdbe3373e4e52c61e7c41e4e2b46a9dda6b414cce2037ca6d40976"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u026.json",
+      "sha256": "9f29887138720c442609082c40f914c81e7513366482603449030d2fcd883130"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u027.json",
+      "sha256": "cddb074317d0f578a3384761744f75394d6b04be9ee8fdba53f5d00f323fde46"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u028.json",
+      "sha256": "8d2548edf54a4c2db98b0874c549b04d3b02d2b20356ad83052f7ba3868a4ecd"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u029.json",
+      "sha256": "9cdcca54fb4bb043087d35931f96c6b420f7211dd91d9db12a37c8698d980832"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u030.json",
+      "sha256": "d5912978df251a572365bcc63702c5fa59c5e97b8890474f471030ea2c91d07f"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u031.json",
+      "sha256": "5e787b1a706e2b67e737b026cfb2e7f99b73449e31d4250b6814aff09fc8f537"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u032.json",
+      "sha256": "e928070cc6c53d7892832baa7972061947b42e6760732519f086d65751db5227"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u033.json",
+      "sha256": "ee525fae3b51991a5e042bb425f89470b8d6d203eba4ede0eee8b41b21a9f2cd"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u034.json",
+      "sha256": "9bd04852789882d0d6c521f3aed34cef5096dd2a7964e3ff022e322cb1d8f44b"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u035.json",
+      "sha256": "64411e22db14838d67caab8c7edcc7cc26ad30abc6effc16c118ed75a50612e1"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u036.json",
+      "sha256": "2702030c714bf73b899394196df6348d8016eed0abdfbd58b164e74d99ab5917"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u037.json",
+      "sha256": "e184aecbb7833171aac6c5e7c5f2a3a5350781081ad6675db869dadfb97de939"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u038.json",
+      "sha256": "1253710413f306a523b1178ea61e96b752e00bcefb3670ef04ab3b8dcbacafa8"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u039.json",
+      "sha256": "6048a52e11f21ff2250065c76b10d3a070d9311cf2407be830411f64d7dac281"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u040.json",
+      "sha256": "b2478d562f1a65d8774d9746420259d43e39404ad46e03ded859b3307827e7e8"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u041.json",
+      "sha256": "29e0fada9f4cd61cb15f63422ea68ed7e49fb4719f8d37eb17873f934d7bd295"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u042.json",
+      "sha256": "c710aa425278df11d990c09e3cf4375af99572d5e9cb15c431b85c3864080401"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u043.json",
+      "sha256": "3c052a0d1d6f3d1c57cd1d6d86d7d34193e523e8551a493a61da118790e96dca"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u044.json",
+      "sha256": "e1583736275165fcb5d5dd1ce0df1dbbc1bd9efa6b37d4d50f7c10e27564f669"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u045.json",
+      "sha256": "52940ae4b2ec43a26d79b7848d31b23d14fe4bc91e048432c1f7c859b5ac3c03"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u046.json",
+      "sha256": "686ee365d961be8f7f232fed48da2867732a19ba9203065bf06a5e707be9b025"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u047.json",
+      "sha256": "dd375e8264bf5ba486e800b63f4d4c45927689672c81854f644030c2bc5e0f3a"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u048.json",
+      "sha256": "326022a6ec2de5c6a89d65271afacd934522ddcf18c13e3188263393b66164bd"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u049.json",
+      "sha256": "c328d48ffd85360bc1a8ad71e2fd9bbdda057a75e0743043c3b77112349c4876"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u050.json",
+      "sha256": "b3e27379672568699ae48dc9ce5fc0c73f5206f6b91516d68bfd41f7b46a34dc"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u051.json",
+      "sha256": "0bfd7ff997de027039477db4ad6d1b59f671062e70ed1760e69e7f0d1ff9888c"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u052.json",
+      "sha256": "b3c0d179b5896761c0ce0d255bf4671b45f16e7767d00720a0cd85e06ea95b8f"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u053.json",
+      "sha256": "d0fff5401dd36d546f6a69873be60494ac1d150d2c63f11379f28e1cc3ba01ec"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u054.json",
+      "sha256": "d778cad353dd797e8c03795a722cc3cd5e578303ca813f5a7fe8b830d342597b"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u055.json",
+      "sha256": "791a935ddb345a3604cbe3eae6398c16f2ea6ca9ecfc8a99c1bc2353e09a0e14"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u056.json",
+      "sha256": "bcfde046a2027552b8233734a84a1639f95f2305df55193faec172edfc261092"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u057.json",
+      "sha256": "fad41d5966db4dc6968412656dde9a1773aaf4b4732065aed6159feb3f885f88"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u058.json",
+      "sha256": "a3d717766c9424ec0c63f50f02191318c2820783fd66e8ab25490a7b8b77fca6"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u059.json",
+      "sha256": "8b4deac0ec14bd37c39aed8e84f61d1ade92d805eccd61b6cc10b6336bad6f75"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u060.json",
+      "sha256": "3740cf0a7edde6e43778488c8496f521e70915e3f9931a7ca9ac7bb5fcb74022"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u061.json",
+      "sha256": "273bb9bd22c55e0034c8b0a8c488b7afa507f2258455998966988950489c0f44"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u062.json",
+      "sha256": "7084b33775f18565350ff8c0b94ff12fba215e99d291e5b5f21b1d23e6c8d119"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u063.json",
+      "sha256": "b2d015736032b1994ca3759ac0be8b4ce75feeee15c16426bbb54c72df87e6d1"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u064.json",
+      "sha256": "51d1129dd432f11babcb774dd3bd53c5c9492d42623a0149eac44085c4f2f886"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u065.json",
+      "sha256": "3d80b2c9c2029b38a63c9af5291b4897beccbd5df68559524ba3a217be4aeb9f"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u066.json",
+      "sha256": "071a92c102eb64fe6a53065fef091fbf09e8b984f313b4f5da32569d81d981be"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u067.json",
+      "sha256": "d1a2310589e091dbbb24244d58316bb1c7362f24934a6eb68d9eba7316d826f7"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u068.json",
+      "sha256": "bbecc14d1bde426d084d11820b6d337f1e340ac93897bafe8feaf03b6cbc428d"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u069.json",
+      "sha256": "fce23a67cd4c38f7706658f992ec69d073857785218085cb482ab91bdeee9451"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u070.json",
+      "sha256": "e3468e71df16e76f61603423e85a6a6f340f5937cc509cc8afd25dee91395017"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u071.json",
+      "sha256": "b5d0b32cfede00b1062b93b270dc513511f34f82a01723fcd4c5804f05dc08b7"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u072.json",
+      "sha256": "b179208b30cc091ba658a87b8fa63bb92050149abbf54e0822195d235ccad254"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u073.json",
+      "sha256": "f8bc5a2ab22613219e9c2950a86a1e550f55fa83f565148061847f989aa17d77"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u074.json",
+      "sha256": "e657dd7b97242863240583489ae8d10658513449be34fb59a4022779c11e440b"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u075.json",
+      "sha256": "4ab226be7dfdf05a816a6cd38fad29a1ebb056deb4235d708f130659f876fdb5"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u076.json",
+      "sha256": "870e3ec27dace5b8b99420310f4005b5db7f9d25acb9e5d59f079f4848293555"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u077.json",
+      "sha256": "b78c3769e55b7b83bdbd94b81b3f4dc260e6d754fce33052ceb4086ea0accc35"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u078.json",
+      "sha256": "f067f1caad6db143955f1d0c9e9e39c6715fa30659c54bca145256af8d675c10"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u079.json",
+      "sha256": "70db6b42a38a6824efb92799717ed265638838e866202a481640d11010eb46c4"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u080.json",
+      "sha256": "2452fdc0cacf3d09abaf22b1a4e136985da545f24c345c25bfd5ccd48663106e"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u081.json",
+      "sha256": "4d081ce82418c6db0c1c3446b9e6ae510ef31d649964f0ced3973d854e228a31"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u082.json",
+      "sha256": "9c377a4d3b3f90491dcc79e66d88841737d4efe3e5e507b22c1c9c3d5cb3bc56"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u083.json",
+      "sha256": "96b0758106aa7ed36e12c236883bb9b18d00f78ff196490f75ae6a822836d739"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u084.json",
+      "sha256": "f727dafaace7c75b47235179f9d06effe4c8b51637a7b05e471fa7a2263b1b66"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u085.json",
+      "sha256": "29c85fc485ee3c5f3db2d11e12ecb97b3446f1b9f6c426c7c85a4d0bcd49bdc0"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u086.json",
+      "sha256": "8d9a938632c6e8bd4b26e8dd912bcbb6dbb0f9357785bbe1300ef9148c193010"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u087.json",
+      "sha256": "fb4f47b65f722069743ce4c9226946b6ed619f38d93af138016625e765315546"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u088.json",
+      "sha256": "6c7660e92cf70ae6777296fa7e4b72e90e5fc942d848fe3b67fe7ddf146b486b"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u089.json",
+      "sha256": "15b8da403a674b3b4fa33c7ddd58ac8b361b61697280e0c59ae27c349d1560a2"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u090.json",
+      "sha256": "b82ae40666bf919dab4fef72c39448c12e5bd12a6dd2fb7119067312eb277be4"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u091.json",
+      "sha256": "370bb04014026179b26bbb76944f22a5e511f66dd96a03426390171053b2a535"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u092.json",
+      "sha256": "41608dc0b222e2c75d8e63df92cb51a741e43feb284daf3da6e08e99c6318917"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u093.json",
+      "sha256": "4c1da504541ae14974e20747b631776d9142b69deddbdc71abd7b484af11270f"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u094.json",
+      "sha256": "e8683c7c1a0b8c565d882e4fc65dcee7a4d1ff69045ec094a13a272802301c46"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u095.json",
+      "sha256": "5b72753e35254562829a09df7ed5142ff54d5f19a22bca192df8071e7789e836"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u096.json",
+      "sha256": "e6d10f0af7ac7da81724288b038ef30ee1032b58dafcfff0e39cf1ae6d113e22"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u097.json",
+      "sha256": "fc8dd99b348e39e714eaf839636cfecd017815a96a988961e5728975c89b8141"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u098.json",
+      "sha256": "1faafcfb29778684f39ee9efa40f83458f30fc4bcb012d5e1c5be2355952af45"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u099.json",
+      "sha256": "e78b51566ce993b2f5edf81d705d3715c6a8a01f220cd9211bf4c1ab5306f7d4"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u100.json",
+      "sha256": "e52c78998ffda6bc475c4dcec7e154b76d22b54d2231e489e2380734cc112179"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u101.json",
+      "sha256": "86e229ae5651b49d318cd60b1698408e093ebe9a23cda0f22137d6e1c2cb094d"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u102.json",
+      "sha256": "edc1cddffb940aad5ea3bc88cba12b7d2b5ef73017405881fc23fc97df0b0428"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u103.json",
+      "sha256": "7f856e17b4f134d892d332b3afe4e602dba75fef4721e5bcdd32390f27055e45"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u104.json",
+      "sha256": "d8b13dc4006f165df2f8fa04681f9050c36456087db0a561ad11e45baa7fccca"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u105.json",
+      "sha256": "b7487877bb63ff45b69d53559792cfba852a7cf703e0d1c01f720998c09945b9"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u106.json",
+      "sha256": "1c1fb1a8e3021d1de070e57ae2204becfb2fc39a7aa96feca39ae6cd1e303ef3"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u107.json",
+      "sha256": "dcc9b0df35be811954106d172853cb522af25e115f962f3cf0bd7f9d1f565130"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u108.json",
+      "sha256": "38cd7ff4b2eb8dbcb5b7003d8e46bc99c4417e15940f092da201a7db96806447"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u109.json",
+      "sha256": "2c68901942579c26268d319bfaa27b5afbb8373680a213602f8bbcca37544a7a"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u110.json",
+      "sha256": "6230ca31a58a73b164bf0a803c51cfea947a0aed2091662c0bf99d67dfc23f66"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u111.json",
+      "sha256": "9f235da8a53fa9c7830421b2c97b68530de1a7f9eba98b20e14b4f0f24d8ce6e"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u112.json",
+      "sha256": "a706734335099435cc6f878b7ccfe7108818665721215f587887f7376c439408"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u113.json",
+      "sha256": "1f8a1a136a158ea5212c357a3e2d4bc3e3b4b2bfa33a6fd3f574d8e111f2dedd"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u114.json",
+      "sha256": "af823dc3a928c49be9684fa7d0f518fac2c02a078028f78bbde6de5beb5ca9ae"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u115.json",
+      "sha256": "62b062e1b01bf1df68942a87fff0f09492790689778febd15cd56ac200438337"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u116.json",
+      "sha256": "ab744ef848bee63484a526dfa5da651a095c76f25f2d9da113ea9e595239465b"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u117.json",
+      "sha256": "ab1583f28e5f761cd8ea8d169443ef7ee35515db50a2677f2c61790a93ad4af4"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u118.json",
+      "sha256": "72d0e239b9d901119bbbc4cf8e3136b34a65094f198fe51fefe7c0c6c35e1f47"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u119.json",
+      "sha256": "33c64f58083add536a22894b3952dc821db659484c4bf981c2a92b9ec8b0e39d"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u120.json",
+      "sha256": "5e4f4330b9071764f95ec46ee136402e702ad4d1b8434b97a08194d9367a13eb"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u121.json",
+      "sha256": "eead1c05a7a0ebb10f68e1e842c8d02e3a98c0b074a2b6996d42806db09d57ec"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u122.json",
+      "sha256": "90975e303bc7a79c1c7df10b7bb6b1c2a398b828b22967342d60d7890cad665c"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u123.json",
+      "sha256": "7614166faa6961703639c0c7b27605e4dc4c0574c6d0c56c4d2b8334708420e4"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u124.json",
+      "sha256": "763605a3fa88ff7cc9aec3199067b67894ef1172fadfba07a746f1148934df34"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u125.json",
+      "sha256": "00dd8256909fe0311807cd335cf2a4ce24c82275f7f0b9de6bb0151c5ca5a621"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u126.json",
+      "sha256": "046aaa1c297cee8cd35fe78687418d9af732eaf8ed5afa366bb92f3c068d571e"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u127.json",
+      "sha256": "f995929ed355c5e1ec84fe7bda29c942435c9e38049491c91238f77999605690"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u128.json",
+      "sha256": "0c4e13c338aa2a1c5a1b13d8c8d65350a614341e36168b15173803fb20502df4"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u129.json",
+      "sha256": "472ee06ae6c688fbcdf127531508b690f6be958457e98b26aebe7dbaa21f460f"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u130.json",
+      "sha256": "1fb2b5b59caeb12eade20c614693fcb49081e5db8fa1fb9b330fc04f346d5384"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u131.json",
+      "sha256": "e28005589ad6a0d3fd16dfa650abd41f834f5a9be8a7a9c8d1ebd5d027616815"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u132.json",
+      "sha256": "acd2a6200e5cfcb2ad2c646ea9f8681a389d2da17d16167cdc12ee24844c4e3d"
+    },
+    {
+      "path": "inputs/hydraulic_contracts/u133.json",
+      "sha256": "94c16d0d4190f76afc4ec8c9480f6b67fcdfd03f2404dbc4ea096717541439f6"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\selected_input_registry.json",
+      "sha256": "1b4b9b89cb8be41b9c10ad987c1feca81f26c2d63c1d6bd578620682658d84b7"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\hydraulic_eligibility.json",
+      "sha256": "0b5b7bd2ba039c782ea0bb7f3b6b64ef9de76e0419a30dc8e1904c8059987c60"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\implementation_manifest.json",
+      "sha256": "46e5869d60c7b402a295cedac98f810c12e9f154e678756c7e69c6c6e2a247f0"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\selection_registry_v4\\sources.json",
+      "sha256": "fe8735011ee1285ba00ccc4bb014af82592f4fffb226e04f54d9d472a3fb6034"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\code\\verify_hydraulic.py",
+      "sha256": "4c70989eecf5a2a0273a31fba8b5a5c8270c29b0b95afca98141ee411f81584f"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\code\\continuation_segments.py",
+      "sha256": "e9ecaa8fcec3e7eabcc5b7cfa5758171c12e8f69ca8b57824662864d790ee89d"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\code\\atomic_reports.py",
+      "sha256": "84b3c51aa0aab514d72280b72307b6e3fdaf9261326efeeac0e81092b8129359"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u000\\hydraulic_reverification.json",
+      "sha256": "f037198e1dcd4e5cc8ae10d781315b6fdc6c6c7952abb6f331c108d23a34f109"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u001\\hydraulic_reverification.json",
+      "sha256": "869c197625165ae4a5009959d5132c5af39860a84f5c6dff77f3c809537deb73"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u002\\hydraulic_reverification.json",
+      "sha256": "627c1a1e3ab65ee005ded2b5711e47c7783b9bbdc136f76e994536b216fae732"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u003\\hydraulic_reverification.json",
+      "sha256": "cf12b6c887b98a185f7c92e87efd013a2ad23da85b309d3f4848d42fb4d1d2f3"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u004\\hydraulic_reverification.json",
+      "sha256": "53a20b2c0c043a4c40c4d16a24c91afa55badcbc13fb616f16e1ff509fc3da09"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u005\\hydraulic_reverification.json",
+      "sha256": "4c01ee3acac2039077dbaf8f050847db2c153c8fdc24e30190f3d64bc91ccd23"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u006\\hydraulic_reverification.json",
+      "sha256": "6c4ecace3e3c70ac05cf94048c500503e5ea914894e0387aa88aff0b0dae50a3"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u007\\hydraulic_reverification.json",
+      "sha256": "7c45ac531624e897eddbf2b2e4e16d293652161a83375ebabe5e03d2e4eb93b1"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u008\\hydraulic_reverification.json",
+      "sha256": "85e18d12342bdc406d75bd31f73ba3477b0f1b762138c9ec45c7e362f36b6c18"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u009\\hydraulic_reverification.json",
+      "sha256": "9a240897ccdda38c989bfc32418443a3c8eeb4d3774ce3fefc9536af727b36cb"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u010\\hydraulic_reverification.json",
+      "sha256": "624c62fdcf692eaca99bf8feb56806c0c824abe2ca533cc0bb7c7deab20e9e05"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u011\\hydraulic_reverification.json",
+      "sha256": "33c3c806f25a4db2b21721ac99eeea9bde6b25853386be6b25f63612a7183384"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u012\\hydraulic_reverification.json",
+      "sha256": "2e9f97455e10d148e875140a7e042d2627c360abad4c5058b881edada6d6c291"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u013\\hydraulic_reverification.json",
+      "sha256": "3d21903fa482004910285847af22d136f076ca52fd99a5f02927a3a1be12d6ba"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u014\\hydraulic_reverification.json",
+      "sha256": "f82d2c3e6cf071c3ef0795da55df4e0eefd4900366e31c4098fe28a7c2b1551d"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u015\\hydraulic_reverification.json",
+      "sha256": "a3c1368686637b2a759d8e904f3ae48b71925ef350679283610378bf9f6a6c88"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u016\\hydraulic_reverification.json",
+      "sha256": "6e592e4c15e9a79deae64a6a17fa4718c5d1012536ad96dcd6de6abfd3748f24"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u017\\hydraulic_reverification.json",
+      "sha256": "2b31828a8f6098a1155d4ba6cb586b7e310f2f75617282d61220a46a32620174"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u018\\hydraulic_reverification.json",
+      "sha256": "3db3ca5ed1353bac00edd82ba53ffbfb3189b703810a30e91ed0da618ec8854a"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u019\\hydraulic_reverification.json",
+      "sha256": "d1546e17293143443154dbc13c5f5ffc1532829aca5ba6254ec4b256b52c15cc"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u020\\hydraulic_reverification.json",
+      "sha256": "7157689261c3d80c25d99454ff8c820971032c75212c232d456910106547e396"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u021\\hydraulic_reverification.json",
+      "sha256": "d09da349d86714b40a39ac1eaa586d4b0f7665378a076e926d67e13e5a819583"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u022\\hydraulic_reverification.json",
+      "sha256": "2cd20c49833c35c47f2024db6ec27cad2e8bb7c3aab192ff54c12aa4960b6205"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u023\\hydraulic_reverification.json",
+      "sha256": "94a4b5aa7a52675f274d9a02e8e70e4e92174edd736ea45744f00309650c6abe"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u024\\hydraulic_reverification.json",
+      "sha256": "c44d20145c4b52e36692b05e0d7d5ef933b8a3937f5f94812b6fe0b2eeadc218"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u025\\hydraulic_reverification.json",
+      "sha256": "277899069d0f91058c04a3863010588c5f7e76979efa080240c8de612d6634bb"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u026\\hydraulic_reverification.json",
+      "sha256": "a2b17bab3e43f115c44a870257aa4eae88b93fc18a3ca403103acce9bd389b21"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u027\\hydraulic_reverification.json",
+      "sha256": "6064e8f6faad636873444fb60ad0d5cfe9c108b80f9e33811b8370516ba619c2"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u028\\hydraulic_reverification.json",
+      "sha256": "ec29ca2e02f5db41da6e89d91ca11d32e62f5fab58db9807a072ffe4239469b8"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u029\\hydraulic_reverification.json",
+      "sha256": "897f859567f3bc62f4124d617dc60a3ff8f734fad70bf549a141b8a2a03eed86"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u030\\hydraulic_reverification.json",
+      "sha256": "605e9c7d56a301944e07a1e7b0baea6e47d5e201f506e1720402da47b66dd081"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u031\\hydraulic_reverification.json",
+      "sha256": "ad631c273b8fba0d7ea8d48399e8e5fb917923be9e186da063d21d2ae6a6fb21"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u032\\hydraulic_reverification.json",
+      "sha256": "3f07cac4c5d33e5321bf948740eb3f215fe29ab93bf83601cd7dad0f6ce1b167"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u033\\hydraulic_reverification.json",
+      "sha256": "5e753870ff5c8c620bc971642c56745707a85fd61f35dbfab7938bfab5fce1e6"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u034\\hydraulic_reverification.json",
+      "sha256": "7b4c6b77b5e63022ab57d945d2da8719f76471035b5e641cb487214223bc22f7"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u035\\hydraulic_reverification.json",
+      "sha256": "78e00fc317cd4951cc8a64360495993035c8d64a5f41b00299bf6d6d748c5213"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u036\\hydraulic_reverification.json",
+      "sha256": "f61923f75d47617b433f906da194eb05e25b0325d502733efb81e43904cf4020"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u037\\hydraulic_reverification.json",
+      "sha256": "ea866682ff7787327f39a4469daeb41e2619e3004ef4780d84d3b87afeaf71e1"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u038\\hydraulic_reverification.json",
+      "sha256": "10c1051a8c764f21d8dc852724d455183a7992b785dab7c6211a173ef8027dcf"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u039\\hydraulic_reverification.json",
+      "sha256": "c134f04bf528253849388d3d0506bb3346c4a31e6fff4b1b940a8dc13dc506d4"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u040\\hydraulic_reverification.json",
+      "sha256": "72ccd6df7f783733620ad23f5bf3d9882253bf8dde1cc81adf04470c114afa21"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u041\\hydraulic_reverification.json",
+      "sha256": "bface22a9110ca83915dc13b85b8f9cf0524ede5c3f1623d0c141a798e869a86"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u042\\hydraulic_reverification.json",
+      "sha256": "26b20ddadf34f507bffe611d25e1230c1870304c295680209d4334b308802f7a"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u043\\hydraulic_reverification.json",
+      "sha256": "a204a88ad6767ccbc58fec3282cd0855644e65679f3b14a55e5f9a70db6f0ab7"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u044\\hydraulic_reverification.json",
+      "sha256": "b90c8165d0feebabcd3d59e919c270ef2c4fd02e241961f9230239217a4428fd"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u045\\hydraulic_reverification.json",
+      "sha256": "7962385f2304a8865e75259cf2d7fac7176c360d7b3cf06dfa19994b1a913f4e"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u046\\hydraulic_reverification.json",
+      "sha256": "5299df76dc36fe8050b23ed53cc0b8dff3e207295cbeec07d321549576b77af2"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u047\\hydraulic_reverification.json",
+      "sha256": "686b1c5cee8e91c4c5c49355e238c1a09eadc02bde42959f7c6b4ca12dadd997"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u048\\hydraulic_reverification.json",
+      "sha256": "4d51a55a6701dfa85a6c5f032e6a1db9a42232772c0aaf3ed08a80db9861d479"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u049\\hydraulic_reverification.json",
+      "sha256": "48b637dc5b231d1afb2d9437251a88d08f9738aece3ff31f11f8fb2a0e97734f"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u050\\hydraulic_reverification.json",
+      "sha256": "b20050ac6525ba1cadd020dcf357391642952dd50e150bd6221ed49880948b27"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u051\\hydraulic_reverification.json",
+      "sha256": "2da53d737f3b440d7d99d32c173486fac7c93f6bb5ee9ae3b2a243467496d6b6"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u052\\hydraulic_reverification.json",
+      "sha256": "e50fc61306c307e8d9a9e8c4bd387379904c33472b6e0e98dbe411ac2bfc1789"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u053\\hydraulic_reverification.json",
+      "sha256": "10ba3e0bd823ea7e8cd259bcc3ab17ba55f304058ad38bafd9eb2285da2f58f5"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u054\\hydraulic_reverification.json",
+      "sha256": "8ad733ef36eec25cd38b23de48bad92eeefb4b76660aa4e2bae70e357daa6bdc"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u055\\hydraulic_reverification.json",
+      "sha256": "7499c0296f7f1df6d389f5975fe0de7a3283ebf83bb6898fa55db564d1740c6d"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u056\\hydraulic_reverification.json",
+      "sha256": "6ef68cb8c511695485e0030f7399c68e92afec38498396cb4b47ecaf4feb43d1"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u057\\hydraulic_reverification.json",
+      "sha256": "2086ccdf6e2c8d58d98a1782d42295199e13962517f09b47c53db51ce676dc89"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u058\\hydraulic_reverification.json",
+      "sha256": "96be0eccb91d435a975e5c530d94d81ad071d2064ad31dba577992c657a11b33"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u059\\hydraulic_reverification.json",
+      "sha256": "d21e10000e98c196738bfd5844ff00dc505e99a2b3705203dcd895a8283607f3"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u060\\hydraulic_reverification.json",
+      "sha256": "6b35c0ac07a1d83df06383a39d8eb8f8cf442ebfe158dda23cbee209a4c19355"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u061\\hydraulic_reverification.json",
+      "sha256": "7be4769fd0f848289e5247f6a8af6872f502d372678345c8c10f64e0899f5514"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u062\\hydraulic_reverification.json",
+      "sha256": "c89a4d4a5721d93dd66bf0d7411a36287ae659ba791b19df2dca64a6bce1733d"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u063\\hydraulic_reverification.json",
+      "sha256": "97dc5a1435ce0f3ec8e4c7442059895595e045e6ab01f9c347dc6ec8ccd14081"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u064\\hydraulic_reverification.json",
+      "sha256": "e9379709f33c007af12f45c287a699b0fffdb24029431b04a1e2556776652fae"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u065\\hydraulic_reverification.json",
+      "sha256": "77fea351ffcc16d690a33bd8cefb3f7a95daabbc42f10e728c8f69bfb1838cf3"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u066\\hydraulic_reverification.json",
+      "sha256": "7cd38f093d6e3d23ba73aba8ecf32dff0101b01465d9ceacfa1309ef8bbacc37"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u067\\hydraulic_reverification.json",
+      "sha256": "7d57c5e1952dec7a10d9eb77b89ceafe9797bcb4fe16f42784078db92ef62a58"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u068\\hydraulic_reverification.json",
+      "sha256": "c9b29cafed30fab63f28e13e197e94e68f7778e924071bfcb1a45f0e3937f474"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u069\\hydraulic_reverification.json",
+      "sha256": "cc58bbf9f4e58a70e16e7a16bb80451a2ce2418ed719c611907e8d442d832a6a"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u070\\hydraulic_reverification.json",
+      "sha256": "e05af91d5c1121e3fc2be47ee617741c3740789493321581c3adc522fc024bb6"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u071\\hydraulic_reverification.json",
+      "sha256": "e05890ad427e6d265685fec935a801b36fc75a76c2cb1822ab09cbe1fa555140"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u072\\hydraulic_reverification.json",
+      "sha256": "22815a843393a17e4b4d4f95ec1320cf444db6102362f87fe94ee0fce5b7e6bc"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u073\\hydraulic_reverification.json",
+      "sha256": "e8f9caa423044cc5c4cbd190a1b11e237be7f6d563ce063fa42ae2b4cfaae042"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u074\\hydraulic_reverification.json",
+      "sha256": "7436e5e04c6044f6a2d0a2d23984681f982b8a8d6a59f6aedaadb554b4f05670"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u075\\hydraulic_reverification.json",
+      "sha256": "fea688b8fc1810add4ed87d6f05c68171a908e8a09d551cb06f07e17a9b275b5"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u076\\hydraulic_reverification.json",
+      "sha256": "a24480441aa78e6f742b86ad99df273999aca82a1a330ab80301154f140b3770"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u077\\hydraulic_reverification.json",
+      "sha256": "630256d694db74fafc8144c24c9cde54fd4638c0f22531b4b703327ca24303be"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u078\\hydraulic_reverification.json",
+      "sha256": "e871f5278c96231cd062f95e04727859c6ec5463fdf415b07bdf3a78436b138f"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u079\\hydraulic_reverification.json",
+      "sha256": "3bd39cfbd12aac184ff23578fd5257bcfe671fec4f4eaaab541a346bd3ba36da"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u080\\hydraulic_reverification.json",
+      "sha256": "acf38a442dd59184385b5d1aee83a5f5770caaae0f7b6e07410880f3bb74ecd1"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u081\\hydraulic_reverification.json",
+      "sha256": "784f2f70db5d6598816e9fe273b8f9af8e794e59244b82c9803c3937ce79b41f"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u082\\hydraulic_reverification.json",
+      "sha256": "78e048c424cb56bdf9614c607a3aa8e22f0266c329898f68c2f155f571bb9906"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u083\\hydraulic_reverification.json",
+      "sha256": "9f48e892e5f4995d75dc645a4fc5426950c0ab50c54b4b2e4f123601f83d42df"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u084\\hydraulic_reverification.json",
+      "sha256": "eb75ea52c2e42fcf806d8c0f1660b2397b81de7c61b4148846356fb239a75131"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u085\\hydraulic_reverification.json",
+      "sha256": "f425d5d61c89b9f97b8fe23c897b950b5da2f9042d6e4deff721a04cad1b8254"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u086\\hydraulic_reverification.json",
+      "sha256": "e57529bf58fa80f7bc43e7bf167000ad14d25cc9cd05cad174af61d6f3fae6f5"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u087\\hydraulic_reverification.json",
+      "sha256": "e0375114f968e85d23f7dac532f98b5bb435f8f21d05dbc126dce738f63e4760"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u088\\hydraulic_reverification.json",
+      "sha256": "db6225210ad2481b392758e358266149f2481b27510c4f5df75c04bf6e2ba24a"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u089\\hydraulic_reverification.json",
+      "sha256": "d5685264515abfdd0adad74b0a93f946322ae512dc63f7b91a53ab5228700be6"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u090\\hydraulic_reverification.json",
+      "sha256": "1a58ee8bcbafd2b7d9e8d44b86b75fd0631f93ed93aaa476233b3dafa2a66b9a"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u091\\hydraulic_reverification.json",
+      "sha256": "e8cec0dd3d7afd34a93d68467a0101b6c2b0a56d8adfdf53051a296686f7c164"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u092\\hydraulic_reverification.json",
+      "sha256": "6ee320652f2ac6da0fa99507c2ae3cd1900d917b12024860c8ba6e948c0debde"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u093\\hydraulic_reverification.json",
+      "sha256": "ecae958154b01955f5af99a30fbae338e9d9b05f7455f6a280de07ed0d3d8ed9"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u094\\hydraulic_reverification.json",
+      "sha256": "e1e036c3183c55df5cbaf5263ee87270d5e333daf7ceca508eacc1848b44cf72"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u095\\hydraulic_reverification.json",
+      "sha256": "f95d3d8e20735cebdd83e8598b8e690d58561425fec6a65991952c117a267991"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u096\\hydraulic_reverification.json",
+      "sha256": "981e8a4ca54687e7128f673e1538735349eb992ef0485f3de51ca89b8b315c63"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u097\\hydraulic_reverification.json",
+      "sha256": "fcedb96c05adde959c453f6c83d5d43df39906d36242b4b5ceaa45b0625b5c21"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u098\\hydraulic_reverification.json",
+      "sha256": "a7da1495f740a5e3f56ed8bf3a298f4bb07628bcd47ac084d4811946435e8e52"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u099\\hydraulic_reverification.json",
+      "sha256": "a8d6d43bd763b3f874c0c09ea31015763790fd68d2a4f4083d5b85fc3a39ba44"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u100\\hydraulic_reverification.json",
+      "sha256": "04b5a5a4e2d0f29b456ddc6bcde645a3799765f24f15b127d448e2be65ef2238"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u101\\hydraulic_reverification.json",
+      "sha256": "3c9b65843e1d2ef3928337e7f60b4c2ee4f496a0e081c3acdb44211210062393"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u102\\hydraulic_reverification.json",
+      "sha256": "54aef0e1e7a7e5041fc7975ef49aebb6c568139b56b60e13cc8f975598d08230"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u103\\hydraulic_reverification.json",
+      "sha256": "f00dd6315d99249e8e80ca432552c3e90576f30905eed4b1925b031fb55179d5"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u104\\hydraulic_reverification.json",
+      "sha256": "50874ed1d9a824173b06bf6175a3e7968fc980ae6cffc9dd07a410b46c7d5d2b"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u105\\hydraulic_reverification.json",
+      "sha256": "2d8e3f6b93a468bf44b26dcfec11a4468df7792080f3bf2e7ea87cefcc91ad0d"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u106\\hydraulic_reverification.json",
+      "sha256": "6e4702658fc161368f1423854a9fac500064ed9e7720ca0cc95846ca24e92529"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u107\\hydraulic_reverification.json",
+      "sha256": "17f68e6bd786a3f31270dbfd63ae7309f0b729ac2a88ee6eea8aa9969fd91148"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u108\\hydraulic_reverification.json",
+      "sha256": "af00a55e180285a57a1e35db11a8b36e0b7300fdae4117bed5d56e8b30ee93e5"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u109\\hydraulic_reverification.json",
+      "sha256": "bf635210c5ef64aceae3f37bbe094fd4f26eff89cc99cbce0034a2a0175e2354"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u110\\hydraulic_reverification.json",
+      "sha256": "1c050f3456562c89b2645ccdb96205cc0e5b9b17190f04430b6a7361a4b384df"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u111\\hydraulic_reverification.json",
+      "sha256": "c2e194e916a01e24abec5fbeb1c055f95f7710392530d71e527186eca8100d62"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u112\\hydraulic_reverification.json",
+      "sha256": "424c6ec78700a283b4c76271b6b77adcbcae6d14290aa16047d4def499277489"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u113\\hydraulic_reverification.json",
+      "sha256": "29f4f2b272b50aec2293b5326b0dd983253b0599e1fb4c057d694edfed4e91ce"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u114\\hydraulic_reverification.json",
+      "sha256": "8bc5d97d8d84c8b2c345c6bdc0b11864b735714f47115b1fcc571bf4181405ee"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u115\\hydraulic_reverification.json",
+      "sha256": "78f81d719f9dc3ae9999d91b8830c4e62c535eb5f963458cea465b676e976ae5"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u116\\hydraulic_reverification.json",
+      "sha256": "2330a6b81ae3d00410180a612ebc1d592c1a056e052e41465629e73972a1b701"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u117\\hydraulic_reverification.json",
+      "sha256": "8fbf255cf6a04128d6f474536ba79efb0cf8b7b7421b817196ecf0c46101d563"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u118\\hydraulic_reverification.json",
+      "sha256": "7cb6fbaa6f50bf254f0cafb10330edd04f944199a999b04692331603c467739f"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u119\\hydraulic_reverification.json",
+      "sha256": "c6e47c87b4161d4bbd441216b5e98952386d628204fce7f3b1c10f3c38852398"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u120\\hydraulic_reverification.json",
+      "sha256": "fcb6084423cddf31c15125df94947070d50d88dcda0f307d5698dc20dc0d1b1e"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u121\\hydraulic_reverification.json",
+      "sha256": "a1d3a34edb101e963ae707df79055695f72c8da8af3c9dd5fb71f5d6ce725b73"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u122\\hydraulic_reverification.json",
+      "sha256": "0f0bd69e3f2eda069d0c5bd5b08615554f25b60fd5e1ab5991fed39921742ae1"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u123\\hydraulic_reverification.json",
+      "sha256": "7df3e7c70df76353aee705a9b48b81380b509fcbaf86812b014405070c72033e"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u124\\hydraulic_reverification.json",
+      "sha256": "14946f0db8d05f94fc8e3942a7a05c5a3569efdec167ad23991de9ae274d9454"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u125\\hydraulic_reverification.json",
+      "sha256": "4cb8b7a2a1f70c813e85da49a58fa74eef687c1431540150315d6c84cd12c818"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u126\\hydraulic_reverification.json",
+      "sha256": "3ea29faaba25b8d3510eabd37e9cd9d3fa1b254f13b900c1bfdfec08d77fe493"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u127\\hydraulic_reverification.json",
+      "sha256": "a5c884b760aafb049fe26d652a321371df039a2765500414dbb01fdd17897f8a"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u128\\hydraulic_reverification.json",
+      "sha256": "4d5f378d0dd4f466056f831ee00dd970b925a700b425da9e399df416febae8f7"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u129\\hydraulic_reverification.json",
+      "sha256": "1bea60e1ad6f472178b570d82654c889f4d9f6037ab329e6ac32712573b0c116"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u130\\hydraulic_reverification.json",
+      "sha256": "470b25211b5394f76f062b40213fe59c565426930f46e70ba9da50476fe59917"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u131\\hydraulic_reverification.json",
+      "sha256": "cc78a4b8fc09da6eeb0ff7d335649e4215a7ce48e2020a943a483a1b80c3fc5a"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u132\\hydraulic_reverification.json",
+      "sha256": "a934a430c69d24d8ead8c10339a2a750f6b3e180f44af5f84b1846d8c528f536"
+    },
+    {
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v11\\transport\\u133\\hydraulic_reverification.json",
+      "sha256": "9c270c4f4e74418f3bef16e7536c3f8c1cdb452b0d90f6f8906f0f9ca30abc9e"
+    }
+  ],
+  "scientific_source_changes": true,
+  "transport_method": "one_way_contraction_connected_redistribution_v5",
+  "transport_change_scope": "Keep explicit v3 one-hop extrusion first; only when insufficient, use a nearest simple wet connected capacity path and execute all recorded adjacent-face transfers in reverse order. Root must shrink; passive relays may release their own excess. No dry/narrow-throat/zero-flux route or changed hydraulic geometry. Segment cumulative transfer and root net released volume are distinct.",
+  "production_core_changed": false,
+  "production_core_python_files_unchanged": 9,
+  "resource_admission_changed": false,
+  "run_driver_changed": true,
+  "selected_registry_sha256": "1b4b9b89cb8be41b9c10ad987c1feca81f26c2d63c1d6bd578620682658d84b7",
+  "hydraulic_verification_reused": true,
+  "fresh_independent_hydraulic_verification": false,
+  "all_134_transports_must_be_new": true,
+  "old_successful_transports_reused": false,
+  "old_runtime_state_copied": false,
+  "process_actions_performed": false,
+  "PDE_calls_during_preparation": 0,
+  "startup_schema_fix": "Restore original registry case/position aliases from case_id before initial report; selected registry bytes unchanged.",
+  "prior_failed_launch": {
+    "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v12\\launch.json",
+    "sha256": "e6fc90955dea73a11b925fd85c3a684022bc5c62885b2b96ccf8f8b541a26799",
+    "root_reported_actual_tool_exit_code": 1,
+    "scientific_output_started": false
+  },
+  "prior_transport_outcome": {
+    "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v13\\completed.json",
+    "sha256": "a0dbd828eccdd5fe538ef4326adb6ea147ced3de37c7fff67425b390f520641a",
+    "qualified": 130,
+    "failed": 4
+  },
+  "actual_two_pilot_receipt": {
+    "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\transport_local_repair_20261112\\v5\\two_pilot_completed.json",
+    "sha256": "9be2de5042649e69326c81b3c4a8f8ad87304add6b7bfa0591721aec2bb1b8c1"
+  }
+}

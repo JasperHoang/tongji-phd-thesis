@@ -1,0 +1,63 @@
+{
+  "source_type": "derived",
+  "gates": {
+    "G1": {
+      "passed": true,
+      "evidence": "h1_2/subsets_summary.csv; regression_report.json"
+    },
+    "G2": {
+      "report_only": true,
+      "conclusion": "H1扩展到接触循环"
+    },
+    "G3": {
+      "passed": true,
+      "supported": 4,
+      "judged": 4
+    },
+    "G4": {
+      "passed": true,
+      "primary": {
+        "comparison": "rise",
+        "metric": "K_over_halfwidth_bound",
+        "n_total": 24,
+        "n": 21,
+        "below": 18,
+        "above": 3,
+        "ties": 3,
+        "direction": "lower",
+        "p": 0.0014896392822265625,
+        "wilcoxon_p": 0.0004125792105135785,
+        "holm_p": null
+      },
+      "storage_secondary": {
+        "comparison": "rise",
+        "metric": "S_over_w",
+        "n_total": 24,
+        "n": 22,
+        "below": 10,
+        "above": 12,
+        "ties": 2,
+        "direction": "higher",
+        "p": 0.8318119049072266,
+        "wilcoxon_p": 0.5266540494119671,
+        "holm_p": 1.0
+      }
+    },
+    "G5": {
+      "report_only": true,
+      "covered": false,
+      "reason": "0/30 systems meet prespecified wet reconstruction criterion"
+    },
+    "G6": {
+      "passed": true,
+      "A_reject": 0
+    },
+    "G7": {
+      "report_only": true,
+      "conclusion": "纳入暂存区日志后 H1 仍成立"
+    }
+  },
+  "reduced_gate_passed": true,
+  "no_stage2_kernel_modifications_performed": true,
+  "no_H3_or_C1b_performed": true
+}

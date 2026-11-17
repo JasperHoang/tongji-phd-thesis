@@ -1,0 +1,74 @@
+{
+  "provider": "b106_native_frozen",
+  "mode": "petrel_plus_frozen_continuous_stress",
+  "source_files": [
+    {
+      "role": "geometry",
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\section_geometry.npz",
+      "sha256": "a9f159be0f5f0f4ed45f895002633ae89cdbee4b44a3fda612fe58ac56ad2102"
+    },
+    {
+      "role": "properties",
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\production_properties.json",
+      "sha256": "b76a55de794069264f9bfb21f384272b38fdf4fcbb09d624395234cb72e2e163"
+    },
+    {
+      "role": "parent",
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\random_field_parent.npz",
+      "sha256": "a7d515a036d8a3f38f402483e1daa5fc7e771df51b6c06f6e81677017ad05511"
+    },
+    {
+      "role": "field",
+      "path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\geology\\B106_stress_heterogeneous.npz",
+      "sha256": "a209865af45248ddd1c0feb1b5caf706986a4647ffbf772ca2b83f60a98a36f2"
+    }
+  ],
+  "coordinates": {
+    "depth_reference_m": 82.0,
+    "rule": "u = mesh.depth_reference_m - PyFrac_y; u is physical model relative depth, not MD",
+    "source_z_reference_m": 434.43,
+    "x_m": [
+      -120.0,
+      120.0
+    ]
+  },
+  "stress_rule": "(0.1 * native SHMIN_PHS + 0.8 * frozen-parent eta) * 1e6 Pa",
+  "interpolation": "Native cell-constant baseline; float32 bilinear residual; no extrapolation",
+  "correlation_1e_m": {
+    "horizontal": 8.0,
+    "vertical": 1.5
+  },
+  "residual_nominal_sd_pa": 800000.0,
+  "uniform_toughness_pa_sqrt_m": 600000.0,
+  "units": {
+    "coordinates": "m",
+    "stress": "Pa",
+    "toughness": "Pa sqrt(m)",
+    "carter": "m/sqrt(s)"
+  },
+  "uniform_elasticity": {
+    "young_modulus_pa": 33743200000.0,
+    "poisson_ratio": 0.240491
+  },
+  "scenario_assumptions": {
+    "source": "Frozen B106 Petrel native-cell stress plus synthetic 8m/1.5m correlated residual",
+    "KIC": "Uniform 0.6MPa sqrt(m), exploratory inherited reference, not measured B106",
+    "Carter": "Per-layer G0 estimates; single-face CL, Cprime=2CL; not measured calibration",
+    "elasticity": "Uniform E=33.7432GPa and nu=.240491; medians of Chang7 grid samples",
+    "orientation": "Grid-I section; actual fracture azimuth not calibrated",
+    "scope": "User-authorized exploratory predictions, not field-calibrated fracture forecasts"
+  },
+  "source_proxy_approved_for_solver": false,
+  "scope": "Uncalibrated layered Carter study with native B106 stress and fixed synthetic residual.",
+  "layer_Carter": {
+    "carter_layer_file": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\inputs\\layer_carter.csv",
+    "carter_layer_sha256": "1dee28ec8fab66b4af0f0384d11e7b29961d927309e115bb63aa90fb524ef694",
+    "carter_multiplier": 1.0
+  },
+  "material_sampling": "cellwise",
+  "tip_toughness_rule": "Stock local ribbon-cell Kprime array on a fixed grid. Frozen cellwise arrays are resampled after stock checkpoint material refresh. Spatial K is a discretization approximation requiring refinement.",
+  "solver_Kprime_range": [
+    1914922.945926877,
+    1914922.945926877
+  ]
+}

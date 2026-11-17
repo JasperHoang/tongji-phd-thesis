@@ -1,0 +1,185 @@
+"""Read-only checkpoint replay of an isolated front/flow numerical hypothesis."""
+from __future__ import annotations
+import argparse
+from datetime import datetime, timezone
+import hashlib
+import importlib.util
+import json
+import logging
+import os
+from pathlib import Path
+import sys
+import time
+import traceback
+
+ROOT = Path(__file__).resolve().parents[2]
+PROJECT = Path(r'G:\thesis_code\Fortran转Python_sr311')
+sys.path.insert(0, str(ROOT/'code'))
+
+
+def read(path):
+    return json.loads(Path(path).read_text('utf-8-sig'))
+
+
+def sha(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def write(path, value):
+    path=Path(path)
+    temp=path.with_suffix('.tmp')
+    temp.write_text(json.dumps(value,ensure_ascii=False,indent=2,allow_nan=False),encoding='utf-8')
+    temp.replace(path)
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--source',type=Path,required=True)
+    parser.add_argument('--checkpoint',default='capture/last_accepted_full.npz')
+    parser.add_argument('--output',type=Path,required=True)
+    parser.add_argument('--dt',type=float,required=True)
+    parser.add_argument('--alpha',type=float,default=1.)
+    parser.add_argument('--backtracks',type=int,default=10)
+    parser.add_argument('--front-iters',type=int,default=25)
+    parser.add_argument('--decrease',action='store_true')
+    parser.add_argument('--native-control',action='store_true')
+    parser.add_argument('--wet',action='store_true')
+    parser.add_argument('--iterative',action='store_true')
+    args=parser.parse_args()
+    if not 0<args.dt<=2. or not 25<=args.front_iters<=100:
+        raise ValueError('Diagnostic control out of declared range')
+    output=args.output.resolve();output.relative_to(ROOT)
+    output.mkdir(parents=True,exist_ok=False)
+    for key in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS','NUMBA_NUM_THREADS'):
+        os.environ[key]='1'
+    os.environ['NUMBA_CACHE_DIR']=str(Path(os.environ['TEMP'])/'b106_front_20261008_cache')
+    import numpy as np
+    sys.path.insert(0,str(PROJECT/'single_fracture'))
+    import run as native
+    from mesh_config import make_mesh
+    from geology_factory import load_geology
+    from solver_compat import keep_matvec_vector
+    from front_state_consistency import install_front_state_guard
+    from scheduled_time_steps import install_scheduled_time_steps
+    from ehl_operator_cache import install_ehl_operator_cache
+    from active_index_cache import install_active_index_cache
+    from ssd_v15.repairs import Composite
+    import pyfrac.controller as controller
+    from globalized_front import GlobalizedFront
+    checkpoint=(args.source/args.checkpoint).resolve()
+    schema=checkpoint.with_name(checkpoint.stem+'_schema.json')
+    protected=[checkpoint,schema,args.source/'config.json',Path(__file__),Path(__file__).with_name('globalized_front.py'),Path(__file__).with_name('trial_supply.py'),Path(__file__).with_name('wet_flux.py'),Path(__file__).with_name('direct_observer.py')]
+    sources={str(p):sha(p) for p in protected}
+    spec=importlib.util.spec_from_file_location('globalized_probe_serializer',PROJECT/'research/b106_scan_20261008/u013_guard_repro/observer.py')
+    serializer=importlib.util.module_from_spec(spec);spec.loader.exec_module(serializer)
+    with np.load(checkpoint,allow_pickle=False) as data:
+        restored=serializer.thaw_object({k:data[k].copy() for k in data.files},read(schema))
+    old=object.__new__(native.Fracture);old.__dict__.update(vars(restored))
+    cfg=read(args.source/'config.json');mesh=make_mesh(cfg['mesh'])
+    for key,value in vars(old.mesh).items():
+        other=getattr(mesh,key)
+        if not (np.array_equal(value,other,equal_nan=True) if isinstance(value,np.ndarray) else value==other):
+            raise ValueError('Rebuilt mesh differs: '+key)
+    old.mesh=mesh
+    geology=load_geology(cfg,args.source/'config.json')
+    fields=geology.vector_fields(mesh.CenterCoor[:,0],mesh.CenterCoor[:,1])
+    eprime=cfg['young_modulus_pa']/(1-cfg['poisson_ratio']**2)
+    mat=native.MaterialProperties(mesh,eprime,toughness=fields['toughness_pa_sqrt_m'],
+        confining_stress=fields['stress_pa'],Carters_coef=fields['carter_m_sqrt_s'],minimum_width=1.e-8)
+    fluid=native.FluidProperties(viscosity=cfg['viscosity_pa_s'])
+    inj=native.InjectionProperties(cfg['injection_rate_m3_s'],mesh,source_coordinates=[0.,0.])
+    sim=native.SimulationProperties()
+    sim.frontAdvancing='implicit';sim.projMethod='LS_continousfront'
+    sim.useBlockToeplizCompression=True;sim.EHL_iter_lin_solve=args.iterative
+    sim.enableRemeshing=False;sim.finalTime=cfg['final_time_s']
+    sim.maxFrontItrs=args.front_iters
+    sim.tmStpPrefactor=cfg.get('time_step_prefactor',.5)
+    from pyfrac.solid.elasticity_isotropic import load_isotropic_elasticity_matrix_toepliz
+    C=load_isotropic_elasticity_matrix_toepliz(mesh,eprime,C_precision=np.float64,Kernel='R0')
+    keep_matvec_vector(C)
+    guard=install_front_state_guard()
+    scheduler=install_scheduled_time_steps(cfg['snapshot_times_s'],cfg['final_time_s'])
+    cache=install_ehl_operator_cache();indices=install_active_index_cache()
+    patch=Composite(output/'patch_evidence');coupling=None;trial_supply=None;direct=None;wet=None
+    started=time.perf_counter()
+    report={'purpose':'isolated_numerical_hypothesis_one_step','production_completion_claimed':False,
+        'pid':os.getpid(),'started_utc':datetime.now(timezone.utc).isoformat(),
+        'source':str(args.source.resolve()),'checkpoint':str(checkpoint),'old_time_s':float(old.time),
+        'requested_dt_s':args.dt,'native_control':args.native_control,'front_iterations_limit':args.front_iters,
+        'relaxation':args.alpha,'residual_decrease_line_search':args.decrease,'source_sha256':sources,
+        'linear_solver':'iterative' if args.iterative else 'direct','wet_face_discretization':args.wet,
+        'layer_Carter_coefficients_changed':False,'stress_field_changed':False,'qualified_for_publication':False}
+    write(output/'launch.json',report)
+    logging.basicConfig(level=logging.WARNING)
+    try:
+        patch.install()
+        from direct_observer import DirectAssemblyObserver
+        direct=DirectAssemblyObserver(patch.supply).install()
+        if args.wet:
+            from wet_flux import WetFlux
+            wet=WetFlux(output/'wet_flux',patch.native.geometry).install()
+        from trial_supply import TrialSupply
+        trial_supply=TrialSupply(patch.supply,patch.native.geometry,output/'provisional_supply.jsonl').install()
+        if not args.native_control:
+            coupling=GlobalizedFront(patch.native.geometry,patch.output/'globalized_front',
+                relaxation=args.alpha,backtracks=args.backtracks,decrease=args.decrease).install()
+        status,candidate=controller.attempt_time_step(old,C,None,mat,fluid,sim,inj,args.dt)
+        report.update(returned_status=int(status),returned_time_s=float(candidate.time) if candidate is not None else None)
+        if status==1:
+            dt=float(candidate.time-old.time)
+            expected=float(old.w.sum()*mesh.EltArea+cfg['injection_rate_m3_s']*dt-candidate.LkOff.sum())
+            volume=float(candidate.w.sum()*mesh.EltArea)
+            module=sys.modules[type(patch.accepted).__module__]
+            certificate=patch.supply.certificates.get(module.state_key(candidate.time,candidate.w,candidate.pFluid))
+            if not certificate:
+                raise RuntimeError('No exact native supply certificate')
+            minimum=float(candidate.pFluid[candidate.EltCrack].min())
+            mass=abs(volume-expected)/max(abs(expected),1.e-12)
+            global_total=float(candidate.w.sum()*mesh.EltArea+candidate.LkOffTotal.sum())
+            old_total=float(old.w.sum()*mesh.EltArea+old.LkOffTotal.sum())
+            checks={
+                'actual_step_duration':abs(dt-args.dt)<1.e-8,
+                'nonnegative_finite_pressure':minimum>=0 and bool(np.isfinite(candidate.pFluid[candidate.EltCrack]).all()),
+                'step_mass_balance':mass<=1.e-6,
+                'cumulative_balance':abs(global_total-old_total-cfg['injection_rate_m3_s']*dt)/max(abs(global_total),1.e-12)<=1.e-6,
+                'exact_leakoff_certificate':sha_array(candidate.LkOff)==certificate['actual_leakoff_sha256'],
+                'original_Carter_cap':certificate['maximum_leakoff_bound_excess_m3']<=1.e-13,
+                'pressure_complementarity':certificate['maximum_limited_pressure_error_pa']<=.01,
+                'coupling_unrelaxed_residual':coupling is None or coupling.key is None or coupling.ready(),
+            }
+            report.update(checks=checks,passed_one_step=all(checks.values()),mass_relative_error=mass,
+                min_fluid_pressure_pa=minimum,actual_dt_s=dt,supply_certificate=certificate)
+            serializer.save_state(output,'candidate_full',serializer.freeze_object(candidate))
+        else:
+            report['passed_one_step']=False
+    except Exception as error:
+        report.update(passed_one_step=False,error_type=type(error).__name__,error=str(error),traceback=traceback.format_exc())
+    finally:
+        if trial_supply is not None:
+            trial_supply.uninstall()
+        if wet is not None:
+            wet.uninstall()
+        if direct is not None:
+            direct.uninstall()
+        if coupling is not None:
+            report['globalized_trial_count']=len(coupling.events)
+            report['coupling_ready']=coupling.ready()
+            coupling.uninstall()
+        patch.uninstall()
+        indices.uninstall();cache.uninstall()
+        scheduler.export(output/'scheduler.json');scheduler.uninstall()
+        guard.export(output/'front_state_guard.json');guard.uninstall()
+        report['wall_s']=time.perf_counter()-started
+        report['sources_unchanged']=all(sha(p)==h for p,h in sources.items())
+        report['finished_utc']=datetime.now(timezone.utc).isoformat()
+        write(output/'report.json',report)
+    print(json.dumps(report,ensure_ascii=False),flush=True)
+    return 0 if report.get('passed_one_step') and report['sources_unchanged'] else 1
+
+
+def sha_array(array):
+    return hashlib.sha256(array.tobytes()).hexdigest()
+
+
+if __name__=='__main__':
+    raise SystemExit(main())

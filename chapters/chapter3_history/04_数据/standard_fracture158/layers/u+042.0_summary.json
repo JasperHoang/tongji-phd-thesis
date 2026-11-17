@@ -1,0 +1,190 @@
+{
+  "config": {
+    "mode": "infinite",
+    "coupling": true,
+    "beyond_table": "nearest",
+    "fluid": {
+      "mu_mPa_s": 1.35,
+      "B_o": 1.28,
+      "c_o_per_MPa": 0.0015,
+      "rho_sc_kg_m3": 840.0,
+      "p_b_MPa": 11.0
+    },
+    "rock": {
+      "K_s_GPa": 40.0
+    },
+    "fracture": {
+      "C0_um2cm": 15.0,
+      "beta_p_per_MPa": 0.029,
+      "lab_conc_kg_m2": 10.0,
+      "rho_s_kg_m3": 2650.0,
+      "phi_m": 0.585,
+      "Cu0_um2cm": 0.001,
+      "beta_u_per_MPa": 0.1,
+      "n_d": 1.0,
+      "trace_frac": 0.1,
+      "partial": "linear",
+      "phi_f_pack": 0.415,
+      "C_inf_um2cm": 10000.0
+    },
+    "grid": {
+      "dy1_m": 0.05,
+      "ry": 1.3,
+      "rx": 1.3,
+      "rz": 1.3,
+      "margin_x_m": 4.0,
+      "margin_z_m": 4.0,
+      "ext_factor": 1.5,
+      "perf_half_m": 0.5
+    },
+    "schedule": {
+      "dp_MPa": 3.0,
+      "days": 30.0,
+      "report_days": [
+        1.0,
+        3.0,
+        7.0,
+        15.0,
+        30.0
+      ],
+      "dt0_s": 60.0,
+      "dt_growth": 1.1,
+      "dt_max_s": 86400.0,
+      "picard_tol": 0.002,
+      "picard_max": 10,
+      "max_cuts": 6
+    }
+  },
+  "model": {
+    "grid": {
+      "nx": 72,
+      "ny": 29,
+      "nz": 50,
+      "n_matrix": 104400,
+      "n_frac": 120,
+      "core_cols_pl3d": [
+        41,
+        78
+      ],
+      "core_rows_pl3d": [
+        30,
+        49
+      ],
+      "L_h_m": 303.9026939902498,
+      "L_v_m": 96.10247000703544,
+      "eta_h_max_m2_s": 0.003959055530458309,
+      "eta_v_max_m2_s": 0.00039590555304583097,
+      "domain_m": {
+        "x": 779.0360463463828,
+        "y": 335.7302107243522,
+        "z": 227.47220306106004
+      },
+      "MD_range_m": [
+        1746.228858855297,
+        1973.8121710798086
+      ],
+      "ix0": -24,
+      "kz0": -15
+    },
+    "fracture_area_m2": 60.0,
+    "fracture_area_connected_m2": 60.0,
+    "n_islands": 1,
+    "frac_MD_range_m": [
+      1859.0200265159444,
+      1861.0210034191612
+    ],
+    "perf": {
+      "cells": 2,
+      "MD_m": 1860.0205149675528,
+      "zone": [
+        2,
+        2
+      ],
+      "p_i_MPa": 14.597464877791207,
+      "p_wf_MPa": 11.597464877791207
+    },
+    "sig0_MPa": {
+      "min": 10.396646237550478,
+      "p50": 10.402535122208793,
+      "max": 10.408424006867108
+    },
+    "frac_area_share_beyond_table": 0.0,
+    "conductivity": {
+      "w_lab_mm": 6.450572488308337,
+      "d_p_mm": 0.15,
+      "zone_cells": {
+        "无支撑": 0,
+        "部分单层": 0,
+        "有效支撑": 120
+      },
+      "C_init_um2cm": {
+        "p10": 10000.0,
+        "p50": 10000.0,
+        "p90": 10000.0,
+        "max": 10000.0
+      }
+    }
+  },
+  "checks": {
+    "inflow_vs_Qfm": 0.0,
+    "depletion_vs_Qfm": 5.652231658890168e-15,
+    "contact_vs_area": 5.921189464667501e-16,
+    "boundary_D_over_dp": 0.0005600898070588359,
+    "depletion_share_beyond_table": 6.98467389325412e-45,
+    "inflow_share_beyond_table": 0.0
+  },
+  "report": {
+    "1d": {
+      "Np_sc_m3": 2.162047088643768,
+      "Np_t": 1.8161195544607653,
+      "q_sc_m3d": 1.7961654383549834
+    },
+    "3d": {
+      "Np_sc_m3": 5.406417453155244,
+      "Np_t": 4.541390660650405,
+      "q_sc_m3d": 1.5270808818497201
+    },
+    "7d": {
+      "Np_sc_m3": 11.08702860394916,
+      "Np_t": 9.313104027317292,
+      "q_sc_m3d": 1.3591119815134352
+    },
+    "15d": {
+      "Np_sc_m3": 21.330335374709716,
+      "Np_t": 17.917481714756164,
+      "q_sc_m3d": 1.234338748110232
+    },
+    "30d": {
+      "Np_sc_m3": 38.97016388178299,
+      "Np_t": 32.73493766069771,
+      "q_sc_m3d": 1.1376056408179858
+    }
+  },
+  "mass_err": 5.232612666821494e-11,
+  "fm_err": 5.697814172268347e-15,
+  "max_lin_residual": 1.256472343835002e-15,
+  "provenance": {
+    "job": {
+      "id": "G1_geo_+042",
+      "kind": "geo",
+      "batch": "geo_ref_G1_h2_L30",
+      "u": 42,
+      "table": "outputs/geology_tables/layer_table_G1.csv",
+      "priority": 1
+    },
+    "table_sha256": "32d917b8cf2a61c24753318d4bd6a6ba770fdac84f4da9387779f91964318518",
+    "solver_sha256": {
+      "config.py": "3d70a5154eba494fb04f95259fff587238c6943bf2b721956178d357c4dc29a0",
+      "layer_props.py": "7a98922dab30f1a3c06689135f02cd7a1b1707b9603c7ea7e20752b368bd4ac1",
+      "case_input.py": "9d2aa59bfe56e4944f8b730aaf74ab9eeca321da4a4eba8d9e73e6c74fb43a47",
+      "conductivity.py": "bf7358366c8be219bbe70fe6bf2edf0d5334997a048987b28d88c4545ec275b5",
+      "model.py": "485b401e115c9c4613df695f4dfd5cac48f6f3054a5e4161a4a5fa868fd6852f",
+      "system.py": "cb8f231f12c42409e375ba462765e46fa30ee8dba6364c8170626a1faf195d99",
+      "simulate.py": "244ea3f8062c2be7e918d1a96f6cf518bd65a738682e61fbecc4dfe33779544f",
+      "diagnostics.py": "4cf66ef41fa035bf3d990c47394f1d17ca72ffb3be5caa2a0f04b1c46d3befd8",
+      "run_productivity.py": "548e08bf82188945beaa5713ea3ddd9cc66270d1534061a6ff907be137d41ed3"
+    },
+    "worker_sha256": "24348838456543f60db7075672ffb148cc4045c6d9a64f689a9be424d5c1ad91",
+    "symbolic_reuse": false
+  }
+}

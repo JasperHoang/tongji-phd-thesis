@@ -1,0 +1,28 @@
+{
+  "queue_manifest": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\implementation_manifest.json",
+  "queue_manifest_sha256": "cfbbacf2bf7b44643f8f5f62aaab4d5e2692b7bc5d7af2697e696eb1ed8837e3",
+  "job": {
+    "case_id": "u068",
+    "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\formal134_run_20261112\\r\\u068",
+    "checkpoint_file": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\formal134_run_20261112\\r\\u068\\accepted_history\\full_state_00090.000.dill",
+    "checkpoint_time_s": 90.0,
+    "checkpoint_sha256": "bf6b325f677aadde2f1d435d542bdd419581238228df4245830f3151dcd935ed",
+    "checkpoint_state_key": [
+      90.0,
+      "19f42876acd36b4fe362d43aed1e96fad4fb6fd94db84a394b4248c60c2ace0c",
+      "b3ddf9c1d72555c20390fdb6bfd3a5e0a234aeacf3e0998ed59a0848d8894569"
+    ],
+    "source_config": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\formal134_run_20261112\\r\\u068\\config.json",
+    "source_config_sha256": "ab1204cb38a544f282e3453fc6626c8c55d7b18576c1b07a97482e56d1dd0100",
+    "rate_m3_s": 0.025,
+    "target_s": 120.0,
+    "max_dt_s": 0.5,
+    "injection_depth_m": 68.0,
+    "output": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\r\\u068",
+    "physical_configuration_unchanged": true,
+    "passed": true,
+    "audit_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\dispatch_transition\\inputs\\u068\\source0\\checkpoint_selection.json",
+    "audit_sha256": "383e2ded7402f47a97dc8a3a91199f005dc71a86c62746a5a301b483a74162c2",
+    "method": "recovery_front_pause"
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "mode": "stable_python311_explicit_overlay_JIT_retained_unique_short_cache_relocated",
+  "run_identity": {
+    "case_id": "u106",
+    "job_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106s\\jobs\\u106.json",
+    "job_sha256": "c11b787f3017f024b2f8b4150eccc5f370d736cddb6a2933fed0ba63d07dc83b",
+    "output": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\n106s\\r\\u106",
+    "role": "worker",
+    "root_gate_sha256": "526992e0590ab568dda530c5411f9c697f6a9d1d7cfb8cf06fc633954a287768",
+    "diagnostic_mode": true
+  },
+  "original_cache_manager_called": false,
+  "cache_relocation_performed": true,
+  "shared_cache_relocation_skipped": true,
+  "unique_short_cache_relocation_performed": true,
+  "cache_root": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd",
+  "count": 27,
+  "functions": [
+    {
+      "function": "pyfrac.utilities.utility.get_distance_components",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\utilities\\utility.py",
+      "source_sha256": "3db9603b20b729d3cf29c9efab6f8a322e0e391283d2e45f853d2f58ccce6ec2",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\utilities_4f52c8cfd8489189d643a124baf592dbd1c9b356",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\utilities_4f52c8cfd8489189d643a124baf592dbd1c9b356",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\utilities_4f52c8cfd8489189d643a124baf592dbd1c9b356",
+      "signatures": [
+        "(float64, float64, float64, float64)"
+      ],
+      "targetoptions_repr": "{'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R0_elem.get_toeplitzCoe_isotropic",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R0_elem.py",
+      "source_sha256": "300cd8b24fdb9c1a6fa91026393c13a354010f379093550761a313ff75aabf75",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [],
+      "targetoptions_repr": "{'parallel': True, 'nogil': True, 'fastmath': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R0_elem.get_R0_normal_traction_at",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R0_elem.py",
+      "source_sha256": "300cd8b24fdb9c1a6fa91026393c13a354010f379093550761a313ff75aabf75",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [],
+      "targetoptions_repr": "{'parallel': True, 'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_tip_correction.tip_correction_factors",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_tip_correction.py",
+      "source_sha256": "e9f93d45a5ea55fc67695c2939e7789ec9fca4deb62bfebbb9d80695d542d327",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "signatures": [],
+      "targetoptions_repr": "{'parallel': True, 'nogil': True, 'fastmath': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_toeplitz.matvec_fast",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_toeplitz.py",
+      "source_sha256": "d300c058a46719b35a5c39b7082dde0795a2c517405a4d9fb466549adbcb0ca7",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "signatures": [],
+      "targetoptions_repr": "{'parallel': True, 'nogil': True, 'fastmath': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_toeplitz.getFast",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_toeplitz.py",
+      "source_sha256": "d300c058a46719b35a5c39b7082dde0795a2c517405a4d9fb466549adbcb0ca7",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "signatures": [],
+      "targetoptions_repr": "{'parallel': True, 'nogil': True, 'fastmath': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_toeplitz._concat_equal1",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_toeplitz.py",
+      "source_sha256": "d300c058a46719b35a5c39b7082dde0795a2c517405a4d9fb466549adbcb0ca7",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "signatures": [],
+      "targetoptions_repr": "{'fastmath': True, 'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_toeplitz.concat_equal1",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_toeplitz.py",
+      "source_sha256": "d300c058a46719b35a5c39b7082dde0795a2c517405a4d9fb466549adbcb0ca7",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "signatures": [],
+      "targetoptions_repr": "{'fastmath': True, 'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_toeplitz.getSuperFast_sparseC_smooth",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_toeplitz.py",
+      "source_sha256": "d300c058a46719b35a5c39b7082dde0795a2c517405a4d9fb466549adbcb0ca7",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "signatures": [],
+      "targetoptions_repr": "{'nogil': True, 'fastmath': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_toeplitz.getSuperFast_sparseC",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_toeplitz.py",
+      "source_sha256": "d300c058a46719b35a5c39b7082dde0795a2c517405a4d9fb466549adbcb0ca7",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\solid_e172444424537e6085cefa7560e8480798e4666d",
+      "signatures": [],
+      "targetoptions_repr": "{'nogil': True, 'fastmath': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.mesh_obj.mesh.Neighbors",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\mesh_obj\\mesh.py",
+      "source_sha256": "11e305e31c177317fb05b73231bb9cb6cbc18b20ca51388bcdf4c65b624d89b3",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\mesh_obj_00be6b66d08da4a4fbdfe35f78ccb88c654bcc6c",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\mesh_obj_00be6b66d08da4a4fbdfe35f78ccb88c654bcc6c",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\mesh_obj_00be6b66d08da4a4fbdfe35f78ccb88c654bcc6c",
+      "signatures": [
+        "(uint64, uint64, uint64)"
+      ],
+      "targetoptions_repr": "{'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.get_common_var",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [
+        "(float64, float64, float64, float64)"
+      ],
+      "targetoptions_repr": "{'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.sig_zz_Dz_11",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [
+        "(float64, float64, float64, float64)"
+      ],
+      "targetoptions_repr": "{'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.sig_zz_Dz_12",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [
+        "(float64, float64, float64, float64)"
+      ],
+      "targetoptions_repr": "{'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.sig_zz_Dz_13",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [
+        "(float64, float64, float64, float64)"
+      ],
+      "targetoptions_repr": "{'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.sig_zz_Dz_21",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [
+        "(float64, float64, float64, float64)"
+      ],
+      "targetoptions_repr": "{'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.sig_zz_Dz_22",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [
+        "(float64, float64, float64, float64)"
+      ],
+      "targetoptions_repr": "{'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.sig_zz_Dz_23",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [
+        "(float64, float64, float64, float64)"
+      ],
+      "targetoptions_repr": "{'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.sig_zz_Dz_31",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [
+        "(float64, float64, float64, float64)"
+      ],
+      "targetoptions_repr": "{'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.sig_zz_Dz_32",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [
+        "(float64, float64, float64, float64)"
+      ],
+      "targetoptions_repr": "{'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.sig_zz_Dz_33",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [
+        "(float64, float64, float64, float64)"
+      ],
+      "targetoptions_repr": "{'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.isotropic_R4_kernel",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [
+        "(float64, float64, float64, float64, float64, float64, float64)"
+      ],
+      "targetoptions_repr": "{'nogil': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.get_toeplitzCoe_isotropic_R4",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [],
+      "targetoptions_repr": "{'parallel': True, 'nogil': True, 'fastmath': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.get_R4_normal_traction_at",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [],
+      "targetoptions_repr": "{'parallel': True, 'nogil': True, 'fastmath': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.matvec_fast_R4",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [],
+      "targetoptions_repr": "{'parallel': True, 'nogil': True, 'fastmath': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.getFast_R4",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [],
+      "targetoptions_repr": "{'parallel': True, 'nogil': True, 'fastmath': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    },
+    {
+      "function": "pyfrac.solid.elasticity_kernels.isotropic_R4_elem.getFast_sparseC_R4",
+      "source": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\code\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "source_sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "previous_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd\\elasticity_kernels_a247d98a43850293df6794b95d545ec9e7d46e01",
+      "signatures": [],
+      "targetoptions_repr": "{'nogil': True, 'fastmath': True, 'nopython': True, 'boundscheck': None}",
+      "py_func_identity_unchanged": true,
+      "targetoptions_unchanged": true,
+      "signatures_unchanged": true
+    }
+  ],
+  "scientific_functions_and_options_unchanged": true,
+  "JIT_disabled": false,
+  "initial_short_workspace_cache": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd",
+  "environment_cache_before": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba",
+  "numba_config_cache_before": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\domain_extension_recovery_20261112\\runtime_cache\\numba",
+  "environment_cache_path": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd",
+  "numba_config_cache_dir": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\nc_st17\\29848_7f19dc3dfacd",
+  "original_runner_environment_override_observed": true,
+  "explicit_signatures_may_compile_or_restore_during_import": true
+}

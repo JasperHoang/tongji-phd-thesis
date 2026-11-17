@@ -1,0 +1,65 @@
+{
+  "completed_fracture_and_proppant_cases": 30,
+  "production_included": false,
+  "pl3d_mass_error_max": 1.0818533808912482e-13,
+  "terminal_pressure_flags": 4,
+  "history_pressure_flags": 30,
+  "groups": [
+    {
+      "lambda": -1.0,
+      "Ap_median_m2": 330.25,
+      "R_GS_p_median": 0.93044775251765,
+      "du_p_median_m": 0.36391984359726237,
+      "support_classes": {
+        "水平长条": 4,
+        "下偏": 1,
+        "近井对称": 1
+      }
+    },
+    {
+      "lambda": -0.5,
+      "Ap_median_m2": 337.0,
+      "R_GS_p_median": 0.8537247309948199,
+      "du_p_median_m": 0.3399746454162589,
+      "support_classes": {
+        "近井对称": 5,
+        "下偏": 1
+      }
+    },
+    {
+      "lambda": 0.0,
+      "Ap_median_m2": 377.5,
+      "R_GS_p_median": 0.55507418678995,
+      "du_p_median_m": -0.03906963219432669,
+      "support_classes": {
+        "近井对称": 4,
+        "上偏": 2
+      }
+    },
+    {
+      "lambda": 0.5,
+      "Ap_median_m2": 349.5,
+      "R_GS_p_median": 0.22917087100512307,
+      "du_p_median_m": -1.1773193005902662,
+      "support_classes": {
+        "近井对称": 3,
+        "上下分离": 1,
+        "上偏": 1,
+        "水平长条": 1
+      }
+    },
+    {
+      "lambda": 1.0,
+      "Ap_median_m2": 315.5,
+      "R_GS_p_median": 0.06599273470091954,
+      "du_p_median_m": -0.2552506425002683,
+      "support_classes": {
+        "上下分离": 2,
+        "下偏": 1,
+        "上偏": 1,
+        "水平长条": 1,
+        "近井对称": 1
+      }
+    }
+  ]
+}

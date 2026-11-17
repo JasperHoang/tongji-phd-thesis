@@ -1,0 +1,106 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>README</title><link rel="stylesheet" href="atlas/atlas.css"></head><body><nav><a href="index.html">资料包导航</a><a href="atlas/index.html">134位置图鉴</a><a href="https://github.com/JasperHoang/b106-ch2-ch3-research">GitHub仓库</a></nav><article class="doc"><h1 id="b106">B106：第二、三章研究资料包</h1>
+<p><strong>二维分层压裂的数值稳定性、双甜点预测、导流折减机理与分岩性滤失分析。</strong> 2026-11-18公开整理版。当前研究材料、真实计算结果与待完成验证分别标明；本仓库不是已通过现场验证的选址工具。</p>
+<p>本包把第二章“什么结果可以使用”与第三章“如何由工程响应预测地质—工程匹配”衔接起来。主稿底本为2026-11-09 v15；2026-11-17补充模块加入134个位置、120 s分层滤失全链结果。本次整理没有重跑水力、支撑剂或瞬态产能模拟。</p>
+<h2 id="_1">从这里开始</h2>
+<table>
+<thead>
+<tr>
+<th>阅读目的</th>
+<th>入口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>先看两章要解决什么问题、证据到哪里</td>
+<td><a href="docs/00_research_map.html">研究问题与两章关系</a></td>
+</tr>
+<tr>
+<td>第二章具体遇到什么数值问题、怎样处理、尚缺什么</td>
+<td><a href="docs/01_numerical_problems.html">数值求解问题总表</a></td>
+</tr>
+<tr>
+<td>第三章双甜点怎样一步一步预测</td>
+<td><a href="docs/02_prediction_workflow.html">预测流程与样本规则</a></td>
+</tr>
+<tr>
+<td>面积、导流、地质供液为什么共同决定产能</td>
+<td><a href="docs/03_mechanism_model.html">量化机理模型</a></td>
+</tr>
+<tr>
+<td>新分岩性滤失结果怎样分析</td>
+<td><a href="docs/04_leakoff_analysis.html">已得到的结果与下一步分析</a></td>
+</tr>
+<tr>
+<td>下一步科研与论文修改按什么顺序做</td>
+<td><a href="docs/05_next_steps.html">未解决问题与执行次序</a></td>
+</tr>
+<tr>
+<td>第二章完整正文、19组公式、源码及诊断证据</td>
+<td><a href="chapters/chapter2_evidence/README.md">第二章v15资料包</a></td>
+</tr>
+<tr>
+<td>第三章当前正文及历史完整研究包</td>
+<td><a href="chapters/current_chapter3_v15.pdf">当前v15 PDF</a> · <a href="chapters/chapter3_history/README_从这里开始.md">历史正文、附录、数据与代码</a></td>
+</tr>
+<tr>
+<td>新修订正文和134位置图鉴</td>
+<td><a href="atlas/第二章_稳定求解补充稿.md">第二章补充稿</a> · <a href="atlas/第三章_分层滤失更新稿与图注.md">第三章更新稿</a> · <a href="atlas/index.html">图鉴入口</a></td>
+</tr>
+<tr>
+<td>核查原修改方案和落实情况</td>
+<td><a href="source_materials/B106%20第二、三章修改方案与科研工作安排.docx">原方案</a> · <a href="atlas/修改方案落实清单.md">逐项落实</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="_2">当前结果</h2>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>实际状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原第二章诊断</td>
+<td>51个位置共享一个分层非均质场；保留事件、试步、起始状态、位置四级统计</td>
+</tr>
+<tr>
+<td>新B106全链</td>
+<td>134个水力位置、134个运移结果、134×2项30 d产能完成</td>
+</tr>
+<tr>
+<td>新施工条件</td>
+<td>Q=0.025 m³/s，绝对目标时刻120 s；含初始种子输入2.999646 m³</td>
+</tr>
+<tr>
+<td>数值恢复</td>
+<td>132例使用恢复；u094/u100/u101含计算域边界暂缓</td>
+</tr>
+<tr>
+<td>历史P_C复算</td>
+<td>106例ρ=0.929、前10命中8、均产差距0.66%</td>
+</tr>
+<tr>
+<td>新P_C前瞻检验</td>
+<td>106例ρ=0.858、前10命中2、均产差距6.23%；134例ρ=0.913</td>
+</tr>
+<tr>
+<td>液体效率与落层</td>
+<td>106例液体效率中位数58.10%；有效支撑区Ⅰ、Ⅱ类面积份额中位数12.14%</td>
+</tr>
+</tbody>
+</table>
+<p>新批次的P_C仍能解释总体排序，但前10优选没有优于面积判据。历史90 s与新120 s同时改变排量、时长及数值处理，不能把全部差值解释为纯滤失效应。</p>
+<h2 id="_3">下载、阅读与复核</h2>
+<p>整个仓库可通过GitHub的 <strong>Code → Download ZIP</strong> 下载；发布页另提供固定版本压缩包及SHA256。解压后打开根目录<code>index.html</code>或<code>atlas/index.html</code>，不需要本地服务器。图鉴含9幅新汇总图及134个位置的水力、支撑剂/初始导流、产能三个图组，每组提供PNG/PDF/SVG。</p>
+<pre><code class="language-bash">python -m pip install -r requirements-analysis.txt
+python scripts/analyze_bundle.py
+python scripts/check_bundle.py
+</code></pre>
+<p>第一条分析命令从包内冻结的初始导流场和分层供液数组重新计算P_C，并核对事前冻结值、30 d累产、排序、前10及代理偏差；不调用水力或瞬态产能求解。第二条检查文件清单、压缩日志、图鉴相对链接与关键数据数量。默认新输出位于<code>verification/recomputed/</code>，原结果不覆盖。历史匹配复核入口另见<a href="chapters/chapter3_history/05_代码/运行说明.md">运行说明</a>。</p>
+<h2 id="_4">包含范围与版本关系</h2>
+<p><code>chapters/</code>保存完整章节和已有专题资料包；<code>atlas/</code>保存新增正文、汇总图、逐位置图与论文统计；<code>data/leakoff_120s/</code>保存134个采用水力目录的根层输出、运移场及时间快照、268组产能场与曲线、事前预测冻结和输入；<code>code/</code>保存实际下游实现及采用水力实现来源；<code>evidence/</code>保存问题诊断说明；<code>provenance/</code>记录来源别名、原始及发布SHA。</p>
+<p>大于1 MiB的逐事件JSONL以<code>.jsonl.gz</code>无损保存，可用Python的<code>gzip.open</code>读取。复制件保持源字节；仅公开导航和新分析代码采用相对路径，变换另行登记。历史代码快照仍可能保留原机器路径，不能把其“已收入”理解为全部旧求解入口已经迁移可运行。新入口的实际核查见<a href="verification/report.json">发布核查</a>。</p>
+<p>当前第三章PDF为完整v15的第52—105物理页节选，保持原图表与引文编号；可编辑独立Word和37条书目来自原第三章历史包。最新补充稿独立存放，尚未将全部补充回并为送审Word。第二章原稿“新增负开度”的已知事件误称须按<a href="chapters/chapter2_evidence/01_问题与解决程度.md">校对依据</a>理解为新增负流体压力。</p>
+<p>历史失败重试的全量中间状态、大型Petrel工程、Python环境和第三方论文全文不在本包内；失败分类与主要诊断证据保留。未做的跨层网格加密、无扰动对照、滤失敏感性及现场标定继续作为待研究项。原文献出处和开源代码许可保留，见<a href="RIGHTS_AND_SOURCES.html">来源与使用说明</a>。</p></article></body></html>

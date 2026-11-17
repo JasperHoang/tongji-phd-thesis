@@ -1,0 +1,156 @@
+{
+  "run_id": "r_z1989v67_1",
+  "started_utc": "2026-11-05T14:44:06.158067+00:00",
+  "status": "finished",
+  "entry": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\accelerated_volume_v67\\high_rate_continue_full_state.py",
+  "entry_args": [
+    "--source",
+    "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a67\\source_z1989_after_three_validated_steps",
+    "--checkpoint",
+    "capture/checkpoint.npz",
+    "--max-dt",
+    "0.01",
+    "--tail-rate",
+    "48.0",
+    "--initial-dt",
+    "0.01"
+  ],
+  "original_run": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a67\\runs\\z1989",
+  "max_attempts": 1,
+  "first_dt_base": 1.0,
+  "first_dt_power": 0,
+  "capture_supply": 0,
+  "output": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\PL3D_研究方案_20261104\\batchA\\root\\r\\r_z1989v67_1",
+  "first_dt_factor": 1.0,
+  "first_dt_factor_hex": "0x1.0000000000000p+0",
+  "attempts": [
+    {
+      "attempt": 1,
+      "old_time_s": 114.69737077139295,
+      "proposed_dt_s": 0.01,
+      "forwarded_dt_s": 0.01,
+      "forwarded_dt_hex": "0x1.47ae147ae147bp-7",
+      "started_s": 4.301255299942568,
+      "wall_s": 178.4131118999794,
+      "status": 1,
+      "returned_time_s": 114.70737077139296
+    }
+  ],
+  "stopped_by_gate": true,
+  "entry_result": {
+    "return_code": 1,
+    "exception": null,
+    "main_started_s": 0.3304172999924049,
+    "main_finished_s": 183.80401419999544,
+    "sys_path_added": [
+      "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5",
+      "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5",
+      "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5",
+      "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\accelerated_volume_v67",
+      "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5",
+      "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5",
+      "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture",
+      "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code",
+      "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\accelerated_volume_v67"
+    ],
+    "controller_patched": true
+  },
+  "finished_utc": "2026-11-05T14:47:10.480099+00:00",
+  "passed": true,
+  "checks": {
+    "controller_patched_once": true,
+    "attempts_within_limit": true,
+    "entry_raised_nothing": true,
+    "only_gate_stop_failure": true,
+    "entry_sources_unchanged": true,
+    "mirror_unchanged": true,
+    "watched_trees_unchanged": true,
+    "manifest_parity": true,
+    "evidence_synced": true,
+    "first_attempt_matches_original": true
+  },
+  "unchanged": {
+    "original_run": [
+      "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a67\\runs\\z1989",
+      true
+    ],
+    "watch_0": [
+      "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code",
+      true
+    ],
+    "watch_1": [
+      "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\inputs",
+      true
+    ],
+    "watch_2": [
+      "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5",
+      true
+    ],
+    "source": [
+      "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a67\\source_z1989_after_three_validated_steps",
+      true
+    ]
+  },
+  "failure": {
+    "type": "GateStop",
+    "message": "Batch A gate: stop before actual PDE attempt 2",
+    "traceback": "Traceback (most recent call last):\n  File \"G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\accelerated_volume_v67\\high_rate_continue_full_state.py\", line 333, in main\n    controller.run()\n  File \"G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\PL3D_研究方案_20261104\\scripts\\batch_a_gate.py\", line 228, in run\n    return original(controller)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\controller.py\", line 447, in run\n    status, Fr_n_pls1 = self.advance_time_step(\n                        ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\accelerated_volume_v67\\adaptive_start.py\", line 23, in advance\n    result=original(controller,Frac,C,forwarded,perfNode)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\retry_settings.py\", line 73, in advance\n    return original(controller, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<distinct-halved-time-step-retries>\", line 46, in advance_time_step\n  File \"G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\PL3D_研究方案_20261104\\scripts\\batch_a_gate.py\", line 263, in gated\n    raise GateStop(f\"Batch A gate: stop before actual PDE attempt {number}\")\nGateStop: Batch A gate: stop before actual PDE attempt 2\n"
+  },
+  "execution": {
+    "finished_utc": "2026-11-05T14:47:09.960831+00:00",
+    "native_reached_target": false,
+    "sources_unchanged": true,
+    "native_validation_passed": false,
+    "independent_continuation_audit_still_required": true,
+    "completion_claimed": false,
+    "return_code": 1,
+    "elapsed_from_seed_s": 114.36288244118768,
+    "wall_s": 180.04057409998495
+  },
+  "manifest_parity": {
+    "matches": true,
+    "differences": []
+  },
+  "spool": {
+    "sync_finished": true,
+    "stage": "C:\\Users\\CJHoang\\.codex\\visualizations\\2026\\10\\27\\01a17cf0-de28-79f3-aa3f-7e6f01d3e2cb\\coal_pl3d_evidence_spool\\16d922583841_6483336a8dfa",
+    "file_count": 30,
+    "bytes": 613396
+  },
+  "original_first_step": {
+    "old_time_s": 114.69737077139295,
+    "dt_s": 0.01,
+    "source": "actual_step_limit"
+  },
+  "environment": {
+    "python": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]",
+    "executable": "H:\\miniconda3\\envs\\sr311\\python.exe",
+    "pid": 71296,
+    "cwd": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\PL3D_研究方案_20261104\\batchA\\root\\r",
+    "dont_write_bytecode": true,
+    "module_versions": {
+      "numpy": "2.3.5",
+      "scipy": "1.16.3",
+      "numba": "0.65.1",
+      "dill": "0.3.8"
+    },
+    "metadata_versions": {
+      "numpy": "2.3.5",
+      "scipy": "1.16.1"
+    },
+    "env": {
+      "PYTHONHASHSEED": null,
+      "PYTHONIOENCODING": "utf-8",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMBA_NUM_THREADS": "1",
+      "NUMBA_CACHE_DIR": "C:\\Users\\CJHoang\\AppData\\Local\\Temp\\b106_front_20261008_cache"
+    }
+  },
+  "timing": {
+    "setup_wall_s": 3.970837999950163,
+    "first_attempt_wall_s": 178.4131118999794,
+    "main_wall_s": 183.47359690000303
+  }
+}

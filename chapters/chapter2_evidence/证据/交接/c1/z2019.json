@@ -1,0 +1,134 @@
+{
+  "source_type": "new_variant",
+  "case": 2019,
+  "definition": {
+    "case": 2019,
+    "original_run": "z2019_5ff6424b",
+    "t_B": 43.457444023521184,
+    "t_eval": 65.18616603528177,
+    "T_stop": 90.34448833020528,
+    "snapshot_index": 3,
+    "source_config": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\configs_heterogeneous_q030_t120\\z2019.json",
+    "source_sha256": "1811bfb9ab1473afc721ea78a279f10f0c441da3b04076204693ed96d4ebc4dd",
+    "layers": [
+      {
+        "name": "D25 9号煤泥质主夹矸",
+        "top_depth_m": 2028.0,
+        "bottom_depth_m": 2028.25,
+        "stress_pa": 36500000.0,
+        "stress_background_reference_pa": 0.0,
+        "toughness_pa_sqrt_m": 600000.0,
+        "carter_m_sqrt_s": 3e-06
+      },
+      {
+        "name": "D26 9号煤砂质主夹矸",
+        "top_depth_m": 2028.25,
+        "bottom_depth_m": 2028.5,
+        "stress_pa": 36500000.0,
+        "stress_background_reference_pa": 0.0,
+        "toughness_pa_sqrt_m": 600000.0,
+        "carter_m_sqrt_s": 3e-06
+      }
+    ],
+    "replacement_stress_pa": 34200000.0,
+    "intervention_is_synthetic": true,
+    "source_type": "derived"
+  },
+  "outcome": "O2",
+  "support": true,
+  "minimum_shift_m": 3.0,
+  "reproduction": {
+    "exact": true,
+    "supply_rows": 1,
+    "attempt_rows": 162,
+    "supply_difference": null,
+    "attempt_difference": null,
+    "float_comparison": "original JSON decimal tokens, wall durations ignored"
+  },
+  "baseline_stable": true,
+  "B_failure": {
+    "time_s": 43.457444023521184,
+    "cell_ids": [
+      9883
+    ],
+    "depths_m": [
+      2028.5
+    ]
+  },
+  "T_failure": {
+    "time_s": 50.15353697032814,
+    "cell_ids": [
+      8957
+    ],
+    "depths_m": [
+      2031.5
+    ]
+  },
+  "T_interface_relation": [
+    {
+      "depth_m": 2031.5,
+      "nearest_interface_m": 2031.0,
+      "direction": 1,
+      "signed_rows_after_interface": 1.0,
+      "upper_stress_MPa": 33.8,
+      "lower_stress_MPa": 37.2,
+      "crossing_type": "rise",
+      "sampled_segment": 16,
+      "nearest_interface_tie": false
+    }
+  ],
+  "T_empty_supply_certificate": null,
+  "divergence": {
+    "attempt": 78,
+    "t_div": 8.781046499777437,
+    "difference": {
+      "path": ".dt_s",
+      "original": 0.281504873671277,
+      "replay": 0.2815048736564288,
+      "reason": "value"
+    }
+  },
+  "prefix_geometry": {
+    "status": "符合一行距离界限",
+    "abnormal": false,
+    "distance_to_changed_layer_m": 0.0,
+    "row_height_m": 0.5,
+    "evidence": {
+      "time_s": 30.34448833020528,
+      "shallowest_m": 2015.0,
+      "deepest_m": 2032.0,
+      "npz": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\PL3D_研究方案_20261104\\batchC1\\runs\\z2019_B\\capture\\accepted_states\\accepted_output_000132.npz",
+      "method": "saved_full_state"
+    }
+  },
+  "endings": {
+    "B": {
+      "accepted_time_s": 47.70888723112992,
+      "return_code": 1,
+      "timed_out": false,
+      "exception": {
+        "type": "SystemExit",
+        "message": "Simulation failed."
+      },
+      "parse_counts": {
+        "lines": 175
+      },
+      "finished_utc": "2026-11-07T17:32:57.049946+00:00"
+    },
+    "T": {
+      "accepted_time_s": 58.701015699936654,
+      "return_code": 1,
+      "timed_out": false,
+      "exception": {
+        "type": "SystemExit",
+        "message": "Simulation failed."
+      },
+      "parse_counts": {
+        "lines": 196
+      },
+      "finished_utc": "2026-11-07T16:56:37.798307+00:00"
+    }
+  },
+  "active_count_ratio_T_over_B": 0.9841075794621027,
+  "intervention_is_synthetic": true
+}

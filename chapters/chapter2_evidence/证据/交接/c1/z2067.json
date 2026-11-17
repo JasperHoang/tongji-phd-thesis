@@ -1,0 +1,113 @@
+{
+  "source_type": "new_variant",
+  "case": 2067,
+  "definition": {
+    "case": 2067,
+    "original_run": "z2067_d31c901d",
+    "t_B": 15.08484755977079,
+    "t_eval": 22.627271339656183,
+    "T_stop": 30.34448833020528,
+    "snapshot_index": 1,
+    "source_config": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\configs_heterogeneous_q030_t120\\z2067.json",
+    "source_sha256": "3428ffd37547add949fe0d0e8a0dbbda96ce3175a7da97d9c17f7c9f0f101b7b",
+    "layers": [
+      {
+        "name": "C15 本溪组局部薄层灰岩",
+        "top_depth_m": 2072.0,
+        "bottom_depth_m": 2074.0,
+        "stress_pa": 42000000.0,
+        "stress_background_reference_pa": 0.0,
+        "toughness_pa_sqrt_m": 600000.0,
+        "carter_m_sqrt_s": 3e-06
+      }
+    ],
+    "replacement_stress_pa": 40000000.0,
+    "intervention_is_synthetic": true,
+    "source_type": "derived"
+  },
+  "outcome": "O1",
+  "support": true,
+  "reproduction": {
+    "exact": true,
+    "supply_rows": 1,
+    "attempt_rows": 96,
+    "supply_difference": null,
+    "attempt_difference": null,
+    "float_comparison": "original JSON decimal tokens, wall durations ignored"
+  },
+  "baseline_stable": true,
+  "B_failure": {
+    "time_s": 15.08484755977079,
+    "cell_ids": [
+      11183
+    ],
+    "depths_m": [
+      2072.5
+    ]
+  },
+  "T_failure": null,
+  "T_interface_relation": [],
+  "T_empty_supply_certificate": {
+    "certified": true,
+    "checks": {
+      "positive_supply_calls": true,
+      "zero_failed_calls": true,
+      "zero_limited_calls": true,
+      "bindings_restored": true,
+      "sync_finished": true,
+      "finished_successfully": true,
+      "child_validation_passed": true,
+      "capture_complete": true
+    },
+    "supply_report": {
+      "calls": 602,
+      "limited_calls": 0,
+      "failed_calls": 0,
+      "pressure_clipped": false,
+      "all_native_bindings_restored": true
+    },
+    "logging_semantics": "v15 writes iterations only for constrained or failed solves"
+  },
+  "divergence": {
+    "attempt": 55,
+    "t_div": 4.4595989807717125,
+    "difference": {
+      "path": ".dt_s",
+      "original": 0.2190157755267167,
+      "replay": 0.21901577552516568,
+      "reason": "value"
+    }
+  },
+  "prefix_geometry": {
+    "status": "同步前缀未核验",
+    "abnormal": false,
+    "note": "逐步前缘位置不可得：未记录单元编号"
+  },
+  "endings": {
+    "B": {
+      "accepted_time_s": 15.47349096009153,
+      "return_code": 1,
+      "timed_out": false,
+      "exception": {
+        "type": "SystemExit",
+        "message": "Simulation failed."
+      },
+      "parse_counts": {
+        "lines": 102
+      },
+      "finished_utc": "2026-11-07T16:49:10.383835+00:00"
+    },
+    "T": {
+      "accepted_time_s": 30.34448833020528,
+      "return_code": 0,
+      "timed_out": false,
+      "exception": null,
+      "parse_counts": {
+        "lines": 137
+      },
+      "finished_utc": "2026-11-07T16:56:54.104314+00:00"
+    }
+  },
+  "active_count_ratio_T_over_B": 1.0,
+  "intervention_is_synthetic": true
+}

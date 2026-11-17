@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "time_s": 120.0,
+  "accepted_states": 332,
+  "history_segments": [
+    {
+      "start_s": 0.3029063263417362,
+      "end_s": 120.0,
+      "max_dt_s": 0.5,
+      "pressure_model": "bounded_outflow_valve",
+      "wet_face_mobility_candidate": false
+    }
+  ],
+  "max_global_mass_relative_error": 2.332712354172822e-09,
+  "min_fluid_pressure_pa": 5969231.859568131,
+  "min_pf_minus_pi_pa": -8822768.14043187,
+  "min_width_m": 0.0,
+  "min_leaking_pf_minus_pi_pa": 0.9999999962747097,
+  "max_local_assembly_residual_m3": 8.856402045878768e-08,
+  "max_local_L1_residual_over_injected_step_volume": 6.309649317248853e-05,
+  "local_L1_relative_acceptance_limit": 0.001,
+  "valve_conditions_checked": true,
+  "maximum_valve_pressure_violation_pa": 3.725290298461914e-09,
+  "wet_matrix_actual_assembly_states_checked": 0,
+  "wet_matrix_reconstruction_max_relative": 0.0,
+  "actual_leakoff_m3": 1.668718796458057,
+  "potential_leakoff_m3": 1.671614735367085,
+  "limited_leakoff_fraction": 0.0017324200653160426,
+  "all_steps_flux_symmetric_and_closed": true,
+  "all_steps_materials_audited_at_output": true,
+  "scope": "Numerical consistency checks; grid/time convergence and field calibration are separate."
+}

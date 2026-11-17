@@ -1,0 +1,4212 @@
+{
+  "source_type": "derived",
+  "passed": true,
+  "check_count": 1051,
+  "method": "integer binomial coefficients, direct CSV medians, independent Holm rank calculation",
+  "checks": [
+    {
+      "check": "h1_2 S0 dist|any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S0 dist|any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S0 dist|first_any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S0 dist|first_any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S0 dist|any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S0 dist|any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S0 dist|first_any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S0 dist|first_any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S1 dist|any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S1 dist|any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S1 dist|first_any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S1 dist|first_any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S1 dist|any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S1 dist|any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S1 dist|first_any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S1 dist|first_any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S2 dist|any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S2 dist|any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S2 dist|first_any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S2 dist|first_any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S2 dist|any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S2 dist|any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S2 dist|first_any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S2 dist|first_any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S3 dist|any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S3 dist|any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S3 dist|first_any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S3 dist|first_any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S3 dist|any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S3 dist|any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S3 dist|first_any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_2 S3 dist|first_any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T1 dist|any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T1 dist|any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T1 dist|first_any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T1 dist|first_any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T1 dist|any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T1 dist|any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T1 dist|first_any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T1 dist|first_any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T2 dist|any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T2 dist|any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T2 dist|first_any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T2 dist|first_any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T2 dist|any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T2 dist|any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T2 dist|first_any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T2 dist|first_any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T3 dist|any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T3 dist|any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T3 dist|first_any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T3 dist|first_any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T3 dist|any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T3 dist|any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T3 dist|first_any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T3 dist|first_any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T4 dist|any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T4 dist|any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T4 dist|first_any|table|kc exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T4 dist|first_any|table|kc case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T4 dist|any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T4 dist|any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T4 dist|first_any|table|k1 exact p",
+      "passed": true
+    },
+    {
+      "check": "h1_4 T4 dist|first_any|table|k1 case count",
+      "passed": true
+    },
+    {
+      "check": "H1-4 prespecified seven secondary tests",
+      "passed": true
+    },
+    {
+      "check": "H1-4 Holm 1",
+      "passed": true
+    },
+    {
+      "check": "H1-4 Holm 0",
+      "passed": true
+    },
+    {
+      "check": "H1-4 Holm 3",
+      "passed": true
+    },
+    {
+      "check": "H1-4 Holm 2",
+      "passed": true
+    },
+    {
+      "check": "H1-4 Holm 5",
+      "passed": true
+    },
+    {
+      "check": "H1-4 Holm 4",
+      "passed": true
+    },
+    {
+      "check": "H1-4 Holm 6",
+      "passed": true
+    },
+    {
+      "check": "H1 contact exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 first failure cell unique per comparison",
+      "passed": true
+    },
+    {
+      "check": "h2_1 controls and pressure admissible",
+      "passed": true
+    },
+    {
+      "check": "h2_1 one parent per case/comparison",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise K_over_halfwidth_bound counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise K_over_halfwidth_bound sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise K_over_halfwidth_bound exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2010v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2049v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z1965v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2028v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2043v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2067v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise min_edge_ratio counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise min_edge_ratio sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise min_edge_ratio exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2010v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2049v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z1965v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2028v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2043v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2067v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise w_m counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise w_m sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise w_m exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2010v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2049v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z1965v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2028v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2043v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2067v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise S counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise S sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise S exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2010v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2049v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z1965v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2028v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2043v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2067v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise S_over_w counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise S_over_w sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise S_over_w exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2010v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2049v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z1965v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2028v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2043v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2067v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise K counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise K sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise K exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2010v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2049v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z1965v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2028v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2043v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2067v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise dsigma counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise dsigma sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise dsigma exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2010v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2049v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z1965v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2028v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2043v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2067v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise old_FillF counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise old_FillF sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise old_FillF exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2010v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2049v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z1965v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2028v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2043v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2067v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise old_l counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise old_l sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise old_l exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2010v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2049v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z1965v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2028v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2043v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2067v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise old_v counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise old_v sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise old_v exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2010v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2049v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z1965v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2028v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2043v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2067v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise abs_old_sgndDist counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise abs_old_sgndDist sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise abs_old_sgndDist exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2010v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2049v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z1965v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2028v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2043v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2067v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise delta_sigma_tr counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise delta_sigma_tr sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise delta_sigma_tr exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2010v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2049v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z1965v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2028v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2043v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise c_z2067v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all K_over_halfwidth_bound counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all K_over_halfwidth_bound sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all K_over_halfwidth_bound exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2010v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2049v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z1965v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2028v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2043v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2067v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all min_edge_ratio counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all min_edge_ratio sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all min_edge_ratio exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2010v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2049v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z1965v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2028v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2043v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2067v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all w_m counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all w_m sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all w_m exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2010v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2049v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z1965v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2028v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2043v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2067v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all S counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all S sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all S exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2010v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2049v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z1965v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2028v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2043v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2067v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all S_over_w counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all S_over_w sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all S_over_w exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2010v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2049v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z1965v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2028v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2043v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2067v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all K counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all K sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all K exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2010v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2049v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z1965v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2028v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2043v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2067v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all dsigma counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all dsigma sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all dsigma exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2010v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2049v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z1965v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2028v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2043v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2067v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all old_FillF counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all old_FillF sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all old_FillF exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2010v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2049v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z1965v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2028v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2043v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2067v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all old_l counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all old_l sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all old_l exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2010v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2049v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z1965v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2028v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2043v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2067v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all old_v counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all old_v sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all old_v exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2010v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2049v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z1965v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2028v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2043v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2067v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all abs_old_sgndDist counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all abs_old_sgndDist sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all abs_old_sgndDist exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2010v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2049v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z1965v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2028v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2043v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2067v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all delta_sigma_tr counts",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all delta_sigma_tr sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all delta_sigma_tr exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2010v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2049v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z1965v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2028v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2043v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all c_z2067v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise fixed eleven secondary tests",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise Holm 1",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise Holm 4",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise Holm 6",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise Holm 7",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise Holm 10",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise Holm 0",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise Holm 2",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise Holm 8",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise Holm 5",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise Holm 3",
+      "passed": true
+    },
+    {
+      "check": "h2_1 rise Holm 9",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all fixed eleven secondary tests",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all Holm 1",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all Holm 4",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all Holm 7",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all Holm 8",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all Holm 9",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all Holm 2",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all Holm 6",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all Holm 10",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all Holm 3",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all Holm 0",
+      "passed": true
+    },
+    {
+      "check": "h2_1 all Holm 5",
+      "passed": true
+    },
+    {
+      "check": "h2_2 first failure cell unique per comparison",
+      "passed": true
+    },
+    {
+      "check": "h2_2 controls and pressure admissible",
+      "passed": true
+    },
+    {
+      "check": "h2_2 one parent per case/comparison",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise K_over_halfwidth_bound counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise K_over_halfwidth_bound sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise K_over_halfwidth_bound exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2010v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2049v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z1965v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2028v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2043v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2067v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2082v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2007v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1998v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2004v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1995v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1992v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1968v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2034v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1974v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2055v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2001v16 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2061v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2058v16 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2079v16 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2064v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2052v16 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1989v16 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2016v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise min_edge_ratio counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise min_edge_ratio sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise min_edge_ratio exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2010v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2049v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z1965v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2028v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2043v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2067v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2082v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2007v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1998v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2004v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1995v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1992v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1968v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2034v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1974v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2055v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2001v16 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2061v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2058v16 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2079v16 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2064v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2052v16 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1989v16 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2016v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise w_m counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise w_m sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise w_m exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2010v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2049v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z1965v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2028v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2043v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2067v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2082v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2007v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1998v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2004v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1995v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1992v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1968v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2034v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1974v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2055v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2001v16 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2061v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2058v16 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2079v16 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2064v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2052v16 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1989v16 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2016v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise S counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise S sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise S exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2010v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2049v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z1965v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2028v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2043v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2067v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2082v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2007v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1998v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2004v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1995v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1992v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1968v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2034v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1974v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2055v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2001v16 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2061v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2058v16 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2079v16 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2064v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2052v16 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1989v16 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2016v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise S_over_w counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise S_over_w sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise S_over_w exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2010v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2049v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z1965v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2028v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2043v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2067v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2082v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2007v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1998v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2004v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1995v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1992v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1968v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2034v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1974v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2055v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2001v16 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2061v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2058v16 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2079v16 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2064v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2052v16 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1989v16 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2016v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise K counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise K sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise K exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2010v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2049v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z1965v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2028v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2043v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2067v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2082v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2007v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1998v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2004v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1995v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1992v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1968v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2034v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1974v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2055v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2001v16 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2061v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2058v16 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2079v16 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2064v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2052v16 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1989v16 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2016v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise dsigma counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise dsigma sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise dsigma exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2010v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2049v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z1965v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2028v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2043v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2067v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2082v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2007v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1998v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2004v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1995v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1992v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1968v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2034v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1974v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2055v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2001v16 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2061v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2058v16 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2079v16 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2064v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2052v16 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1989v16 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2016v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise old_FillF counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise old_FillF sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise old_FillF exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2010v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2049v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z1965v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2028v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2043v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2067v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2082v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2007v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1998v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2004v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1995v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1992v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1968v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2034v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1974v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2055v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2001v16 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2061v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2058v16 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2079v16 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2064v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2052v16 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1989v16 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2016v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise old_l counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise old_l sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise old_l exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2010v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2049v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z1965v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2028v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2043v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2067v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2082v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2007v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1998v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2004v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1995v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1992v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1968v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2034v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1974v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2055v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2001v16 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2061v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2058v16 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2079v16 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2064v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2052v16 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1989v16 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2016v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise old_v counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise old_v sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise old_v exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2010v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2049v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z1965v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2028v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2043v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2067v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2082v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2007v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1998v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2004v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1995v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1992v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1968v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2034v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1974v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2055v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2001v16 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2061v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2058v16 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2079v16 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2064v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2052v16 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1989v16 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2016v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise abs_old_sgndDist counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise abs_old_sgndDist sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise abs_old_sgndDist exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2010v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2049v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z1965v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2028v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2043v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2067v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2082v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2007v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1998v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2004v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1995v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1992v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1968v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2034v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1974v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2055v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2001v16 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2061v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2058v16 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2079v16 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2064v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2052v16 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1989v16 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2016v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise delta_sigma_tr counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise delta_sigma_tr sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise delta_sigma_tr exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2010v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2049v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z1965v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2028v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2043v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise c_z2067v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2082v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2007v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1998v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2004v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1995v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1992v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1968v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2034v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1974v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2055v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2001v16 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2061v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2058v16 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2079v16 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2064v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2052v16 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z1989v16 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise h_z2016v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all K_over_halfwidth_bound counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all K_over_halfwidth_bound sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all K_over_halfwidth_bound exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2010v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2049v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z1965v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2028v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2043v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2067v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2082v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2070v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2040v17_r1 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1962v16_r1 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2007v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1998v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2004v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1995v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1992v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1968v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2034v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1974v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2055v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2001v16 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2019v16 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2061v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2058v16 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2022v16 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2079v16 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2064v18 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2052v16 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1989v16 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2016v17 K_over_halfwidth_bound median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all min_edge_ratio counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all min_edge_ratio sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all min_edge_ratio exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2010v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2049v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z1965v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2028v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2043v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2067v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2082v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2070v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2040v17_r1 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1962v16_r1 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2007v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1998v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2004v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1995v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1992v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1968v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2034v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1974v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2055v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2001v16 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2019v16 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2061v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2058v16 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2022v16 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2079v16 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2064v18 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2052v16 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1989v16 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2016v17 min_edge_ratio median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all w_m counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all w_m sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all w_m exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2010v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2049v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z1965v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2028v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2043v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2067v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2082v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2070v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2040v17_r1 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1962v16_r1 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2007v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1998v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2004v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1995v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1992v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1968v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2034v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1974v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2055v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2001v16 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2019v16 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2061v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2058v16 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2022v16 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2079v16 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2064v18 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2052v16 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1989v16 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2016v17 w_m median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all S counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all S sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all S exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2010v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2049v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z1965v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2028v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2043v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2067v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2082v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2070v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2040v17_r1 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1962v16_r1 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2007v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1998v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2004v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1995v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1992v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1968v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2034v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1974v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2055v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2001v16 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2019v16 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2061v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2058v16 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2022v16 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2079v16 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2064v18 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2052v16 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1989v16 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2016v17 S median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all S_over_w counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all S_over_w sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all S_over_w exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2010v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2049v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z1965v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2028v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2043v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2067v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2082v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2070v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2040v17_r1 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1962v16_r1 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2007v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1998v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2004v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1995v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1992v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1968v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2034v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1974v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2055v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2001v16 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2019v16 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2061v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2058v16 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2022v16 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2079v16 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2064v18 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2052v16 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1989v16 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2016v17 S_over_w median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all K counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all K sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all K exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2010v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2049v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z1965v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2028v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2043v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2067v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2082v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2070v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2040v17_r1 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1962v16_r1 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2007v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1998v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2004v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1995v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1992v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1968v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2034v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1974v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2055v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2001v16 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2019v16 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2061v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2058v16 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2022v16 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2079v16 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2064v18 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2052v16 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1989v16 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2016v17 K median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all dsigma counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all dsigma sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all dsigma exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2010v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2049v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z1965v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2028v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2043v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2067v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2082v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2070v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2040v17_r1 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1962v16_r1 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2007v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1998v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2004v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1995v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1992v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1968v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2034v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1974v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2055v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2001v16 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2019v16 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2061v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2058v16 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2022v16 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2079v16 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2064v18 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2052v16 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1989v16 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2016v17 dsigma median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all old_FillF counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all old_FillF sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all old_FillF exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2010v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2049v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z1965v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2028v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2043v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2067v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2082v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2070v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2040v17_r1 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1962v16_r1 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2007v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1998v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2004v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1995v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1992v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1968v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2034v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1974v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2055v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2001v16 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2019v16 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2061v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2058v16 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2022v16 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2079v16 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2064v18 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2052v16 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1989v16 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2016v17 old_FillF median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all old_l counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all old_l sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all old_l exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2010v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2049v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z1965v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2028v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2043v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2067v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2082v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2070v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2040v17_r1 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1962v16_r1 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2007v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1998v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2004v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1995v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1992v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1968v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2034v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1974v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2055v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2001v16 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2019v16 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2061v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2058v16 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2022v16 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2079v16 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2064v18 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2052v16 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1989v16 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2016v17 old_l median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all old_v counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all old_v sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all old_v exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2010v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2049v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z1965v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2028v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2043v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2067v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2082v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2070v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2040v17_r1 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1962v16_r1 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2007v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1998v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2004v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1995v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1992v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1968v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2034v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1974v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2055v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2001v16 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2019v16 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2061v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2058v16 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2022v16 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2079v16 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2064v18 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2052v16 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1989v16 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2016v17 old_v median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all abs_old_sgndDist counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all abs_old_sgndDist sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all abs_old_sgndDist exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2010v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2049v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z1965v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2028v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2043v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2067v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2082v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2070v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2040v17_r1 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1962v16_r1 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2007v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1998v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2004v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1995v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1992v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1968v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2034v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1974v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2055v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2001v16 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2019v16 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2061v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2058v16 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2022v16 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2079v16 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2064v18 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2052v16 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1989v16 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2016v17 abs_old_sgndDist median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all delta_sigma_tr counts",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all delta_sigma_tr sample sizes",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all delta_sigma_tr exact p",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2010v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2049v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z1965v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2028v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2043v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all c_z2067v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2082v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2070v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2040v17_r1 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1962v16_r1 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2007v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1998v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2004v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1995v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1992v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1968v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2034v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1974v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2055v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2001v16 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2019v16 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2061v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2058v16 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2022v16 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2079v16 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2064v18 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2052v16 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z1989v16 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all h_z2016v17 delta_sigma_tr median",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise fixed eleven secondary tests",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise Holm 4",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise Holm 1",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise Holm 6",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise Holm 7",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise Holm 8",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise Holm 10",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise Holm 0",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise Holm 2",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise Holm 5",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise Holm 9",
+      "passed": true
+    },
+    {
+      "check": "h2_2 rise Holm 3",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all fixed eleven secondary tests",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all Holm 1",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all Holm 4",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all Holm 8",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all Holm 9",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all Holm 7",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all Holm 6",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all Holm 2",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all Holm 0",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all Holm 3",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all Holm 10",
+      "passed": true
+    },
+    {
+      "check": "h2_2 all Holm 5",
+      "passed": true
+    }
+  ]
+}

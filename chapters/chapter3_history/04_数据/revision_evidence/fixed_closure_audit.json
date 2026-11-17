@@ -1,0 +1,59 @@
+{
+  "n": 30,
+  "nonbaseline": 24,
+  "max_mass_error": 3.922354913833449e-11,
+  "max_fm_error": 3.472700309412186e-11,
+  "max_linear_residual": 8.551056708831073e-15,
+  "max_boundary_fraction": 0.002306530599299451,
+  "warnings": 8,
+  "max_cuts": 0,
+  "Pp_rho_dynamic24": 0.8843478260869565,
+  "Pp_rho_fixed24": 0.8599999999999999,
+  "Pp_rho_dynamic20": 0.7999999999999999,
+  "Pp_rho_fixed20": 0.7578947368421052,
+  "same_direction_nonbaseline": 23,
+  "max_response_gap_pp": 10.678607408165286,
+  "definition": "All lambda geometries use the same spatial lambda=1 initial effective closure stress, fixed through production. Matrix permeability feedback and scenario geometry/proppant/storage retained. Six frozen baselines plus 24 altered scenarios.",
+  "warning_details": [
+    {
+      "case_id": "u127",
+      "lambda": 1,
+      "message": "缝面 11.7% 落在层表（K1–K135）以外，按 nearest 外推"
+    },
+    {
+      "case_id": "u127",
+      "lambda": 1,
+      "message": "8.8% 的产量来自层表外复制层"
+    },
+    {
+      "case_id": "u127",
+      "lambda": 0.5,
+      "message": "缝面 9.0% 落在层表（K1–K135）以外，按 nearest 外推"
+    },
+    {
+      "case_id": "u127",
+      "lambda": 0.5,
+      "message": "7.1% 的产量来自层表外复制层"
+    },
+    {
+      "case_id": "u127",
+      "lambda": 0,
+      "message": "缝面 6.4% 落在层表（K1–K135）以外，按 nearest 外推"
+    },
+    {
+      "case_id": "u127",
+      "lambda": 0,
+      "message": "5.2% 的产量来自层表外复制层"
+    },
+    {
+      "case_id": "u127",
+      "lambda": -0.5,
+      "message": "缝面 3.9% 落在层表（K1–K135）以外，按 nearest 外推"
+    },
+    {
+      "case_id": "u127",
+      "lambda": -1,
+      "message": "缝面 1.9% 落在层表（K1–K135）以外，按 nearest 外推"
+    }
+  ]
+}

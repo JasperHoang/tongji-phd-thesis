@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "hook": "MaterialProperties instance remesh(mesh)",
+  "counts": {
+    "refresh_attempts": 0,
+    "stock_refresh_calls": 0,
+    "completed_refreshes": 0,
+    "failed_refreshes": 0
+  },
+  "events": [],
+  "sampling": "Same frozen provider object; requested Cartesian mesh centers; only explicitly declared provider coverage, no implicit extrapolation or random-field redraw.",
+  "toughness_path": "K1cFunc=None; inv_with_heter_K1c=False; anisotropic_K1c=False; Kprime=sqrt(32/pi)*cellwise K1c.",
+  "scope": "Rebuild SigmaO/K1c/Kprime/Cl/Cprime immediately after public stock material refresh, before subsequent PDE attempts. Other stock refresh behavior and original return value retained. No output, pressure, opening or fracture geometry repair."
+}

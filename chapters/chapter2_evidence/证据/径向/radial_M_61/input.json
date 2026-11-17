@@ -1,0 +1,38 @@
+{
+  "name": "radial_M_61",
+  "description": "Synthetic viscosity/storage radial benchmark; zero toughness and leakoff.",
+  "injection_depth_m": 4000.0,
+  "young_modulus_pa": 30000000000.0,
+  "poisson_ratio": 0.25,
+  "viscosity_pa_s": 0.001,
+  "injection_rate_m3_s": 0.001,
+  "initial_radius_m": 3.0,
+  "final_time_s": 30.0,
+  "snapshot_times_s": [
+    8.0,
+    16.0,
+    30.0
+  ],
+  "mesh": {
+    "half_length_m": 12.0,
+    "half_height_m": 12.0,
+    "nx": 61,
+    "ny": 61
+  },
+  "layers": [
+    {
+      "name": "\u5747\u8d28\u5ca9\u5c42",
+      "top_depth_m": 3980.0,
+      "bottom_depth_m": 4020.0,
+      "stress_pa": 30000000.0,
+      "toughness_pa_sqrt_m": 0.0,
+      "carter_m_sqrt_s": 0.0
+    }
+  ],
+  "benchmark": "M",
+  "time_step_prefactor": 0.5,
+  "strict_final_time": true,
+  "enforce_scheduled_times": true,
+  "compute_backend": "cpu_cached",
+  "max_time_steps": 2000
+}

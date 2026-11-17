@@ -1,0 +1,1081 @@
+{
+  "source_type": "derived",
+  "runs": {
+    "h_z2040v17": {
+      "passed": false,
+      "reason": "gate report or capture index missing",
+      "source_type": "new_replay"
+    },
+    "h_z1962v16": {
+      "passed": false,
+      "reason": "gate report or capture index missing",
+      "source_type": "new_replay"
+    },
+    "h_z2040v17_r1": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 1
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 4,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 4,
+      "capture_rows": 4,
+      "saved_systems": 4,
+      "parse_counts": {
+        "lines": 82
+      },
+      "source_type": "new_replay"
+    },
+    "h_z1962v16_r1": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 2
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 2,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 2,
+      "capture_rows": 2,
+      "saved_systems": 2,
+      "parse_counts": {
+        "lines": 470
+      },
+      "source_type": "new_replay"
+    },
+    "h_z2082v17": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 1
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": false,
+      "whole_attempt_difference": {
+        "path": "",
+        "original_length": 46,
+        "replay_length": 2,
+        "reason": "length"
+      },
+      "original_rows": 46,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 24,
+      "capture_rows": 2,
+      "saved_systems": 2,
+      "parse_counts": {
+        "lines": 72
+      },
+      "source_type": "new_replay"
+    },
+    "h_z2070v18": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 1
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 10,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 10,
+      "capture_rows": 10,
+      "saved_systems": 10,
+      "parse_counts": {
+        "lines": 1128
+      },
+      "source_type": "new_replay"
+    },
+    "h_z2007v18": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 1
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 10,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 10,
+      "capture_rows": 10,
+      "saved_systems": 10,
+      "parse_counts": {
+        "lines": 463
+      },
+      "source_type": "new_replay"
+    },
+    "h_z1998v18": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 1
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 10,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 10,
+      "capture_rows": 10,
+      "saved_systems": 10,
+      "parse_counts": {
+        "lines": 666
+      },
+      "source_type": "new_replay"
+    },
+    "h_z2004v18": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 1
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 10,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 10,
+      "capture_rows": 10,
+      "saved_systems": 10,
+      "parse_counts": {
+        "lines": 688
+      },
+      "source_type": "new_replay"
+    },
+    "h_z1995v18": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 1
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 12,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 12,
+      "capture_rows": 12,
+      "saved_systems": 12,
+      "parse_counts": {
+        "lines": 1141
+      },
+      "source_type": "new_replay"
+    },
+    "h_z1992v18": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 1
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 12,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 12,
+      "capture_rows": 12,
+      "saved_systems": 12,
+      "parse_counts": {
+        "lines": 620
+      },
+      "source_type": "new_replay"
+    },
+    "h_z1968v17": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 11
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": false,
+      "whole_attempt_difference": {
+        "path": "",
+        "original_length": 240,
+        "replay_length": 2,
+        "reason": "length"
+      },
+      "original_rows": 240,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 130,
+      "capture_rows": 2,
+      "saved_systems": 2,
+      "parse_counts": {
+        "lines": 379
+      },
+      "source_type": "new_replay"
+    },
+    "h_z2034v17": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 22
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": false,
+      "whole_attempt_difference": {
+        "path": "",
+        "original_length": 230,
+        "replay_length": 2,
+        "reason": "length"
+      },
+      "original_rows": 230,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 130,
+      "capture_rows": 2,
+      "saved_systems": 2,
+      "parse_counts": {
+        "lines": 380
+      },
+      "source_type": "new_replay"
+    },
+    "h_z1974v17": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 19
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": false,
+      "whole_attempt_difference": {
+        "path": "",
+        "original_length": 240,
+        "replay_length": 2,
+        "reason": "length"
+      },
+      "original_rows": 240,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 130,
+      "capture_rows": 2,
+      "saved_systems": 2,
+      "parse_counts": {
+        "lines": 387
+      },
+      "source_type": "new_replay"
+    },
+    "h_z2055v18": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 1
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 100,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 100,
+      "capture_rows": 100,
+      "saved_systems": 100,
+      "parse_counts": {
+        "lines": 17977
+      },
+      "source_type": "new_replay"
+    },
+    "h_z2001v16": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 32
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 2,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 2,
+      "capture_rows": 2,
+      "saved_systems": 2,
+      "parse_counts": {
+        "lines": 757
+      },
+      "source_type": "new_replay"
+    },
+    "h_z2019v16": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 42
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 4,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 4,
+      "capture_rows": 4,
+      "saved_systems": 4,
+      "parse_counts": {
+        "lines": 729
+      },
+      "source_type": "new_replay"
+    },
+    "h_z2061v18": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 26
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 6,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 6,
+      "capture_rows": 6,
+      "saved_systems": 6,
+      "parse_counts": {
+        "lines": 15491
+      },
+      "source_type": "new_replay"
+    },
+    "h_z2058v16": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 48
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": false,
+      "whole_attempt_difference": {
+        "path": "",
+        "original_length": 158,
+        "replay_length": 2,
+        "reason": "length"
+      },
+      "original_rows": 158,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 8,
+      "capture_rows": 2,
+      "saved_systems": 2,
+      "parse_counts": {
+        "lines": 437
+      },
+      "source_type": "new_replay"
+    },
+    "h_z2022v16": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 55
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 2,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 2,
+      "capture_rows": 2,
+      "saved_systems": 2,
+      "parse_counts": {
+        "lines": 491
+      },
+      "source_type": "new_replay"
+    },
+    "h_z2079v16": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 79
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 2,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 2,
+      "capture_rows": 2,
+      "saved_systems": 2,
+      "parse_counts": {
+        "lines": 543
+      },
+      "source_type": "new_replay"
+    },
+    "h_z2064v18": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 58
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 106,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 106,
+      "capture_rows": 106,
+      "saved_systems": 106,
+      "parse_counts": {
+        "lines": 3169
+      },
+      "source_type": "new_replay"
+    },
+    "h_z2052v16": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 68
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 2,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 2,
+      "capture_rows": 2,
+      "saved_systems": 2,
+      "parse_counts": {
+        "lines": 501
+      },
+      "source_type": "new_replay"
+    },
+    "h_z1989v16": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 36
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": true,
+      "whole_attempt_difference": null,
+      "original_rows": 2,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 2,
+      "capture_rows": 2,
+      "saved_systems": 2,
+      "parse_counts": {
+        "lines": 662
+      },
+      "source_type": "new_replay"
+    },
+    "h_z2016v17": {
+      "passed": true,
+      "checks": {
+        "gate_passed": true,
+        "no_malformed_lines": true,
+        "attempt_trajectory_matches": true,
+        "balanced_trajectory_matches": true,
+        "first_failure_prefix_matches": true,
+        "expected_source_count": true,
+        "capture_index_count": true,
+        "capture_sequential": true,
+        "passive_unchanged": true,
+        "capture_errors_zero": true,
+        "first_failure_saved": true
+      },
+      "attempt_prefix": {
+        "passed": true,
+        "attempts_compared": 78
+      },
+      "balanced_difference": null,
+      "status_semantics": "controller status from reviewed compare_batch_a.Run.outer; inner balanced rows compared separately",
+      "supply_prefix": {
+        "passed": true,
+        "first_failure_row": 1,
+        "compared_rows": 1,
+        "difference": null,
+        "ignored_fields": [
+          "copy_wall_s",
+          "elapsed_s",
+          "elapsed_wall_s",
+          "wall_s"
+        ]
+      },
+      "whole_attempt_supply_equal": false,
+      "whole_attempt_difference": {
+        "path": "",
+        "original_length": 240,
+        "replay_length": 2,
+        "reason": "length"
+      },
+      "original_rows": 240,
+      "original_rows_are_upper_bound": true,
+      "source_matching_rows": 130,
+      "capture_rows": 2,
+      "saved_systems": 2,
+      "parse_counts": {
+        "lines": 446
+      },
+      "source_type": "new_replay"
+    }
+  },
+  "all_passed": false
+}

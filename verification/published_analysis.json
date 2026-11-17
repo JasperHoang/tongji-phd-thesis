@@ -1,0 +1,114 @@
+{
+  "passed": true,
+  "scope": "Recompute saved initial linear P_C and compare the frozen ranking; no water-fracture/transport/transient-reservoir run",
+  "cases": 134,
+  "production_summaries_cross_checked": 268,
+  "freeze_no_production_outputs_read": true,
+  "max_d_difference": 2.2093438190040615e-14,
+  "max_linear_residual": 2.806285086059592e-15,
+  "groups": {
+    "main106": {
+      "n": 106,
+      "rho": 0.8578935435927149,
+      "actual_top10": [
+        "u042",
+        "u075",
+        "u024",
+        "u076",
+        "u025",
+        "u074",
+        "u073",
+        "u077",
+        "u023",
+        "u033"
+      ],
+      "predicted_top10": [
+        "u032",
+        "u033",
+        "u031",
+        "u034",
+        "u029",
+        "u030",
+        "u042",
+        "u035",
+        "u028",
+        "u027"
+      ],
+      "top10_hits": 2,
+      "selected_top10_mean_m3": 27.035717832312724,
+      "optimal_top10_mean_m3": 28.830764122934436,
+      "gap_percent": 6.226148856019331,
+      "mean_bias_m3": -2.2421620454230125,
+      "MAE_m3": 2.8533490502764263
+    },
+    "bottom28": {
+      "n": 28,
+      "rho": -0.8801313628899835,
+      "actual_top10": [
+        "u133",
+        "u132",
+        "u131",
+        "u130",
+        "u129",
+        "u128",
+        "u125",
+        "u124",
+        "u127",
+        "u126"
+      ],
+      "predicted_top10": [
+        "u106",
+        "u107",
+        "u108",
+        "u109",
+        "u110",
+        "u111",
+        "u112",
+        "u113",
+        "u114",
+        "u115"
+      ],
+      "top10_hits": 0,
+      "selected_top10_mean_m3": 11.83918118891807,
+      "optimal_top10_mean_m3": 13.337675543902048,
+      "gap_percent": 11.23504879130971,
+      "mean_bias_m3": -10.756080087076286,
+      "MAE_m3": 10.756080087076286
+    },
+    "all134": {
+      "n": 134,
+      "rho": 0.912527587625781,
+      "actual_top10": [
+        "u042",
+        "u075",
+        "u024",
+        "u076",
+        "u025",
+        "u074",
+        "u073",
+        "u077",
+        "u023",
+        "u033"
+      ],
+      "predicted_top10": [
+        "u032",
+        "u033",
+        "u031",
+        "u034",
+        "u029",
+        "u030",
+        "u042",
+        "u035",
+        "u028",
+        "u027"
+      ],
+      "top10_hits": 2,
+      "selected_top10_mean_m3": 27.035717832312724,
+      "optimal_top10_mean_m3": 28.830764122934436,
+      "gap_percent": 6.226148856019331,
+      "mean_bias_m3": -4.021189695917727,
+      "MAE_m3": 4.504665983339084
+    }
+  },
+  "solver_source_sha256": "8843b3a65ec05b88f7067b486ab0e571b2f01568300c5bb2672cfb7046bf5c3d"
+}

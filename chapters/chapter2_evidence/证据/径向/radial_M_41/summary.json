@@ -1,0 +1,149 @@
+{
+  "config": {
+    "name": "radial_M_41",
+    "description": "Synthetic viscosity/storage radial benchmark; zero toughness and leakoff.",
+    "injection_depth_m": 4000.0,
+    "young_modulus_pa": 30000000000.0,
+    "poisson_ratio": 0.25,
+    "viscosity_pa_s": 0.001,
+    "injection_rate_m3_s": 0.001,
+    "initial_radius_m": 3.0,
+    "final_time_s": 30.0,
+    "snapshot_times_s": [
+      8.0,
+      16.0,
+      30.0
+    ],
+    "mesh": {
+      "half_length_m": 12.0,
+      "half_height_m": 12.0,
+      "nx": 41,
+      "ny": 41
+    },
+    "layers": [
+      {
+        "name": "均质岩层",
+        "top_depth_m": 3980.0,
+        "bottom_depth_m": 4020.0,
+        "stress_pa": 30000000.0,
+        "toughness_pa_sqrt_m": 0.0,
+        "carter_m_sqrt_s": 0.0
+      }
+    ],
+    "benchmark": "M",
+    "time_step_prefactor": 0.5,
+    "strict_final_time": true,
+    "enforce_scheduled_times": true,
+    "compute_backend": "cpu_cached",
+    "max_time_steps": 2000
+  },
+  "solver_commit": "1d405d09cf41c59bb652df7f35ec2f5d276bc9c5",
+  "seed_time_s": 3.706088671092737,
+  "seed_volume_m3": 0.003623105251563192,
+  "wall_time_s": 18.41964580002241,
+  "seed_upstream_weighted_volume_m3": 0.0036090673297143835,
+  "successful_time_steps": 45,
+  "reached_final_time": true,
+  "final": {
+    "time_s": 30.0,
+    "elapsed_from_seed_s": 26.293911328907264,
+    "length_m": 15.049544449957743,
+    "height_m": 15.049544449957736,
+    "top_depth_m": 3992.4752277750213,
+    "bottom_depth_m": 4007.5247722249787,
+    "area_m2": 175.16944759177292,
+    "volume_m3": 0.029917016580472022,
+    "leakoff_m3": 0.0,
+    "pumped_since_seed_m3": 0.026293911328907266,
+    "expected_volume_m3": 0.029917016580470458,
+    "mass_relative_error": 5.230202587622038e-14,
+    "max_aperture_mm": 0.3068254993060539,
+    "source_net_pressure_mpa": 0.7472015345833338,
+    "n_crack_cells": 545,
+    "n_closed_cells": 0,
+    "last_step_closed_leakoff_m3": 0.0,
+    "finite_fields": true,
+    "nonnegative_aperture": true,
+    "boundary_clear": true
+  },
+  "max_mass_relative_error": 5.230202587622038e-14,
+  "seed_note": "M radial seed; reported injection/balance measured from this seed, not t=0.",
+  "volume_note": "Cell-averaged tip width: V=sum(w)*cell_area. FillF is used only for geometric area.",
+  "initialization": "Prescribed M radial seed; initial fluid pressure includes local closure stress. This is not a simulated heterogeneous injection history before the seed.",
+  "seed_checks": {
+    "source_at_requested_coordinates": true,
+    "source_at_origin": true
+  },
+  "coordinates": {
+    "depth_reference_m": 4000.0,
+    "coordinate_rule": "depth_m = depth_reference_m - PyFrac_y_m",
+    "source_requested_xy_m": [
+      0.0,
+      0.0
+    ],
+    "source_actual_xy_m": [
+      8.881784197001252e-16,
+      8.881784197001252e-16
+    ],
+    "source_requested_x_m": 0.0,
+    "source_actual_x_m": 8.881784197001252e-16,
+    "source_requested_depth_m": 4000.0,
+    "source_actual_depth_m": 4000.0,
+    "source_element": 840,
+    "source_at_requested_coordinates": true
+  },
+  "compatibility_adapter": null,
+  "strict_final_time": true,
+  "compute_backend": {
+    "name": "cpu_cached",
+    "setup_wall_s": 0.016167499939911067,
+    "gpu_elasticity": null,
+    "ehl_operator_cache": {
+      "schema_version": 1,
+      "hook": "pyfrac.systems.sol_sys_EHL.EHL_sys_obj",
+      "counts": {
+        "operator_instances": 180,
+        "cache_builds": 943,
+        "cached_matvecs": 5301
+      },
+      "scope": "Cache nine original CSC blocks once per nonlinear system update; FP64 and original arithmetic order. Original elasticity, tip correction, ILU, BiCGSTAB, Anderson and front/contact logic retained.",
+      "supported": "Newtonian laminar sparse pressure-substitution deltaP EHL operator without boundary effects; injection-line and monolithic constructors are not replaced.",
+      "fallback": "Unsupported operator/vector inputs use the original _matvec and are counted.",
+      "installed": true
+    },
+    "active_index_cache": null,
+    "cleanup_errors": []
+  },
+  "output_history": {
+    "journal_output_count": 46,
+    "current_branch_row_count": 46,
+    "numerical_rollback_count": 0,
+    "events": [],
+    "scope": "history.csv contains the current accepted numerical branch. All output rows and invalidated branches/snapshots remain in separate journals/archives. No numerical fields were repaired."
+  },
+  "front_state_guard": null,
+  "material_refresh_adapter": null,
+  "scheduled_time_steps": {
+    "schema_version": 1,
+    "hook": "pyfrac.controller.attempt_time_step",
+    "targets_s": [
+      8.0,
+      16.0,
+      30.0
+    ],
+    "final_time_s": 30.0,
+    "counts": {
+      "attempt_calls": 45,
+      "capped_attempt_calls": 0,
+      "uncapped_attempt_calls": 45,
+      "wrapped_call_exceptions": 0
+    },
+    "wrapped_return_status_counts": {
+      "1": 45
+    },
+    "cap_events": [],
+    "scope": "Only the actual one-step dt argument is capped. Smaller adaptive dt, original return identity/status, state.time and arrays are unchanged. Targets are recomputed from old.time after rollback. No completion or target success is fabricated.",
+    "limits": "Stock final-time early return and retry/failure policy are unchanged. A larger retry crossing a scheduled target is unavailable and the run can fail. Controller logs/attmptedTimeStep may show the proposed rather than actual dt; this attribute is never read by the pinned solver."
+  },
+  "failure": null
+}

@@ -1,0 +1,228 @@
+"""Independent continuation audit: decode raw arrays without importing a solver."""
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import json
+from pathlib import Path
+from types import SimpleNamespace
+
+import numpy as np
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+
+def read(path):
+    return json.loads(path.read_text("utf-8-sig"))
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def array_sha(array):
+    return hashlib.sha256(np.asarray(array).tobytes()).hexdigest()
+
+
+def decode(path):
+    schema = read(path.with_name(path.stem + "_schema.json"))
+    with np.load(path, allow_pickle=False) as saved:
+        arrays = {k: saved[k].copy() for k in saved.files}
+
+    def field(node):
+        kind = node["kind"]
+        if kind in ("array", "numpy_scalar"):
+            a = arrays[node["key"]]
+            if a.dtype.str != node["dtype"] or list(a.shape) != node["shape"] or array_sha(a) != node["sha256_bytes"]:
+                raise ValueError("Independent full-state digest mismatch")
+            return a if kind == "array" else a[()]
+        if kind == "literal":
+            return node["value"]
+        if kind == "float":
+            return float.fromhex(node["hex"])
+        if kind in ("list", "tuple"):
+            value = [field(n) for n in node["items"]]
+            return tuple(value) if kind == "tuple" else value
+        if kind == "dict":
+            return {field(k): field(v) for k, v in node["items"]}
+        if kind == "object":
+            return SimpleNamespace(**{k: field(v) for k, v in node["attributes"].items()})
+        raise ValueError(kind)
+
+    return field(schema)
+
+
+def audit_base(run: Path, require_terminal: bool):
+    from verify_delivery import Audit, independent_front_geometry, load_state
+    checks = Audit()
+    scope = run.name
+    manifest = read(run / "continuation_manifest.json")
+    cfg = read(run / "config.json")
+    source = Path(manifest["source"])
+    parent = read(source / "config.json")
+    source_summary = read(source / "results/summary.json")
+    summary = read(run / "results/summary.json")
+    prefix = read(run / "prefix_certificate.json")
+    checks.check(manifest["mode"] == "globalized_front_continuation_v18", scope, "explicit_continuation_mode")
+    checks.check(all(Path(path).is_file() and sha(Path(path)) == digest
+        for path, digest in manifest["sources_sha256"].items()), scope, "all_sources_and_checkpoint_unchanged")
+    # A short preflight may change only its declared target and requested times.
+    physical = {k: v for k, v in cfg.items() if k not in ("final_time_s", "snapshot_times_s")}
+    physical_parent = {k: v for k, v in parent.items() if k not in ("final_time_s", "snapshot_times_s")}
+    checks.check(physical == physical_parent, scope, "original_physical_configuration")
+    checks.check(summary["seed_time_s"] == source_summary["seed_time_s"]
+        and summary["seed_volume_m3"] == source_summary["seed_volume_m3"], scope, "original_seed_clock_and_volume")
+    checks.check(all(sha(Path(path)) == digest and sha(run / "results" / Path(path).name) == digest
+        for path, digest in prefix["copied_source_files"].items()), scope, "prefix_snapshots_copied_byte_exact")
+    prefix_rows = read(run / "prefix_history.json")["rows"]
+    with (source / "results/history.csv").open(encoding="utf-8-sig", newline="") as stream:
+        expected_rows = [row for row in csv.DictReader(stream)
+            if float(row["time_s"]) <= prefix["checkpoint_time_s"] + 1.e-9]
+    checks.check(prefix_rows == expected_rows, scope, "unaltered_actual_source_history_prefix")
+    prior = decode(Path(manifest["checkpoint"]))
+    certificates = [json.loads(line) for line in
+        (run / "patch_evidence/accepted_supply_guard/accepted_supply.jsonl").read_text("utf-8").splitlines()]
+    full_states = sorted((run / "capture/accepted_states").glob("output_*.npz"))
+    # Initial one-step preflight used the last-state recorder only.
+    if not full_states:
+        full_states = [run / "capture/last_accepted_full.npz"]
+    previous_states = {round(float(prior.time), 9): prior}
+    max_mass = 0.
+    min_pressure = np.inf
+    checked = 0
+    for path in full_states:
+        fr = decode(path)
+        if abs(float(fr.time) - float(prior.time)) < 1.e-9:
+            continue
+        crack = np.asarray(fr.EltCrack, dtype=int)
+        pf = fr.pFluid[crack]
+        min_pressure = min(min_pressure, float(np.min(pf)))
+        certs = [c for c in certificates if abs(c["time_s"] - float(fr.time)) < 1.e-9
+            and c["width_sha256"] == array_sha(fr.w) and c["fluid_pressure_sha256"] == array_sha(fr.pFluid)
+            and c["front_sha256"] == array_sha(fr.Ffront)
+            and c.get("actual_leakoff_sha256") == array_sha(fr.LkOff) and c.get("passed") is True]
+        checks.check(bool(certs), scope, "raw_tail_state_has_exact_supply_certificate:" + path.stem)
+        if not certs:
+            continue
+        c = certs[-1]
+        old = previous_states.get(round(c["old_time_s"], 9))
+        checks.check(old is not None, scope, "old_full_state_for_step:" + path.stem)
+        if old is None:
+            continue
+        dt = float(fr.time) - float(old.time)
+        checks.check(0 < dt <= manifest["max_dt_s"] + 1.e-9, scope, "declared_refined_time_limit:" + path.stem)
+        checks.check(np.all(np.isfinite(pf)) and np.all(pf >= 0), scope, "raw_pressure_finite_nonnegative:" + path.stem)
+        checks.check(np.all(np.isfinite(fr.w)) and np.min(fr.w) >= -1.e-10, scope, "raw_aperture_admissible:" + path.stem)
+        volume = float(np.sum(fr.w) * fr.mesh.EltArea)
+        old_volume = float(np.sum(old.w) * old.mesh.EltArea)
+        actual_leak = float(np.sum(fr.LkOff))
+        mass = abs(volume - old_volume - cfg["injection_rate_m3_s"] * dt + actual_leak) / max(volume, 1.e-12)
+        max_mass = max(max_mass, mass)
+        checks.check(mass <= 1.e-6, scope, "independent_raw_step_mass:" + path.stem)
+        # Native LkOffTotal is a scalar; LkOff is the per-cell last-step array.
+        checks.check(abs(float(fr.LkOffTotal) - float(old.LkOffTotal) - actual_leak) <= 1.e-12,
+            scope, "cumulative_leakoff_continuity:" + path.stem)
+        checks.check(actual_leak >= -1.e-13 and actual_leak <= c["potential_Carter_volume_m3"] + 1.e-13
+            and c["maximum_leakoff_bound_excess_m3"] <= 1.e-13
+            and c["maximum_limited_pressure_error_pa"] <= .01, scope, "actual_Carter_supply_bounds:" + path.stem)
+        checks.check(fr.mesh.hx == old.mesh.hx and fr.mesh.hy == old.mesh.hy
+            and np.array_equal(fr.mesh.CenterCoor, old.mesh.CenterCoor), scope, "unmodified_mesh:" + path.stem)
+        previous_states[round(float(fr.time), 9)] = fr
+        checked += 1
+    validation = read(run / "results/validation.json")
+    checks.check(validation.get("passed") is True, scope, "native_full_history_snapshot_validation")
+    target = float(cfg["final_time_s"])
+    last = decode(run / "capture/last_accepted_full.npz")
+    checks.check(abs(float(last.time) - target) < 1.e-7, scope, "real_full_state_at_target")
+    final_files = [p for p in (run / "results").glob("state_*.npz")
+        if abs(float(load_state(p)["time_s"]) - target) < 1.e-7]
+    checks.check(len(final_files) == 1, scope, "one_actual_target_snapshot")
+    if final_files:
+        _, geometry = independent_front_geometry(load_state(final_files[0]))
+        checks.check(geometry["passed"], scope, "true_polygon_area_matches_FillF", str(geometry))
+    if require_terminal:
+        checks.check(abs(target - source_summary["seed_time_s"] - 120.) < 1.e-8,
+            scope, "actual_120_second_duration")
+        checks.check(cfg["injection_rate_m3_s"] == .03, scope, "requested_1p8_cubic_meter_per_minute")
+    limit = read(run / "actual_step_limit.json")
+    events = limit["events"]
+    checks.check(manifest.get("actual_step_cap_enforced") is True
+        and limit.get("every_actual_attempt_capped") is True and bool(events),
+        scope, "strict_actual_attempt_protocol_explicit")
+    checks.check(all(0 < event["forwarded_dt_s"] <= manifest["max_dt_s"] + 1.e-12 for event in events),
+        scope, "every_rejected_and_accepted_attempt_capped")
+    checks.check(all(0 < event["actual_returned_duration_s"] <= manifest["max_dt_s"] + 1.e-9
+        for event in events if event.get("returned_status") == 1), scope, "every_successful_attempt_duration_capped")
+    checks.check(checked > 0, scope, "actual_tail_steps_checked")
+    return {"passed": not checks.errors, "check_count": checks.check_count, "errors": checks.errors,
+        "accepted_tail_steps_independently_checked": checked,
+        "maximum_raw_step_mass_relative_error": max_mass,
+        "minimum_raw_tail_pressure_pa": float(min_pressure) if np.isfinite(min_pressure) else None,
+        "elapsed_from_original_seed_s": float(last.time) - source_summary["seed_time_s"],
+        "require_terminal": require_terminal, "source": str(source), "run": str(run)}
+
+
+
+def audit(run: Path, require_terminal: bool):
+    report = audit_base(run, require_terminal)
+    manifest=read(run/'continuation_manifest.json')
+    records=[json.loads(line) for line in (run/'coupled_acceptance.jsonl').read_text('utf-8').splitlines()]
+    errors=[]
+    count=0
+    initial=decode(Path(manifest['checkpoint']))
+    by_time={round(float(initial.time),9):initial}
+    for path in sorted((run/'capture/accepted_states').glob('output_*.npz')):
+        fr=decode(path)
+        if float(fr.time)<=float(initial.time)+1.e-9:
+            continue
+        matches=[r for r in records if abs(r['time_s']-float(fr.time))<1.e-9
+                 and r['width_sha256']==array_sha(fr.w) and r['pressure_sha256']==array_sha(fr.pFluid)
+                 and r['front_sha256']==array_sha(fr.Ffront) and r['leakoff_sha256']==array_sha(fr.LkOff)]
+        count+=1
+        if not matches:
+            errors.append('No exact coupling certificate: '+path.name)
+            continue
+        row=matches[-1]
+        old=by_time.get(round(row['old_time_s'],9))
+        if old is None:
+            errors.append('Missing previous state for coupling certificate: '+path.name)
+        elif row['kind']=='native_stagnant_same_footprint':
+            if not np.array_equal(old.Ffront,fr.Ffront):
+                errors.append('Native stagnant candidate changed its front: '+path.name)
+        elif row['kind']=='converged_extended_front':
+            ids=np.asarray(row['ribbon_ids'],dtype=int)
+            if not np.array_equal(ids,old.EltRibbon):
+                errors.append('Coupling ribbon differs from fixed accepted reference: '+path.name)
+            a=np.asarray(row['trial_ribbon_width_m']);b=fr.w[ids]
+            scale=1.e-10+1.e-3*np.maximum(np.maximum(np.abs(a),np.abs(b)),1.e-8)
+            residual=float(np.max(np.abs(a-b)/scale))
+            if not np.isfinite(residual) or residual>1. or abs(residual-row['unrelaxed_width_residual'])>1.e-10:
+                errors.append('Unrelaxed width residual does not pass independently: '+path.name)
+            if row['width_rtol']!=1.e-3 or row['width_atol_m']!=1.e-10:
+                errors.append('Altered coupling tolerance: '+path.name)
+        else:
+            errors.append('Unknown coupling certificate kind: '+path.name)
+        by_time[round(float(fr.time),9)]=fr
+    if count!=report['accepted_tail_steps_independently_checked'] or count<1:
+        errors.append('Coupling certificates do not cover every accepted tail state')
+    report['check_count']+=count+1
+    report['errors'].extend(errors)
+    report['passed']=bool(report['passed'] and not errors)
+    report['additional_coupling_states_checked']=count
+    report['native_base_checks_preserved']=True
+    return report
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--run", type=Path, required=True)
+    parser.add_argument("--require-terminal", action="store_true")
+    args = parser.parse_args()
+    result = audit(args.run.resolve(), args.require_terminal)
+    (args.run / "independent_continuation_audit.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), "utf-8")
+    print(json.dumps(result, ensure_ascii=False))
+    return 0 if result["passed"] else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

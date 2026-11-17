@@ -1,0 +1,21 @@
+{
+  "recovery_call_count": 2,
+  "recovered_internal_candidate_count": 2,
+  "accepted_recovery_steps": 1,
+  "accepted_recovery_time_s": 0.014437894790433697,
+  "accepted_tail_time_s": 119.69709367365826,
+  "recovery_fraction_of_accepted_tail_time": 0.0001206202619237951,
+  "accepted_state_keys": [
+    [
+      0.317344221,
+      "ec46f668023e22ef32ddf0463a1a9f003b702f09eb9a91c263bc132d04ff9d5d",
+      "d60f5506cd85a1357d509017bbd2fc0ba64cb18ff1b6e8bd743f02b375dc7188"
+    ]
+  ],
+  "approximation": "Front temporarily held only when original extended solve returns status5; native same-footprint equations re-solved. Not original propagation convergence.",
+  "calls_are_not_accepted_step_counts": true,
+  "pressure_clipped": false,
+  "outer_guards_and_supply_certificate_retained": true,
+  "seed_time_s": 0.3029063263417362,
+  "fresh_seed_run": true
+}

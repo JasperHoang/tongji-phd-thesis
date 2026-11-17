@@ -1,0 +1,27 @@
+{
+  "scope": "terminal_native12_boundary_pause_only",
+  "target_time_s": 120.0,
+  "terminal_window_s": 0.5,
+  "unlimited_domain_prediction": false,
+  "calls": 2,
+  "returned_candidates": 2,
+  "accepted_boundary_pause_state_keys": [
+    [
+      120.0,
+      "5a03aeb4063d1a5187b6daa92a761cc865b74fa1f64a9312e21c821f7106019a",
+      "193a9ffb532edad813e6c1299b83d25e76522e6c0ce2c1d19342e9d806201298"
+    ]
+  ],
+  "accepted_boundary_pause_steps": 1,
+  "accepted_boundary_pause_time_s": 0.28102412331850246,
+  "boundary_pause_injected_volume_m3": 0.007025603082962562,
+  "continuation_checkpoint_time_s": 90.0,
+  "accepted_continuation_time_s": 29.999999999999975,
+  "accepted_tail_time_s": 119.69709367365829,
+  "boundary_fraction_of_continuation_time": 0.009367470777283423,
+  "boundary_fraction_of_accepted_tail_time": 0.0023477940415553076,
+  "approximation": "Last-window numerical-domain-limited full-front pause, not a geological barrier or unlimited-domain prediction",
+  "pressure_clipped": false,
+  "new_material_extrapolated": false,
+  "original_status5_and_shared_summaries_unchanged": true
+}

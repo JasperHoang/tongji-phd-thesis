@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "implicit": true,
+    "continuous_front": true,
+    "prefactor": true,
+    "target": true,
+    "guard": true,
+    "scheduler": true,
+    "active_index": true,
+    "strict_final": true,
+    "remeshing_disabled": true,
+    "elastic_kernel_r0": true,
+    "default_adaptive_refinement": true
+  },
+  "front_advancing": "implicit",
+  "projection": "LS_continousfront",
+  "prefactor": 0.5,
+  "target_s": 120.34448833020528
+}

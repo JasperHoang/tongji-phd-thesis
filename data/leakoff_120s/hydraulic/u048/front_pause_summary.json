@@ -1,0 +1,72 @@
+{
+  "recovery_call_count": 18,
+  "recovered_internal_candidate_count": 18,
+  "accepted_recovery_steps": 9,
+  "accepted_recovery_time_s": 4.5,
+  "accepted_tail_time_s": 20.000000000000004,
+  "recovery_fraction_of_accepted_tail_time": 0.22499999999999995,
+  "accepted_state_keys": [
+    [
+      109.0,
+      "71cd17b84f378062bb6bee1e4c91fdc7521c0fba6881c6eba2d870ac51ddd090",
+      "588efc97e68da80519a835d4c0cf75816c1ba6d19ff09bcde454155d1dd7a1c1"
+    ],
+    [
+      109.5,
+      "a379eafde396d1afb2e068ffe539f50ccca1dc3dccadd4d5516961a8db5feac7",
+      "01e004ffcfb51a435ce1038acd0b4d820bb6b47209ee04b53ede83ced4b15f6e"
+    ],
+    [
+      110.0,
+      "3d110a34dc18d55eb9979a59cec1aa165ac5cd9739e0ec0b4ce5a6d59f65da99",
+      "7ce4a571fe63719057de95ef03d116a2696df8d135a684d164da0058fc3c0509"
+    ],
+    [
+      111.0,
+      "69ec9d74b6e7148eabf22bf9a8e384f6f7a6510ae360b59eaf9825aceaab77a3",
+      "23721639d0666127a43bcb6580f41e0f004df653a5c843f18715e35c730b98ca"
+    ],
+    [
+      111.5,
+      "76643e51a1bc98369e93bde8150f48812bef2f4a8676b7a9c719297a12935bea",
+      "886e4c2310e7fad84cb64dab0ee92dc323cd99ccbb43b32ea0ffafc75a67f974"
+    ],
+    [
+      112.0,
+      "ddb4d6b0615cb35344a6538e29fb9462d83c0520e96ddca42b8baf5a406cfea5",
+      "c37b5b6749eb37c4baf2b3a65633f60cd7125a211e24cbb7e5783215ea829db8"
+    ],
+    [
+      112.5,
+      "149de0f056a292c02ac4cc1618ee2a2594146ba5d05a288173c8e6002d8d80a1",
+      "bba2d1a115cd0ea38c3575208c5df30c22139e6b87ed49468c818b3ec100ca39"
+    ],
+    [
+      113.0,
+      "95b21a1611409445a19b27371b0cce48bf049be8e77f267e5ff73f485985f5ca",
+      "27ba1e6b7eee799e818667ff74c9fa47a453a0b45e7d5c16b0af96643e78ed16"
+    ],
+    [
+      113.5,
+      "be2cf80131b165d1daa25011a2fc9b6d53ec2705769bcbefe23f71e3819a1582",
+      "d5218af8c1a96f68a7df9e320a65904ccf5559e093fd4fffa7ac3fd973202e63"
+    ]
+  ],
+  "approximation": "Front temporarily held only when original extended solve returns status5; native same-footprint equations re-solved. Not original propagation convergence.",
+  "calls_are_not_accepted_step_counts": true,
+  "pressure_clipped": false,
+  "outer_guards_and_supply_certificate_retained": true,
+  "checkpoint_time_s": 100.0,
+  "new_segment": {
+    "checkpoint_time_s": 100.0,
+    "accepted_recovery_steps": 9,
+    "accepted_recovery_time_s": 4.5,
+    "accepted_tail_time_s": 20.000000000000004,
+    "recovery_fraction_of_accepted_tail_time": 0.22499999999999995
+  },
+  "selected_recovery_start_s": 100.0,
+  "inherited_prefix_known": true,
+  "approximation_scope": "Cumulative selected recovery interval; inherited prefix filtered by accepted state_key",
+  "inherited_segments": [],
+  "inherited_accepted_state_keys": []
+}

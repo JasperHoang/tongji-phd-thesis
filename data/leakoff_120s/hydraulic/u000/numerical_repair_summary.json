@@ -1,0 +1,13 @@
+{
+  "variant": "same_footprint_partial_tip_area_floor_candidate",
+  "start_s": 90,
+  "target_s": 120,
+  "physical_wc_m": 1e-08,
+  "effective_partial_floor": "physical_wc * old FillF",
+  "nonlinear_tolerance_changed": false,
+  "release_criterion_changed": false,
+  "front_geometry_changed": false,
+  "failure_reuse_count": 0,
+  "minimum_context_cleared": true,
+  "scientific_candidate_requires_validation": true
+}

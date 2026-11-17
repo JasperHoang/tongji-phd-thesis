@@ -1,0 +1,87 @@
+{
+  "recovery_call_count": 24,
+  "recovered_internal_candidate_count": 24,
+  "accepted_recovery_steps": 12,
+  "accepted_recovery_time_s": 5.791989262511587,
+  "accepted_tail_time_s": 19.999999999999986,
+  "recovery_fraction_of_accepted_tail_time": 0.28959946312557955,
+  "accepted_state_keys": [
+    [
+      102.5,
+      "5d53d16e1ee88f0fef157cc9ea3bd0024a8d16584bb7449e80c221b07d487726",
+      "2ad048ee72d36707ef74fe5ebda7bec1ac0cabc4fdce1344c2596060bd03571f"
+    ],
+    [
+      103.0,
+      "e5c5608295d330bfe115455b9ae5fce66bf71c7b6818e3e001b611934afffe6f",
+      "45ff8f08c40714dcf4fa58f0e96da784c5211f451c29898e6620a6e9c9aec646"
+    ],
+    [
+      104.4,
+      "3eab4cc1ede8689da7f3a052fa994c688d0cfba2dddcef8289e3c8a81eaf5341",
+      "c418275b46344d1ed2eb6bed01f7f566f05f4ef0a3f673449529a28693a22ee3"
+    ],
+    [
+      105.9,
+      "39cfccea1a5642964329f1367a8f4d0165843642a4c6b9c28e74c4b7e6c2de91",
+      "680fdddf220da7029bd91c9846468c1d68f7db8a9a47ae7274d9cf82084d8c6d"
+    ],
+    [
+      106.4,
+      "f34d761b0e25edb0140107f7360bf74523da82abbdcf1749f5fcb58723fe7871",
+      "d3b2745b0a33c760b2ea1108f58ddcac49353f0c120e4175b8186e762977cab5"
+    ],
+    [
+      106.8,
+      "3fccac5a383598cfdf73ce2d83ac22b4cbc221a6e5cb01a4f475f848f58cc7d9",
+      "5639328876dfd46ae2da0f8aad4d84625c9244bbd920501a3829a3732a6d6bb8"
+    ],
+    [
+      107.3,
+      "3a728731aae9c6e285e385024e0177e65f5be57e8f98abebee5aa557912dc938",
+      "d305c446bd79f77b4203973a4dbb758926986a1a286314d194670ea49f229a9b"
+    ],
+    [
+      107.8,
+      "4b7e52e75862a17b51aace7bfa8e24018872240a93ffcfa61f2daeed787d3841",
+      "edba26e46ed395e3427452f34f47386b0cfe1d7691e4f33651f37d24c87816b7"
+    ],
+    [
+      108.3,
+      "5b7e2fc65e2ae24aa729104e46f1bc4372e38cc03b33c5aad21053198ce82f49",
+      "9e6e3b9928168d9f1542a4ee055c5f0a171765f2fb083b21b09b1b099f8de59f"
+    ],
+    [
+      113.716021475,
+      "7bfd80ec534c7400f9cc1013922146f48af4d1e9f8ddf998cd58548e8fd4b027",
+      "ec3b8e523b01458428a68f4362ef89f1a822c3da6fed0432cdbe82114c789698"
+    ],
+    [
+      117.216021475,
+      "161a05e343a4582f0391d2ee7281c0e5b35e1c5b0b3a57137e31902011df56cc",
+      "37f60ed8af339951aed51ae88e8f3643ae7ab9dc750d59949ac4325608b5714f"
+    ],
+    [
+      120.0,
+      "2b92c97b7983036a2909080ce72598ecd618bf746456aa4815ef20d424873c3d",
+      "5c3c867701d73fecdcd1cb5bc0ec36b0ae3108ff830f14ca75b39eeb99b4e093"
+    ]
+  ],
+  "approximation": "Front temporarily held only when original extended solve returns status5; native same-footprint equations re-solved. Not original propagation convergence.",
+  "calls_are_not_accepted_step_counts": true,
+  "pressure_clipped": false,
+  "outer_guards_and_supply_certificate_retained": true,
+  "checkpoint_time_s": 100.0,
+  "new_segment": {
+    "checkpoint_time_s": 100.0,
+    "accepted_recovery_steps": 12,
+    "accepted_recovery_time_s": 5.791989262511587,
+    "accepted_tail_time_s": 19.999999999999986,
+    "recovery_fraction_of_accepted_tail_time": 0.28959946312557955
+  },
+  "selected_recovery_start_s": 100.0,
+  "inherited_prefix_known": true,
+  "approximation_scope": "Cumulative selected recovery interval; inherited prefix filtered by accepted state_key",
+  "inherited_segments": [],
+  "inherited_accepted_state_keys": []
+}

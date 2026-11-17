@@ -1,0 +1,1116 @@
+{
+  "recorded_utc": "2026-10-28T12:58:45.906573+00:00",
+  "mode": "implicit_incremental_contact_supply_ordered_ssd_v15",
+  "scheme": "implicit",
+  "backend": "cpu_cached",
+  "target_s": 120.34448833020528,
+  "timeout_s": 7200,
+  "prefactor": 0.5,
+  "sources": [
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\active_index_cache.py",
+      "sha256": "8cf2c0bd736ba914997bf4398f51478b411a071e6bd2750489ce5d3fb52cc5c7",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0000_active_index_cache.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\analyze_morphology.py",
+      "sha256": "5cf6a399d036efefb91a440f24a3fbaafc2dce33f289496307466c3da2a4fa6d",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0001_analyze_morphology.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\analyze_vertical_sections.py",
+      "sha256": "281117af1c28986ffe7a3c656e634f1da52e1f519d815a93e350ccdfecee7ae9",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0002_analyze_vertical_sections.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\b106_extended_geology.py",
+      "sha256": "61a00d4107ce5642efc5b33a86d9fd6d996982c103983ac892304ba577312bb9",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0003_b106_extended_geology.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\b106_geology.py",
+      "sha256": "6cf8bfb0adabeff5778c3e2e80f874d4a070539ed90e12cd0dc9abbda5f33aa9",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0004_b106_geology.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\benchmark_backends.py",
+      "sha256": "d375d615daedb118029f12675d5ce607e2c2ca4132ab25f65ae39e7c45b73504",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0005_benchmark_backends.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\benchmark_elasticity.py",
+      "sha256": "6e09611a5f31d1502c2425f69c8887dc75752683874e68cd294476596e34da7a",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0006_benchmark_elasticity.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\bootstrap.py",
+      "sha256": "560d1a779e07043d54e01221cd09e84d19a94a20abc0fbcbb23cd2c1fd6e7ed4",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0007_bootstrap.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\cellwise_material_adapter.py",
+      "sha256": "ed4ecc155b0cb02b3cc77a4364ff6a8ab2ac60d7a4ff1542ea6a460af30d0c9a",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0008_cellwise_material_adapter.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\check_heterogeneous_delivery.py",
+      "sha256": "7376952798f036c6e36c4dceab8cde3c9b718a241aecf6d5617e2127448ac01d",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0009_check_heterogeneous_delivery.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\compare_heterogeneous.py",
+      "sha256": "391f67b82d19d7eab35a3da2fd0ff3c3d9d4bb73ce8fccbcc2ad3fd9825bf47c",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0010_compare_heterogeneous.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\ehl_operator_cache.py",
+      "sha256": "e60a5dce1960c54a5e2d86f50ae57fa933e8b9d3cf386b8a2428d1a4cf826a46",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0011_ehl_operator_cache.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\fetch_pyfrac.py",
+      "sha256": "e5563709cbce957d59a031f5ce07411f0fd44bf8817db20343ff1d52a8e274b9",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0012_fetch_pyfrac.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\front_state_consistency.py",
+      "sha256": "31672559ee0f972d6802fce84b63e905f9c12df160358c3cee9260a631a71683",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0013_front_state_consistency.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\geology.py",
+      "sha256": "7bd16c9aae704c9e7146e9131d6321baa068e6f391f29d14c847ae3de900e7a0",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0014_geology.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\geology_factory.py",
+      "sha256": "311c922b6b1a4b60a6fa0e8cbda2240b7008da21470a1baa4fec5aeef7461c63",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0015_geology_factory.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\gpu_elasticity.py",
+      "sha256": "7a0807fbdb704c1205ebb4b7ad653924caa7bb0d6e335a0f6bb7f9c2f94e60bf",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0016_gpu_elasticity.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\mapped_geology.py",
+      "sha256": "cae92d07d66d09752781381d63fcfeda5d85708ea51fc6d202b6179868e7d7a7",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0017_mapped_geology.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\mesh_config.py",
+      "sha256": "16babc0996ec5fed0f483e05529236b4efad21c1e8c00958669648762a20aebe",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0018_mesh_config.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\output_history.py",
+      "sha256": "7d64b173eb675b99435dc1708a69f91bf60bcfae354dbdc574e4eaed4768f7f8",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0019_output_history.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\plot_heterogeneous_comparison.py",
+      "sha256": "e00fc96edbbce550fea1645afb3cb683dfd36254a39625a1ea8fee628034b779",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0020_plot_heterogeneous_comparison.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\plot_morphology_comparison.py",
+      "sha256": "9b304141026317eb3ab5524122bae15d55e35511546d11c5823030c6b1ed1224",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0021_plot_morphology_comparison.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\plot_multilobe_comparison.py",
+      "sha256": "12cc8f8dd4fcd7d62d851769aa3f0b714d8a203362b51613c0c32aa0fab9dd43",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0022_plot_multilobe_comparison.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\plot_results.py",
+      "sha256": "b87fd489ba786fd291bac4a97a375088a113d0f986c6a8679f4e72ee359cde23",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0023_plot_results.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\prepare_same_field_layers.py",
+      "sha256": "3a4c5a437faed889f2c087e37f4ac9481d5a394bf2c2ac8407209c7183285448",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0024_prepare_same_field_layers.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\prepare_same_field_thickness.py",
+      "sha256": "c11054aeb54730950aac98ea3a607cc51a3297e05edf63f9fb9060f4396a98cf",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0025_prepare_same_field_thickness.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\run.py",
+      "sha256": "d995f0c4ca96dd01ca1c64de01008d175b8062c425eaa7de9277bf90d816990f",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0026_run.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\scheduled_time_steps.py",
+      "sha256": "17cf2b9f5a31d38ab9c2e12722b2c4fa4aeb7aa38082080a075ff581a97f41f8",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0027_scheduled_time_steps.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\solver_compat.py",
+      "sha256": "fc44edd3c494c041f84c1e20dce05b8131d9d02f289a118d3d39d574a10929e7",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0028_solver_compat.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\tabulated_geology.py",
+      "sha256": "29372c466aa1f60fbc11b8a2b13bd4e6f8053f49fb8fad143dba285cb0be133e",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0029_tabulated_geology.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_active_index_cache.py",
+      "sha256": "aa7b71779e1c4b606ffbbe3711954a19f9e4890cb8ebf74f78b3c9440c29cd8f",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0030_test_active_index_cache.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_b106_extended_geology.py",
+      "sha256": "70772ee649de35dc1ce1ad4bcaff8c94c2346f393c87b66f14ae98a5ebcfd52d",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0031_test_b106_extended_geology.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_b106_geology.py",
+      "sha256": "48f62dff418ebe5852299b2338d2afd1b0a0a0385acac27fb8e60ac0546912cd",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0032_test_b106_geology.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_backend_lifecycle.py",
+      "sha256": "9c1d350eec9d7865976f06ff30b9c0a195962d9a4d7035e56b48154e41a4875b",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0033_test_backend_lifecycle.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_cellwise_material_adapter.py",
+      "sha256": "cfcf88ddfa626765b8fda5f6a9b00d5d456611f73ecdf940a46bd615691ee1b1",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0034_test_cellwise_material_adapter.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_ehl_operator_cache.py",
+      "sha256": "c01708399b402b4a645268850d3f2a1b3d88d8c946a05b0b4af43239314f555d",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0035_test_ehl_operator_cache.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_front_state_consistency.py",
+      "sha256": "12830ec78aa633633d83d6b9cb2817b3347e28736629f3674167febe11366f66",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0036_test_front_state_consistency.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_geology.py",
+      "sha256": "2674d1f96548dbf4788aa463ab7aeab67999d2701a478dffb71767e2981ae8a8",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0037_test_geology.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_gpu_elasticity.py",
+      "sha256": "aeaf938aab44dc726bbb6d315f306d7d3a2e4a1bb985d124ad6239312682f91b",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0038_test_gpu_elasticity.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_mapped_geology.py",
+      "sha256": "e1501ce4923aaa6dec83211e71f5c4bd3bd6c1c5b01e94c2900325b9a43ec146",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0039_test_mapped_geology.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_material_sampling.py",
+      "sha256": "fc1eee8439089af0d222f93c4e6ea8602adb6db5ea37a69c497e849fc2c3ffc3",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0040_test_material_sampling.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_output_history.py",
+      "sha256": "5efc344ce7cc094a4317c7c432f2a52dd4946658eb9ce60d9bdaf519c64fcb7f",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0041_test_output_history.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_scheduled_time_steps.py",
+      "sha256": "5d4ce567ff7f027812cf29dfb190706a3a215f9878fbdfa57d5a065719d7fb79",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0042_test_scheduled_time_steps.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_solver_compat.py",
+      "sha256": "d756000041852a851875295fd82f95f5c1f4e839a3e4fef0cc433aa4aa4631b8",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0043_test_solver_compat.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_validation_geometry.py",
+      "sha256": "efddd03237131c908b7564662dd4eaafb264cdb065187876a8bcc793e3d7e41f",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0044_test_validation_geometry.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_validation_material_coefficients.py",
+      "sha256": "001e43dfd76aa818821052821efa09849e6bce51812498a1997b3a759e3b4235",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0045_test_validation_material_coefficients.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\test_vertical_sections.py",
+      "sha256": "65f8920e0820188edcca351ec42795e16e64168b8e7f2fdc9acf060061fa54c3",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0046_test_vertical_sections.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\validate_results.py",
+      "sha256": "e4f75b7a3b183587db7e2b0592829042d7a4c817afa52e6072770374bdcbfa77",
+      "role": "production",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0047_validate_results.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\docs\\source\\conf.py",
+      "sha256": "45b0aba9196e9da0430793d3ed321ba7abba295632021d864a80ecda6cc79d1d",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0048_conf.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\buoyancy_line_source.py",
+      "sha256": "4c5900df31c7b38dde3165a1be94b0b4d91632391e23056a0d30253e21cb257a",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0049_buoyancy_line_source.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\CSIRO_block4_experiment.py",
+      "sha256": "75e7107f25349d5849f1257f66850b341b93517f19ca1f9fdbaa4390d0ccab23",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0050_CSIRO_block4_experiment.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\dyke_spreading_mesh_extension.py",
+      "sha256": "b5a6c9b364b449f44028ff0fde6b4ca66f9b56fd0d392604ebf2dcda8bbfffc1",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0051_dyke_spreading_mesh_extension.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\ellipse_Anisotropic_toughness.py",
+      "sha256": "840a6ffbcca086462366ad00ff3196370739be9a2fa6b3e33f88af8b4cfedfdc",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0052_ellipse_Anisotropic_toughness.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\ellipse_TI_elasticity.py",
+      "sha256": "fdee2eb51f723fd71d4ae634614c8ffbf1064935200aa93bd8cc94078c3756e3",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0053_ellipse_TI_elasticity.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\Ex1_radial_MtoKtilde_CPC.py",
+      "sha256": "5af28663bdf04bbac03dea99b57d5b10445d240372fb38bbc75d518fc5e77fcb",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0054_Ex1_radial_MtoKtilde_CPC.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\Ex2_height_contained_CPC.py",
+      "sha256": "bf7e868f98716998f5f556c44f25c6033a8361da50be3a5c8e433da784c4876f",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0055_Ex2_height_contained_CPC.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\Ex3_dyke_spreading_CPC.py",
+      "sha256": "c4167fe98090ad1c0280343f2931476ef3ced451469d23c3142b8c63d8768927",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0056_Ex3_dyke_spreading_CPC.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\Ex4_fracture_closure_CPC.py",
+      "sha256": "3a6f200c2947a9ccebf8086dade98c8a6a12ca6211b1af4f32e3db014ebc94dc",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0057_Ex4_fracture_closure_CPC.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\Experiment_Wu_et_al.py",
+      "sha256": "0f8cd7cfe61c5aca8b5d4f0f40e4af9d7a6586801dc1bad6a1ccc0638e4c62b8",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0058_Experiment_Wu_et_al.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\height_contained_mesh_extension.py",
+      "sha256": "5ac4beff561b4a35a0852467d10ff708ce5c6ae6651b12a299f8019e4a314b06",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0059_height_contained_mesh_extension.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\pre_existing_fracture.py",
+      "sha256": "5ec78b1c4de5663326b2b042c2ea9d8b35c99fb4d427e613d4bc369fd68e1e8b",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0060_pre_existing_fracture.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\radial_K_symmetric.py",
+      "sha256": "72d3114c372dcc6e367e9f92e0296c85fd6651a5167c5124241dc8c7c8cd5f30",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0061_radial_K_symmetric.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\radial_MtoK.py",
+      "sha256": "9cae045e8a478e42028ef99e683434d1a9e64e199c8aad74aae1a61cdb9af828",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0062_radial_MtoK.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\Radial_MtoKtilde_Closure.py",
+      "sha256": "922c09f2851dd05e84b595af2856f8e780dfc958235c2becff5d1f6cb07e6533",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0063_Radial_MtoKtilde_Closure.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\radial_MtoKtilde_phi_1e-2.py",
+      "sha256": "6ab80d70a279133618c6335292b33c0c05f09eb3c4c591b1ae13e06efc300820",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0064_radial_MtoKtilde_phi_1e-2.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\radial_MtoMtilde.py",
+      "sha256": "64495418e54b86121b61e403086770679a50c935fb6ed9441dc9901169403838",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0065_radial_MtoMtilde.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\radial_pulse_leakoff_arrest.py",
+      "sha256": "f5cd5e7c5e22a76072b45f85565808ef207238c3933ccbc532695be44a95a7d5",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0066_radial_pulse_leakoff_arrest.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\radial_pulse_toughness_arrest.py",
+      "sha256": "9c732d82c00c7c1dac179274192465942f1bd74853b352837e359ee09fb9b4bd",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0067_radial_pulse_toughness_arrest.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\radial_viscosity_explicit.py",
+      "sha256": "32d32f4ae97b429d8dcd83153bbb50c5f1185c0167f9544f25fbbe3c550efe28",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0068_radial_viscosity_explicit.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\radial_viscosity_pulse.py",
+      "sha256": "507abadad70ea8fffa7ced7f4468cd75dbf577846188a18f04c16379906f4826",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0069_radial_viscosity_pulse.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\slamback_and_rebound.py",
+      "sha256": "213589b87a9a58d27927e8883d6b1e4b3a8346aee745329bda9cf2625e4a2934",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0070_slamback_and_rebound.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\stress_heterogeneities.py",
+      "sha256": "b62f79dd89dac31fcdfca1fed4523c0b56ef7dd159fca8dc68da68c3dc06869b",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0071_stress_heterogeneities.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\examples\\toughness_anisotropy_jump.py",
+      "sha256": "8feab05de33282192259275eb931ff6160e1ea1f92256dbce3d32021f1780a2f",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0072_toughness_anisotropy_jump.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0073___init__.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\controller.py",
+      "sha256": "e967bfe307dde475f0d118b06299def82c488eca87540b9bc967a7fac26542dd",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0074_controller.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\custom_functions.py",
+      "sha256": "964e4b236ca6c7a0e7855cd8aa117c9b9139c0dbc5494989392d2140a838cc92",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0075_custom_functions.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\default_parameters.py",
+      "sha256": "f64de8673307d43905e72b4ba96c3cac09f7351d4ac36703522deda7941bf582",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0076_default_parameters.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fluid\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0077___init__.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fluid\\fluid_model.py",
+      "sha256": "fcbd513b26d620dd0c99549d4386b0bc7da839d4869c3a7f9774fd852fe598c4",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0078_fluid_model.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fluid\\fluid_prop.py",
+      "sha256": "f2dbba36802aee3617535c40c203bd9b2fc36e8dd6242b8358109cb6cb50ce3f",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0079_fluid_prop.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fluid\\reyNumb.py",
+      "sha256": "21c33337f8e8f428ad063618f2e676ed2bc69435cdd9b742da18d09ef62639e9",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0080_reyNumb.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fracture.py",
+      "sha256": "3e5ec08d151a25e428e55642575da8ceaa09fd8ac6e34f8dc839546b2abf7561",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0081_fracture.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fracture_obj\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0082___init__.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fracture_obj\\fracture.py",
+      "sha256": "854b2736805d3e80ff13cc8bfb5264a53776fd4edbb1f22665d23c41e0010d1d",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0083_fracture.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\fracture_obj\\fracture_initialization.py",
+      "sha256": "bef12e46929ad1280a16047c7e66f1c217b37c792052897865e80726797c79c0",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0084_fracture_initialization.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\HF_reference_solutions.py",
+      "sha256": "0303a1c86c826546942ac26a1d65968721c97ab2c3ee71de057446c31ea899bc",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0085_HF_reference_solutions.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\level_set\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0086___init__.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\level_set\\anisotropy.py",
+      "sha256": "ba4f7a998228a4bef62dd5a75f2844801429c9d92fccbfe095c321ec56c9ed85",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0087_anisotropy.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\level_set\\continuous_front_reconstruction.py",
+      "sha256": "41583ca07945dbcf4deaf5638eda9bfbeff74e8b8409a332b74ac9875c3ac6d0",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0088_continuous_front_reconstruction.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\level_set\\discontinuous_front_reconstruction.py",
+      "sha256": "b2e5ca6af263f36cb845673a2b6d753cf15a3b1b9451c14381883849cc5703e2",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0089_discontinuous_front_reconstruction.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\level_set\\FMM.py",
+      "sha256": "54c731bcd5787e4d2629aaa9d7d903908d452e885ba13b957ac1fff9cd11a227",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0090_FMM.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\level_set\\level_set_utils.py",
+      "sha256": "4aa594b995ca425c8458d10162bb1bba116b9707936e409fba1ba46db4dd31cc",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0091_level_set_utils.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\linear_solvers\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0092___init__.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\linear_solvers\\linear_direct_solver.py",
+      "sha256": "bafc89fcf04b33dcd0ce72a71e248d9353e4072be497c36a2c2b198463a5c342",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0093_linear_direct_solver.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\linear_solvers\\linear_iterative_solver.py",
+      "sha256": "066eea9099a4695ed7365c4ed0cabd5f077583e19c07b267c1a377180c33f0f4",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0094_linear_iterative_solver.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\linear_solvers\\linear_solver.py",
+      "sha256": "3df338efddbe9ebf0401476e549f9f28ebc767eb157dc1c34411c5283ce69ae0",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0095_linear_solver.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\linear_solvers\\preconditioners\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0096___init__.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\linear_solvers\\preconditioners\\prec_back_subst_EHL.py",
+      "sha256": "9b670d92e603a29d963d7ed1a013393003cfdf20f9d0af4bc9d53d1f2e790769",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0097_prec_back_subst_EHL.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\linear_solvers\\preconditioners\\preconditioner.py",
+      "sha256": "1346493dc476ed0c831b3adde4a3693975e16c824d8f2435db9d945c96e2d4a1",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0098_preconditioner.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\mesh.py",
+      "sha256": "0794a1cae054301f0cbec7660798a2e7ef1f160aa7fd30d184ee7a59021543d5",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0099_mesh.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\mesh_obj\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0100___init__.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\mesh_obj\\mesh.py",
+      "sha256": "11e305e31c177317fb05b73231bb9cb6cbc18b20ca51388bcdf4c65b624d89b3",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0101_mesh.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\mesh_obj\\remesh.py",
+      "sha256": "a90303bd6adf5611f1f44ecfe1206587601e2c2c9d116c86390d7b6ecc9854f5",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0102_remesh.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\mesh_obj\\symmetry.py",
+      "sha256": "955d5a801a221cbaf9ec476b8fa673c76af89b7f01aff658998826d7c767e2e7",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0103_symmetry.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\non_linear_solvers\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0104___init__.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\non_linear_solvers\\anderson.py",
+      "sha256": "e8b1f69f6f971ed656863b40aefa7d3da9d5421f7905377933d4a5a3a4f0e372",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0105_anderson.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\non_linear_solvers\\picard_newton.py",
+      "sha256": "3d55f0af7f86752b3791dad967ffa556bb5da2e26db1a42cf28cf1db16971ef6",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0106_picard_newton.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\properties.py",
+      "sha256": "216d4132f1cb006f7e245b420ccb7599e1ff2eac0207a12319f1afb44007f693",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0107_properties.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0108___init__.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_boundary_effect_get_traction.py",
+      "sha256": "17d7144d35c46ed444dcf09e15a01fdd2a9d9465c8015d014ed38fc1dbb2c41f",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0109_elasticity_boundary_effect_get_traction.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_boundary_effect_HMAT_hook.py",
+      "sha256": "4a9a9389b0136fe29a95f83c57bb44454819f3db969ae87f49d6bc8b0f0be082",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0110_elasticity_boundary_effect_HMAT_hook.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_isotropic.py",
+      "sha256": "a39f8fefe13c334858bc2a473505cb0f6e9b789ff4a88e04565cfe8bd58cf7ff",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0111_elasticity_isotropic.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_isotropic_HMAT_hook.py",
+      "sha256": "3e3242560b9a35f7650a380a71e1c6c29a763bcfce2de8236ad4282da8e74801",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0112_elasticity_isotropic_HMAT_hook.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_isotropic_symmetric.py",
+      "sha256": "c4db49b74169d8c59d9c5163d32fe14939e96027b6b2c0a3d7048fff20e55555",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0113_elasticity_isotropic_symmetric.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0114___init__.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R0_elem.py",
+      "sha256": "300cd8b24fdb9c1a6fa91026393c13a354010f379093550761a313ff75aabf75",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0115_isotropic_R0_elem.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_kernels\\isotropic_R4_elem.py",
+      "sha256": "458277c60abf5c26e8d58cee5d3ae2cfbcbd9b9d95ffc54846aef93635af0a5b",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0116_isotropic_R4_elem.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_tip_correction.py",
+      "sha256": "e9f93d45a5ea55fc67695c2939e7789ec9fca4deb62bfebbb9d80695d542d327",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0117_elasticity_tip_correction.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_toeplitz.py",
+      "sha256": "d300c058a46719b35a5c39b7082dde0795a2c517405a4d9fb466549adbcb0ca7",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0118_elasticity_toeplitz.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\elasticity_Transv_Isotropic.py",
+      "sha256": "ec3e0c534bf6c7a4db841719111683a7c2c2145355ff2f531626f4b7f84bb475",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0119_elasticity_Transv_Isotropic.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\solid\\solid_prop.py",
+      "sha256": "2aaa9c5cd86f56432c0cbc9f683528a28f228e4ac08aa232dd7b77b2ffb7c66f",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0120_solid_prop.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0121___init__.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\explicit_RKL.py",
+      "sha256": "ac5772a108db27b60cb4324ab6cc1dfc55d156e8987024ebdf81d45345a42427",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0122_explicit_RKL.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\make_sys_back_subst_EHL.py",
+      "sha256": "60b55fd89081d75396760e1ebcbd7890edab8271a23dbacfe1dcaa8c064f58d1",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0123_make_sys_back_subst_EHL.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\make_sys_common_fun.py",
+      "sha256": "c161c062436217d8c5dd504667a810e960bbd2dbacaade57d2aeaa7ac5f138f5",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0124_make_sys_common_fun.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\make_sys_monolithic_EHL.py",
+      "sha256": "02d243f950b5966eca3440d69b5c2df61eb09f690e636947ec0c9c7902411046",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0125_make_sys_monolithic_EHL.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\make_sys_volume_and_load_control.py",
+      "sha256": "7cf91407c1b232a12c8da2a1dba19217fc375dda3608e2a7cd914780b082a6ff",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0126_make_sys_volume_and_load_control.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\sol_sys_dispatcher.py",
+      "sha256": "8060379f22ddbe096e04d1a7fde00fb786d33a8e8395735b87f2b0d4b666a0b9",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0127_sol_sys_dispatcher.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\sol_sys_EHL.py",
+      "sha256": "99231a0ccbdc7ee186e50caeea9df4af75a953e760466bad51f6cc53e7d0b259",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0128_sol_sys_EHL.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\systems\\sol_sys_volume_and_load_control.py",
+      "sha256": "c2a0f8aca4046b889406f20b86a7d8908a64ee415b1fd1a68a4038a7dbde70e6",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0129_sol_sys_volume_and_load_control.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\time_step\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0130___init__.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\time_step\\ts_explicit_front.py",
+      "sha256": "9aa71d8196485a489a6e5d7bf97bfaa87b4afd6379a6fdeaee4c1aa8e6eb5e15",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0131_ts_explicit_front.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\time_step\\ts_implicit_front\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0132___init__.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\time_step\\ts_implicit_front\\inj_extended_footprint.py",
+      "sha256": "afb1f9adc52559c257c887edc65eb721921b7777997da67bb6246400bbc31855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0133_inj_extended_footprint.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\time_step\\ts_implicit_front\\inj_same_footprint.py",
+      "sha256": "164ce4cb7a7be6779784463ea63652ce5414053909aec279def5753f958ad39d",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0134_inj_same_footprint.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\time_step\\ts_solution.py",
+      "sha256": "40dcb6fe30ea349089855a52d78d56a039a0e2545378ee7466abb604ec260e47",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0135_ts_solution.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\time_step\\ts_toughess_direction_loop.py",
+      "sha256": "eb853907043ecdc0ee19e605e69385ac0c838a73071a004ff0514f9d1cc0df1c",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0136_ts_toughess_direction_loop.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\tip\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0137___init__.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\tip\\tip_inversion.py",
+      "sha256": "7a0899126f8afd8706a5bd82cb924ea9161c84ff26418e55bb00d966a155f68c",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0138_tip_inversion.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\tip\\volume_integral.py",
+      "sha256": "a1fc630064158367ec700ffec7a45fa526a8b9df84089b15cf2636dd861c32c6",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0139_volume_integral.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\utilities\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0140___init__.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\utilities\\labels.py",
+      "sha256": "d4588cd7b7ba86a879a2e31da35865c2fee892db1d95e86c889585b963572054",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0141_labels.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\utilities\\postprocess_fracture.py",
+      "sha256": "e716e47b018f16a3d052d2a48b58c5c6d93a68032e67e5a300111c0e275fe712",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0142_postprocess_fracture.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\utilities\\postprocess_performance.py",
+      "sha256": "7e356f0abe33e883d7189502348af37022224ab40be8b48e5f648bb3b98055e0",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0143_postprocess_performance.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\utilities\\utility.py",
+      "sha256": "3db9603b20b729d3cf29c9efab6f8a322e0e391283d2e45f853d2f58ccce6ec2",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0144_utility.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\pyfrac\\utilities\\visualization.py",
+      "sha256": "686d669586554a1ada8f1f6ff27400b47acaaca5eb13e3640c20c5dcffe03849",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0145_visualization.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\regression_tests\\_FMM_Implementation_OLD.py",
+      "sha256": "3af05bfd33fece0a9555669e4e8189a10c1895b53461baaf737e40b021294804",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0146__FMM_Implementation_OLD.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\regression_tests\\TEST_continuous_front_reconstruction.py",
+      "sha256": "99f725e04459810853b90c103566ec1da7c15240d22cd28ac937dacd1522f092",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0147_TEST_continuous_front_reconstruction.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\regression_tests\\TEST_elastic_isotropic_P4_kernel.py",
+      "sha256": "eca540040c62ac5d27b5396aba5077bc35bf0e10d2980eb6df18fa5e706ee095",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0148_TEST_elastic_isotropic_P4_kernel.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\regression_tests\\TEST_FMM_Implementation.py",
+      "sha256": "00970f1206d2a7a4741d5ebc21ba480eb2c305c0b2fed5d28de8c8b7287d0c81",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0149_TEST_FMM_Implementation.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\regression_tests\\TEST_get_R0_normal_traction.py",
+      "sha256": "169a6582e18ff3da6e5879b5fe64fd065c3a0626fcb8d9e167cae3a9c6d60ab6",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0150_TEST_get_R0_normal_traction.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\regression_tests\\TEST_R4_kernel.py",
+      "sha256": "4fc1272c00c877345ea0fc3ff013a8e7db095fac1bc1ab55561cfd11d9cca44a",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0151_TEST_R4_kernel.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\regression_tests\\TEST_toepliz_class.py",
+      "sha256": "cccc088d4f2ba88674f63f49b4b27c65c4dad15cebacb6eb1433ba468fc4409a",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0152_TEST_toepliz_class.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\single_fracture\\vendor\\PyFrac-1d405d09cf41c59bb652df7f35ec2f5d276bc9c5\\setup.py",
+      "sha256": "ac5af3d50fcd3e052bf3a194720c51b2780f540d304c4735dd038b3c0174366d",
+      "role": "vendor",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0153_setup.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\research\\b106_pressure_front_20261009\\harness_v10\\runner.py",
+      "sha256": "c908a6f91bb5016e363aabc3eef55f265de91265d902f0eb03247be02cdb59db",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0154_runner.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\research\\b106_pressure_front_20261009\\harness_v10\\probe.py",
+      "sha256": "8bccc6a88e27b8ba6d5d3a87e9a8cf27281b82042e258790d1a3c03affd2b61d",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0155_probe.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\research\\b106_pressure_front_20261009\\harness_v10\\capture.py",
+      "sha256": "c605e528b6e0baf1492405d43af822176d31ef9e4c4de6ea6afdb611f0be6f7d",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0156_capture.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\research\\b106_pressure_front_20261009\\harness_v10\\phase_observer.py",
+      "sha256": "bc5e8575180f144fb4f887cac2ccedd33cc292288cfbe0951d2c277f1ce26630",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0157_phase_observer.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\accepted_guard.py",
+      "sha256": "5a0237cc8c64aea36c71fb7a1875543842a6f3a7d00c39d9b4ecb6f81b5529d4",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0158_accepted_guard.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\assembly_consistency.py",
+      "sha256": "cc225fdf6809a3b791a3f5691ac9c36a7cbf72cc34d2359affde12972de55de2",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0159_assembly_consistency.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\correct_fmm.py",
+      "sha256": "34c46b3a6cb11471ff82dd902a5c6750d7b41766525cbfa7827a04ff45620bbf",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0160_correct_fmm.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\evidence_spool.py",
+      "sha256": "52da7821c613f9b54e8cd228389a95321aad21a4de6ad9203d702e2b57f3f3e8",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0161_evidence_spool.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\numerical_guards.py",
+      "sha256": "3b28e44d326904c5104b5cac5ef76265a9153e38e47f5767fcc0657e7399ce3d",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0162_numerical_guards.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\pressure_supply.py",
+      "sha256": "9b823ccd738b66e0117cc5d33a3e9fced8f0a1d3dd3f6b15378e300073c26fed",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0163_pressure_supply.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\repairs.py",
+      "sha256": "54f1f464276d8531b6ff21b6dc1936f83999ef18150e74f21861d781d20e5c9e",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0164_repairs.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\retry_settings.py",
+      "sha256": "6e8f9b82193bb2b9ed266dc9846d38579b848ee111b87c7c44159232b096b89e",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0165_retry_settings.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\upstream_v11\\balanced_time_steps.py",
+      "sha256": "7edf65fda277ccb9192653b1378700ad8f5471c3b83d6b56beaae1208274a074",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0166_balanced_time_steps.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\upstream_v11\\base_repairs.py",
+      "sha256": "3020165acae7efd7beb1e0fc86a52b4a85ee6bf2ece32f8349b20ca2003bc290",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0167_base_repairs.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\upstream_v11\\contact_traction.py",
+      "sha256": "fb42af138bdf31b79d8659272901bd2d234ede99ab4eca8f2d4f547203ccadbf",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0168_contact_traction.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\upstream_v11\\front_adapter.py",
+      "sha256": "539492a582bc3989ca7677c68c82f6d6c60d6ca754aab00e35cce088aaaead23",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0169_front_adapter.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\upstream_v11\\implicit_front_adapter.py",
+      "sha256": "613a435a7485d07338d2959a7c268d90e4e8df2bb3980aa04d7845ae2cda6da0",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0170_implicit_front_adapter.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\upstream_v11\\incremental_edge_front.py",
+      "sha256": "e29b7e605581a51c494f5792fb432514db84d01761422dbca4e112495fe30dfc",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0171_incremental_edge_front.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\upstream_v11\\incremental_front_contract.py",
+      "sha256": "a636179d4cb1ed6b0dfa67eec560283c14591fbc569bc7f02c834e6f2c397076",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0172_incremental_front_contract.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\upstream_v11\\pressure_observer.py",
+      "sha256": "98ad6555ecd639998e59a111bf229ba9db540a34143b736ba0046311b4205a6f",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0173_pressure_observer.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\upstream_v11\\repairs.py",
+      "sha256": "bd2da2307e5a5dfebcaaa537c1e77ed9616e031c31490238b145cbed9dacbadd",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0174_repairs.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\upstream_v11\\stable_area.py",
+      "sha256": "4d1472a387bf01d69fe1cb542b1526bfd0bb832bf125ae3542c4e43b50038f9a",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0175_stable_area.py"
+    },
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\upstream_v11\\stable_area_implicit.py",
+      "sha256": "ed531c52a7eda3041f1e6c2724bf005c0fba97c55505d86a82986939dcd22407",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0176_stable_area_implicit.py"
+    },
+    {
+      "path": "G:\\thesis_code\\Fortran转Python_sr311\\research\\b106_scan_20261008\\u013_guard_repro\\observer.py",
+      "sha256": "37cf412fccf4e1073f15240eeeef5b52b888265543e58f726ba2bc5a8970b624",
+      "role": "harness_patch_observer",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\sources\\0177_observer.py"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\inputs\\heterogeneous_q030\\stress_field.npz",
+      "sha256": "02a18b9d966028a3a119c47feefd41b2f021d669a5c4101db5f95d152b3af38f",
+      "key": "field_file",
+      "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\input_field_file.npz"
+    }
+  ],
+  "patch_module": {
+    "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\repairs.py",
+    "sha256": "54f1f464276d8531b6ff21b6dc1936f83999ef18150e74f21861d781d20e5c9e"
+  },
+  "before_solver_import": true,
+  "production_statistics_eligible": false,
+  "config_source": {
+    "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\configs_heterogeneous_q030_t120\\z2019.json",
+    "sha256": "1811bfb9ab1473afc721ea78a279f10f0c441da3b04076204693ed96d4ebc4dd",
+    "snapshot": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\original_config.json"
+  },
+  "config_effective": {
+    "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\config.json",
+    "sha256": "1811bfb9ab1473afc721ea78a279f10f0c441da3b04076204693ed96d4ebc4dd"
+  },
+  "effective_run_case_source": {
+    "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2019_5ff6424b\\native_run_source.py",
+    "sha256": "d995f0c4ca96dd01ca1c64de01008d175b8062c425eaa7de9277bf90d816990f",
+    "change": "Byte-identical production run.py; original native implicit _run_case is imported and called without AST replacement"
+  },
+  "allowed_config_changes": [
+    "final_time_s",
+    "snapshot_times_s",
+    "relative geology paths resolved to same files"
+  ],
+  "source_counts": {
+    "production": 48,
+    "vendor": 106
+  }
+}

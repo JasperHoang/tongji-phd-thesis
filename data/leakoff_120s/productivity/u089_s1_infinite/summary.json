@@ -1,0 +1,197 @@
+{
+  "run": "u089_s1_infinite",
+  "case_id": "u089",
+  "scheme_index": 1,
+  "scheme_name": "70/140 phi=0.048",
+  "d_p_mm": 0.15,
+  "phi_inj": 0.048,
+  "config": {
+    "mode": "infinite",
+    "coupling": true,
+    "matrix_stress_dependence": true,
+    "fracture_stress_dependence": true,
+    "beyond_table": "nearest",
+    "fluid": {
+      "mu_mPa_s": 1.35,
+      "B_o": 1.28,
+      "c_o_per_MPa": 0.0015,
+      "rho_sc_kg_m3": 840.0,
+      "p_b_MPa": 11.0
+    },
+    "rock": {
+      "K_s_GPa": 40.0
+    },
+    "fracture": {
+      "C0_um2cm": 15.0,
+      "beta_p_per_MPa": 0.029,
+      "lab_conc_kg_m2": 10.0,
+      "rho_s_kg_m3": 2650.0,
+      "phi_m": 0.585,
+      "Cu0_um2cm": 0.001,
+      "beta_u_per_MPa": 0.1,
+      "n_d": 1.0,
+      "trace_frac": 0.1,
+      "partial": "linear",
+      "phi_f_pack": 0.415,
+      "C_inf_um2cm": 10000.0
+    },
+    "grid": {
+      "dy1_m": 0.05,
+      "ry": 1.3,
+      "rx": 1.3,
+      "rz": 1.3,
+      "margin_x_m": 4.0,
+      "margin_z_m": 4.0,
+      "ext_factor": 1.5,
+      "perf_half_m": 0.5
+    },
+    "schedule": {
+      "dp_MPa": 3.0,
+      "days": 30.0,
+      "report_days": [
+        1.0,
+        3.0,
+        7.0,
+        15.0,
+        30.0
+      ],
+      "dt0_s": 60.0,
+      "dt_growth": 1.1,
+      "dt_max_s": 86400.0,
+      "picard_tol": 0.002,
+      "picard_max": 10,
+      "max_cuts": 6
+    }
+  },
+  "inputs": {
+    "snapshot_sha256": "bbed4ec70bb7b7f935b47d024418f417dbe74e420a055d0808ff5e1a36c1c3b7",
+    "proppant_file": "G:\\博士论文撰写\\_模拟计算\\B106_分层滤失_120s_20261111\\practical_recovery_20261112\\downstream_registry_v14\\transport\\u089\\fields.npz",
+    "proppant_sha256": "f01f9407c3db6d0e88a5ae45929fe77fa7f860eb08d549ffcd48ead9d7cea67d",
+    "layer_table_sha256": "9aac39138ee6f9d4952616c28d3265658cb2984df42e9e2067dec4bfeb15ce54"
+  },
+  "code_sha256": {
+    "config.py": "26270137bf61955f2cf5a936b945de97f03fc0fe23ba761de17950132fa03e31",
+    "layer_props.py": "7a98922dab30f1a3c06689135f02cd7a1b1707b9603c7ea7e20752b368bd4ac1",
+    "case_input.py": "bc2803a36301ef6aa21fd100edbd3d80ccf7ab59f1978587102e177e69333691",
+    "conductivity.py": "bf7358366c8be219bbe70fe6bf2edf0d5334997a048987b28d88c4545ec275b5",
+    "model.py": "13776357308eeeb244dbdd697db8ee9178e544844d6d01deb6b3b261cd1604ae",
+    "system.py": "049c10995557532874a59e392707ce726e9ffc01ba9802a4ea5176e7a5c854d9",
+    "simulate.py": "244ea3f8062c2be7e918d1a96f6cf518bd65a738682e61fbecc4dfe33779544f",
+    "diagnostics.py": "4cf66ef41fa035bf3d990c47394f1d17ca72ffb3be5caa2a0f04b1c46d3befd8",
+    "run_productivity.py": "0b134a41a53a0d87a433a04aab89cd5debe477edc912b6172656a3d4493f01f0"
+  },
+  "model": {
+    "grid": {
+      "nx": 87,
+      "ny": 29,
+      "nz": 149,
+      "n_matrix": 375927,
+      "n_frac": 3264,
+      "core_cols_pl3d": [
+        34,
+        86
+      ],
+      "core_rows_pl3d": [
+        42,
+        160
+      ],
+      "L_h_m": 333.34626001084405,
+      "L_v_m": 105.4133431132972,
+      "eta_h_max_m2_s": 0.004763362871365622,
+      "eta_v_max_m2_s": 0.0004763362871365622,
+      "domain_m": {
+        "x": 794.0360463463829,
+        "y": 335.7302107243522,
+        "z": 276.97220306106004
+      },
+      "MD_range_m": [
+        1778.9948556454722,
+        2056.1023462246
+      ],
+      "ix0": -17,
+      "kz0": -27
+    },
+    "fracture_area_m2": 1632.0,
+    "fracture_area_connected_m2": 1632.0,
+    "n_islands": 1,
+    "frac_MD_range_m": [
+      1891.7860233061197,
+      1944.811911241365
+    ],
+    "perf": {
+      "cells": 3,
+      "MD_m": 1907.0434721931476,
+      "zone": [
+        1,
+        1,
+        1
+      ],
+      "p_i_MPa": 14.966501649712223,
+      "p_wf_MPa": 11.966501649712223
+    },
+    "sig0_MPa": {
+      "min": 7.265086441334845,
+      "p50": 10.884309561949006,
+      "max": 15.281513267884323
+    },
+    "frac_area_share_beyond_table": 0.0,
+    "conductivity": {
+      "w_lab_mm": 6.450572488308337,
+      "d_p_mm": 0.15,
+      "zone_cells": {
+        "无支撑": 709,
+        "部分单层": 2289,
+        "有效支撑": 266
+      },
+      "C_init_um2cm": {
+        "p10": 10000.0,
+        "p50": 10000.0,
+        "p90": 10000.0,
+        "max": 10000.0
+      }
+    }
+  },
+  "report": {
+    "1d": {
+      "Np_sc_m3": 12.808617427690837,
+      "Np_t": 10.759238639260303,
+      "q_sc_m3d": 8.15386313832555
+    },
+    "3d": {
+      "Np_sc_m3": 26.229772319934586,
+      "Np_t": 22.03300874874505,
+      "q_sc_m3d": 5.9968380332053135
+    },
+    "7d": {
+      "Np_sc_m3": 47.42678983352023,
+      "Np_t": 39.83850346015699,
+      "q_sc_m3d": 4.921349326344661
+    },
+    "15d": {
+      "Np_sc_m3": 83.22826040861972,
+      "Np_t": 69.91173874324056,
+      "q_sc_m3d": 4.223989833332757
+    },
+    "30d": {
+      "Np_sc_m3": 142.13878141482036,
+      "Np_t": 119.3965763884491,
+      "q_sc_m3d": 3.739043777351779
+    }
+  },
+  "checks": {
+    "inflow_vs_Qfm": 1.9995776099735313e-16,
+    "depletion_vs_Qfm": 1.5536718029494338e-13,
+    "contact_vs_area": 2.7864421010200007e-16,
+    "boundary_D_over_dp": 0.0007592244007604054,
+    "depletion_share_beyond_table": 6.47018665393112e-06,
+    "inflow_share_beyond_table": 0.0,
+    "mass_err": 3.4394479287518467e-10,
+    "fm_err": 1.5543591577531037e-13,
+    "max_lin_residual": 7.0864404830402754e-15,
+    "max_picard_iters": 3,
+    "n_steps": 99,
+    "n_cuts": 0
+  },
+  "runtime_s": 2832.700267200009,
+  "warnings": []
+}

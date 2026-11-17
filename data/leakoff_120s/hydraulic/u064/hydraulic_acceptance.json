@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "time_s": 120.0,
+  "accepted_states": 341,
+  "history_segments": [
+    {
+      "start_s": 0.3029063263417362,
+      "end_s": 60.0,
+      "max_dt_s": 0.5,
+      "pressure_model": "bounded_outflow_valve",
+      "wet_face_mobility_candidate": false
+    },
+    {
+      "start_s": 60.0,
+      "end_s": 120.0,
+      "max_dt_s": 0.5,
+      "pressure_model": "bounded_outflow_valve",
+      "wet_face_mobility_candidate": false
+    }
+  ],
+  "max_global_mass_relative_error": 1.766301997517597e-08,
+  "min_fluid_pressure_pa": 3682329.9249271546,
+  "min_pf_minus_pi_pa": -10947670.075072845,
+  "min_width_m": 0.0,
+  "min_leaking_pf_minus_pi_pa": 0.9999999981373549,
+  "max_local_assembly_residual_m3": 3.33055620126682e-07,
+  "max_local_L1_residual_over_injected_step_volume": 5.952715521381394e-05,
+  "local_L1_relative_acceptance_limit": 0.001,
+  "valve_conditions_checked": true,
+  "maximum_valve_pressure_violation_pa": 7.450580596923828e-09,
+  "wet_matrix_actual_assembly_states_checked": 0,
+  "wet_matrix_reconstruction_max_relative": 0.0,
+  "actual_leakoff_m3": 1.728743717267053,
+  "potential_leakoff_m3": 1.7320416774508414,
+  "limited_leakoff_fraction": 0.001904088236861723,
+  "all_steps_flux_symmetric_and_closed": true,
+  "all_steps_materials_audited_at_output": true,
+  "scope": "Numerical consistency checks; grid/time convergence and field calibration are separate."
+}

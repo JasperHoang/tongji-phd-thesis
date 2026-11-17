@@ -1,0 +1,17 @@
+﻿source_type,subset,test,n_cases,direction,effect,against,ties,sign_p_two_sided,wilcoxon_p_two_sided,supported,variant,role,holm_p
+derived,T1,dist|any|table|kc,36,closer,31,5,0,1.2913485988974571e-05,0.0,True,T1,primary,
+derived,T1,dist|first_any|table|kc,36,closer,29,7,0,0.00031255115754902363,0.0,True,T1,secondary,0.0018753069452941418
+derived,T1,dist|any|table|k1,36,closer,31,5,0,1.2913485988974571e-05,0.0,True,T1,descriptive,
+derived,T1,dist|first_any|table|k1,36,closer,29,7,0,0.00031255115754902363,0.0,True,T1,descriptive,
+derived,T2,dist|any|table|kc,30,closer,26,4,0,5.9476122260093696e-05,3e-06,True,T2,secondary,0.0004163328558206559
+derived,T2,dist|first_any|table|kc,30,closer,24,6,0,0.0014309063553810122,3e-06,True,T2,secondary,0.005723625421524049
+derived,T2,dist|any|table|k1,30,closer,26,4,0,5.9476122260093696e-05,3e-06,True,T2,descriptive,
+derived,T2,dist|first_any|table|k1,30,closer,24,6,0,0.0014309063553810122,3e-06,True,T2,descriptive,
+derived,T3,dist|any|table|kc,28,closer,23,5,0,0.0009122341871261597,7.2e-05,True,T3,secondary,0.004561170935630798
+derived,T3,dist|first_any|table|kc,28,closer,19,9,0,0.08715855330228806,0.003439,False,T3,secondary,0.1743171066045761
+derived,T3,dist|any|table|k1,28,closer,23,5,0,0.0009122341871261597,7.2e-05,True,T3,descriptive,
+derived,T3,dist|first_any|table|k1,28,closer,19,9,0,0.08715855330228806,0.003439,False,T3,descriptive,
+derived,T4,dist|any|table|kc,23,closer,19,4,0,0.002599477767944336,0.000639,True,T4,secondary,0.007798433303833008
+derived,T4,dist|first_any|table|kc,23,closer,16,7,0,0.0931396484375,0.004851,False,T4,secondary,0.1743171066045761
+derived,T4,dist|any|table|k1,23,closer,19,4,0,0.002599477767944336,0.000639,True,T4,descriptive,
+derived,T4,dist|first_any|table|k1,23,closer,16,7,0,0.0931396484375,0.004851,False,T4,descriptive,

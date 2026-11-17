@@ -1,0 +1,55 @@
+{
+  "scope": "new_shared_edge_continuation_segment_only",
+  "checkpoint_time_s": 90.0,
+  "shared_edge_call_count": 8,
+  "recovered_candidate_count": 8,
+  "accepted_recovery_steps": 8,
+  "accepted_recovery_time_s": 4.0,
+  "accepted_tail_time_s": 29.999999999999975,
+  "recovery_fraction_of_accepted_tail_time": 0.13333333333333344,
+  "accepted_state_keys": [
+    [
+      90.5,
+      "2154a7e014e6f7c8b61fb60b48f509ab7d613897b20d3967b44f724f98fb5b8c",
+      "78298e95d4f6ec4f5988dbe4327b45b510922fe154b4649d93f831474282e70f"
+    ],
+    [
+      91.0,
+      "b926d8361a4ae53ad2b1f3f7ee4ac5a411de9745aa3cfd64b6385f6f8c72d949",
+      "740f739326de84b87dc430b5e88567512b3c3d855b07b8be71c6ed303d01303e"
+    ],
+    [
+      91.5,
+      "7438defe14488a276d9591111d506a40f85b2e4c9e35717802168c1fc9009ddc",
+      "d65dd88db84d124dbd9dbd10e87ea20c457ae71290431aa5532f85cd328e92bc"
+    ],
+    [
+      92.0,
+      "7c774673a53369180075e889eae9dccf0ab75e085d05d4ca2d93b96a5b4c847c",
+      "808331ce4c374ba6c5b0fb767ceb1ee3f5b4807d4e54779695764baa935cbe49"
+    ],
+    [
+      92.5,
+      "e997986342469f02d7b396a1251abc41aee63b28469527cb7a10efea4e062eac",
+      "e3d1c14a309ac544be2d6cf9fac88f342aa129e11dafe4398d13a5657ccf3ab3"
+    ],
+    [
+      93.0,
+      "bec48ab81f606189a952f3729a77a2ec645d6dc915ec5296bf8ebd80798ce2c5",
+      "9c861e71d37fd3bb1c8cac98ee5bb0a015750c9e91bffd91f01e982a1b4ce547"
+    ],
+    [
+      93.5,
+      "72837998e32e2e2bd945ebb535e96453d81f35ae96e3daade7ba6067723b5e6e",
+      "1dab8a5652971c2de79ff87eed5751e934aabf2a768a82acd34e42e947c8153c"
+    ],
+    [
+      94.0,
+      "d5597928c56ec91e913334f1e4c2577389b2f1e5114be849a446dd6525eac2cb",
+      "518b901e7bdac2f101cc2becc175c7ced2e64436fbb866058c373f40b753cbea"
+    ]
+  ],
+  "calls_are_not_accepted_steps": true,
+  "original_status5_summary_remains_separate": true,
+  "approximation": "Original status3 and its exact shared-edge reason remain recorded; same-footprint EHL re-solved at the real dt. Not native front convergence."
+}

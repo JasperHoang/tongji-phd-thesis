@@ -1,0 +1,54 @@
+{
+  "n": 30,
+  "n_production": 60,
+  "fixed_main_coefficients_spearman": 0.7543937708565073,
+  "pressure_terminal_flag_count": 4,
+  "pressure_history_flag_count": 30,
+  "pl3d_mass_error_max": 1.0818533808912482e-13,
+  "all_lambda_vs_control": [
+    {
+      "lambda": -1.0,
+      "n_dual": 0,
+      "median_M": 0.9209299685499859,
+      "median_Ap": 330.25,
+      "median_Np": 28.991960581469982
+    },
+    {
+      "lambda": -0.5,
+      "n_dual": 1,
+      "median_M": 0.8353980580056821,
+      "median_Ap": 337.0,
+      "median_Np": 28.002012576355522
+    },
+    {
+      "lambda": 0.0,
+      "n_dual": 5,
+      "median_M": 0.6496290214256399,
+      "median_Ap": 377.5,
+      "median_Np": 25.196556657260253
+    },
+    {
+      "lambda": 0.5,
+      "n_dual": 1,
+      "median_M": 0.4193590778658574,
+      "median_Ap": 349.5,
+      "median_Np": 22.704018039917173
+    },
+    {
+      "lambda": 1.0,
+      "n_dual": 0,
+      "median_M": 0.2276140921318393,
+      "median_Ap": 315.5,
+      "median_Np": 19.36752170615156
+    }
+  ],
+  "nonbaseline_n": 24,
+  "nonbaseline_fixed_spearman": 0.6956521739130433,
+  "nonbaseline_support_potential_spearman": 0.8843478260869565,
+  "nonbaseline_nonbottom_n": 20,
+  "nonbaseline_nonbottom_potential_spearman": 0.7999999999999999,
+  "nonbaseline_nonbottom_fixed_spearman": 0.47368421052631576,
+  "baseline_reused_production_count": 10,
+  "terminal_clean_n": 26,
+  "terminal_clean_fixed_spearman": 0.7948717948717947
+}

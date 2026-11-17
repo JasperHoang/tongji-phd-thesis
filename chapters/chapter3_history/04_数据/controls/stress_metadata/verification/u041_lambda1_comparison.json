@@ -1,0 +1,110 @@
+{
+  "case_id": "u041",
+  "old_snapshot": "G:\\thesis_code\\Fortran转Python_sr311\\research\\b106_merged_results_20261009\\delivery\\Chang7_B106_124_Rainbow_Updated_20261009\\cases\\u041\\raw\\state_00090.000s.npz",
+  "new_snapshot": "G:\\thesis_code\\Fortran转Python_sr311\\research\\b106_dual_sweetspot_20261104\\outputs\\contrast\\pl3d\\u041_lambda+1.0\\state_00090.000s.npz",
+  "old_sha256": "754193a6ce9ac4de7aca9f7e8469ae0d2422f9250e20f81b1da631165b7ee59d",
+  "new_sha256": "c00c0ea79b6bb788d9ca5af4de69a0ea720f839835110452224a092e504537ed",
+  "arrays": {
+    "x_m": {
+      "old_shape": [
+        19481
+      ],
+      "new_shape": [
+        19481
+      ],
+      "equal_shape": true,
+      "exact": true,
+      "max_abs": 0.0,
+      "relative_L2": 0.0
+    },
+    "depth_m": {
+      "old_shape": [
+        19481
+      ],
+      "new_shape": [
+        19481
+      ],
+      "equal_shape": true,
+      "exact": true,
+      "max_abs": 0.0,
+      "relative_L2": 0.0
+    },
+    "stress_pa": {
+      "old_shape": [
+        19481
+      ],
+      "new_shape": [
+        19481
+      ],
+      "equal_shape": true,
+      "exact": true,
+      "max_abs": 0.0,
+      "relative_L2": 0.0
+    },
+    "active": {
+      "old_shape": [
+        19481
+      ],
+      "new_shape": [
+        19481
+      ],
+      "equal_shape": true,
+      "exact": true,
+      "max_abs": 0.0,
+      "relative_L2": 0.0
+    },
+    "aperture_m": {
+      "old_shape": [
+        19481
+      ],
+      "new_shape": [
+        19481
+      ],
+      "equal_shape": true,
+      "exact": true,
+      "max_abs": 0.0,
+      "relative_L2": 0.0
+    },
+    "front_segments_m": {
+      "old_shape": [
+        300,
+        4
+      ],
+      "new_shape": [
+        300,
+        4
+      ],
+      "equal_shape": true,
+      "exact": true,
+      "max_abs": 0.0,
+      "relative_L2": 0.0
+    }
+  },
+  "geometric_metrics": {
+    "historical": {
+      "L_m": 77.88488893056373,
+      "H_m": 35.726653942289914,
+      "A_m2": 1459.143187319001,
+      "V_m3": 1.7996654810136024,
+      "wmax_mm": 2.697830438686496
+    },
+    "current_fixed_variant": {
+      "L_m": 77.88488893056373,
+      "H_m": 35.726653942289914,
+      "A_m2": 1459.143187319001,
+      "V_m3": 1.7996654810136024,
+      "wmax_mm": 2.697830438686496
+    },
+    "relative_difference": {
+      "L_m": 0.0,
+      "H_m": 0.0,
+      "A_m2": 0.0,
+      "V_m3": 0.0,
+      "wmax_mm": 0.0
+    }
+  },
+  "geometrically_reproduced": true,
+  "interpretation": "Same grid and fields within relative L2 1e-6.",
+  "historical_front_scheme": "explicit",
+  "current_front_scheme": "explicit_native"
+}

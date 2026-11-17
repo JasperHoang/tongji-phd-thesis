@@ -1,0 +1,24 @@
+{
+  "schema_version": 2,
+  "hook": "pyfrac.controller.attempt_time_step",
+  "retry_status": 3,
+  "aperture_tolerance_m": 1e-10,
+  "counts": {
+    "attempt_calls": 308,
+    "upstream_non_success_returns": 6,
+    "successful_candidates": 302,
+    "accepted_candidates": 302,
+    "rejected_candidates": 0,
+    "isolated_attempt_inputs": 308
+  },
+  "failed_check_counts": {},
+  "rejections": [],
+  "attempt_input_isolation": {
+    "method": "copy.deepcopy(previous_fracture) before each stock attempt",
+    "accepted_fracture_mutation_isolated": true,
+    "other_solver_arguments_copied": false,
+    "successful_result_tuple_and_candidate_identity_preserved": true,
+    "scope": "Protects the accepted fracture object and its nested data. Shared elasticity/material/simulation/performance arguments retain stock mutation semantics; no PDE convergence or footprint monotonicity is guaranteed."
+  },
+  "scope": "Fixed-grid candidate audit/rejection with an isolated fracture input per attempt. No candidate arrays or geometry repaired. Original stock retry policy retained; initial retries reduce dt, later retries may increase dt. Completion is not guaranteed."
+}
