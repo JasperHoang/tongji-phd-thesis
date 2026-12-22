@@ -1,56 +1,39 @@
-# B106：第二、三章研究资料包
+# 黄雷的博士论文
 
-**二维分层压裂的数值稳定性、双甜点预测、导流折减机理与分岩性滤失分析。** 2026-11-18公开整理版。当前研究材料、真实计算结果与待完成验证分别标明；本仓库不是已通过现场验证的选址工具。
+**层间应力非连续控制下水力裂缝扩展与储层衰竭应力演化**  
+以鄂尔多斯盆地长7段为例
 
-本包把第二章“什么结果可以使用”与第三章“如何由工程响应预测地质—工程匹配”衔接起来。主稿底本为2026-11-09 v15；2026-11-17补充模块加入134个位置、120 s分层滤失全链结果。本次整理没有重跑水力、支撑剂或瞬态产能模拟。
+同济大学 · 海洋与地球科学学院 · 地球物理学　|　私有研究档案　|　2026 年 12 月 22 日整理
 
-## 从这里开始
+[下载整稿 Word v16](https://github.com/JasperHoang/tongji-phd-thesis/releases/download/thesis-2026-12-22/thesis-v16.docx)　·　[阅读整稿 PDF，276 页](thesis/thesis-v16.pdf)　·　[第二章独立稿 v19](thesis/ch02/chapter-2-v19.docx)　·　[本次版本及附件](https://github.com/JasperHoang/tongji-phd-thesis/releases/tag/thesis-2026-12-22)
 
-|阅读目的|入口|
-|---|---|
-|先看两章要解决什么问题、证据到哪里|[研究问题与两章关系](docs/00_research_map.md)|
-|第二章具体遇到什么数值问题、怎样处理、尚缺什么|[数值求解问题总表](docs/01_numerical_problems.md)|
-|第三章双甜点怎样一步一步预测|[预测流程与样本规则](docs/02_prediction_workflow.md)|
-|面积、导流、地质供液为什么共同决定产能|[量化机理模型](docs/03_mechanism_model.md)|
-|新分岩性滤失结果怎样分析|[已得到的结果与下一步分析](docs/04_leakoff_analysis.md)|
-|下一步科研与论文修改按什么顺序做|[未解决问题与执行次序](docs/05_next_steps.md)|
-|第二章完整正文、19组公式、源码及诊断证据|[第二章v15资料包](chapters/chapter2_evidence/README.md)|
-|第三章当前正文及历史完整研究包|[当前v15 PDF](chapters/current_chapter3_v15.pdf) · [历史正文、附录、数据与代码](chapters/chapter3_history/README_从这里开始.md)|
-|新修订正文和134位置图鉴|[第二章补充稿](atlas/第二章_稳定求解补充稿.md) · [第三章更新稿](atlas/第三章_分层滤失更新稿与图注.md) · [图鉴入口](atlas/index.html)|
-|核查原修改方案和落实情况|[原方案](source_materials/B106%20第二、三章修改方案与科研工作安排.docx) · [逐项落实](atlas/修改方案落实清单.md)|
+> **整篇通读用 v16，修改第二章用 v19。** 完整稿 v16 于 11 月 22 日导出。第二章后来单独修订，尚未合回整稿。第三章 12 月补充的算法和图版单列保存。本文为研究工作稿，留待审阅。
 
-## 当前结果
+## 七章正文
 
-|项目|实际状态|
-|---|---|
-|原第二章诊断|51个位置共享一个分层非均质场；保留事件、试步、起始状态、位置四级统计|
-|新B106全链|134个水力位置、134个运移结果、134×2项30 d产能完成|
-|新施工条件|Q=0.025 m³/s，绝对目标时刻120 s；含初始种子输入2.999646 m³|
-|数值恢复|132例使用恢复；u094/u100/u101含计算域边界暂缓|
-|历史P_C复算|106例ρ=0.929、前10命中8、均产差距0.66%|
-|新P_C前瞻检验|106例ρ=0.858、前10命中2、均产差距6.23%；134例ρ=0.913|
-|液体效率与落层|106例液体效率中位数58.10%；有效支撑区Ⅰ、Ⅱ类面积份额中位数12.14%|
+表中页码为整稿正文的印刷页码。分章 PDF 保留原页眉和页码。第二、三章的题名取自正文章标题，原稿对应页眉还沿用旧题名。
 
-新批次的P_C仍能解释总体排序，但前10优选没有优于面积判据。历史90 s与新120 s同时改变排量、时长及数值处理，不能把全部差值解释为纯滤失效应。
+| 章 | 研究内容与分章 PDF | 正文页 | 可编辑稿和配套资料 |
+|---|---|---:|---|
+| 一 | [绪论](thesis/pdf/ch01.pdf) | 1–14 | [独立稿 v10](thesis/ch01/introduction-v10.docx) · [技术路线图](thesis/ch01/roadmap.png) |
+| 二 | [二维层状非均质储层 PL3D 数值失效机理与稳定性研究](thesis/pdf/ch02.pdf) | 15–48 | [独立稿 v19](thesis/ch02/chapter-2-v19.docx) · [流程图](thesis/ch02/figures) · [算例核查](thesis/ch02/checks) |
+| 三 | [分层储层工程甜点与地质甜点的有效匹配机制研究](thesis/pdf/ch03.pdf) | 49–108 | [第二、三章 v16](thesis/ch02-03/chapters-2-3-v16.docx) · [产能代码](thesis/ch03/productivity) · [双甜点图版](thesis/ch03/quadrants) |
+| 四 | [受限井场下多簇压裂裂缝弯曲扩展行为与合成微地震响应研究](thesis/pdf/ch04.pdf) | 109–129 | [独立稿 v2](thesis/ch04/chapter-4-v2.docx) · [合成微地震算法](thesis/ch04/microseismic) · [XSite 理论译读](thesis/ch04/xsite-theory.docx) |
+| 五 | [非平面多簇裂缝曲面重构与形成机理研究](thesis/pdf/ch05.pdf) | 130–163 | [独立稿](thesis/ch05/chapter-5.docx) · [点云与曲面](thesis/ch05/fracrecon3d) · [结构方程模型](thesis/ch05/sem) |
+| 六 | [多簇裂缝储层开采诱导应力重分布与导流能力演化](thesis/pdf/ch06.pdf) | 164–212 | [第 6.3 节释义修订稿](thesis/ch06/chapter-6-section-6.3.docx) · [模拟程序](thesis/ch06/batch/runtime) · [应力路径报告](thesis/ch06/stress-paths/analysis-report.md) |
+| 七 | [结论与展望](thesis/pdf/ch07.pdf) | 213–215 | 可编辑正文保存在整稿 Word 中 |
 
-## 下载、阅读与复核
+[封面、摘要与目录](thesis/pdf/front-matter.pdf)　·　[参考文献](thesis/pdf/references.pdf)　·　[附录 A–D、符号与公式](thesis/pdf/appendices.pdf)　·　[致谢、简历及声明](thesis/pdf/end-matter.pdf)
 
-整个仓库可通过GitHub的 **Code → Download ZIP** 下载；发布页另提供固定版本压缩包及SHA256。解压后打开根目录`index.html`或`atlas/index.html`，不需要本地服务器。图鉴含9幅新汇总图及134个位置的水力、支撑剂/初始导流、产能三个图组，每组提供PNG/PDF/SVG。
+## 从结果追到计算
 
-```bash
-python -m pip install -r requirements-analysis.txt
-python scripts/analyze_bundle.py
-python scripts/check_bundle.py
-```
+- **数值稳定性与选层**　先看[第二章数值问题](docs/01_numerical_problems.md)和[第三章预测流程](docs/02_prediction_workflow.md)，再查看 [v16 图表数据](v16-results/chapters)和[对照计算](v16-results/simulations)。[网格建模](thesis/ch03/productivity/code/productivity/model.py)与[产能求解入口](thesis/ch03/productivity/code/productivity/run_productivity.py)均在[九个源码文件的下载包](thesis/ch03/productivity.zip)中。
+- **双甜点评价**　[12 月 21 日四象限图版](thesis/ch03/quadrants/四象限图版与算例.pdf)使用 90 s 零滤失基准组中的 106 个位置。[离线讲解包](thesis/ch03/quadrants.zip)附图件、数据和讲稿。[期刊衍生研究](thesis/ch03/related-study)采用 120 s 分层滤失等计算资料，两组统计口径应分开。
+- **弯曲扩展与曲面重构**　由[合成微地震脚本](thesis/ch04/microseismic/ms_simulator_cn_checked.py)进入第四章。第五章可查 [24 组点云](thesis/ch05/fracrecon3d/data/xsite)、[STL 和 VTK 曲面](thesis/ch05/fracrecon3d/data/recon_outputs)与 [SEM 路径表](thesis/ch05/sem/full_output_2547538888/Table_SEM_paths.csv)。SEM 在本文指结构方程模型。
+- **衰竭与导流能力**　查看[24 组计算输入](thesis/ch06/batch/inputs)、[逐簇时程](thesis/ch06/stress-paths/case_cluster_history.csv)和[离线研究网页](thesis/ch06/stress-paths/research_results.html)。[应力路径与三维数据包](https://github.com/JasperHoang/tongji-phd-thesis/releases/download/thesis-2026-12-22/ch06-stress-paths.zip)含 24 组原生裂缝面结果、12 组对照与 24 份 VTP 文件。
 
-第一条分析命令从包内冻结的初始导流场和分层供液数组重新计算P_C，并核对事前冻结值、30 d累产、排序、前10及代理偏差；不调用水力或瞬态产能求解。第二条检查文件清单、压缩日志、图鉴相对链接与关键数据数量。默认新输出位于`verification/recomputed/`，原结果不覆盖。历史匹配复核入口另见[运行说明](chapters/chapter3_history/05_代码/运行说明.md)。
+## 版本与使用说明
 
-## 包含范围与版本关系
+[逐项版本说明](thesis/README.md) · [文件与 SHA-256 清单](thesis/manifest.csv) · [原第二、三章资料导航](B106-README.md) · [原资料权利与来源](RIGHTS_AND_SOURCES.md)
 
-`chapters/`保存完整章节和已有专题资料包；`atlas/`保存新增正文、汇总图、逐位置图与论文统计；`data/leakoff_120s/`保存134个采用水力目录的根层输出、运移场及时间快照、268组产能场与曲线、事前预测冻结和输入；`code/`保存实际下游实现及采用水力实现来源；`evidence/`保存问题诊断说明；`provenance/`记录来源别名、原始及发布SHA。
-
-大于1 MiB的逐事件JSONL以`.jsonl.gz`无损保存，可用Python的`gzip.open`读取。复制件保持源字节；仅公开导航和新分析代码采用相对路径，变换另行登记。历史代码快照仍可能保留原机器路径，不能把其“已收入”理解为全部旧求解入口已经迁移可运行。新入口的实际核查见[发布核查](verification/report.json)。
-
-当前第三章PDF为完整v15的第52—105物理页节选，保持原图表与引文编号；可编辑独立Word和37条书目来自原第三章历史包。最新补充稿独立存放，尚未将全部补充回并为送审Word。第二章原稿“新增负开度”的已知事件误称须按[校对依据](chapters/chapter2_evidence/01_问题与解决程度.md)理解为新增负流体压力。
-
-历史失败重试的全量中间状态、大型Petrel工程、Python环境和第三方论文全文不在本包内；失败分类与主要诊断证据保留。未做的跨层网格加密、无扰动对照、滤失敏感性及现场标定继续作为待研究项。原文献出处和开源代码许可保留，见[来源与使用说明](RIGHTS_AND_SOURCES.md)。
+继续使用原 B106 仓库的历史。原第二、三章目录、图鉴和模拟结果保持原路径。独立稿、研究图版与计算文件对应各自阶段，引用时按版本核对。完整 Word 和两份大附件放在私有版本发布页，使用有权限的账号下载。请勿公开分发含个人信息或受限资料的原件。
