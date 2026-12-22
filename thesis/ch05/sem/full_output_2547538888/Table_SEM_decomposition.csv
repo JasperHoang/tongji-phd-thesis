@@ -1,0 +1,20 @@
+﻿chain,effect,type
+Chain I: Δσh→w direct,1.7860691216468756,direct
+Chain I: Δσh→dz→w,-1.2392635234292897,indirect
+Chain I: Δσh→w total,0.5468055982175859,total
+Chain I: Δσh→V direct,1.1604815935672699,direct
+Chain I: Δσh→dz→V,-1.4203229418395136,indirect
+Chain I: Δσh→w→V,0.612349430629545,indirect
+Chain I: Δσh→dz→w→V (3-step),-0.4248784684616055,3-step
+Chain I: Δσh→V total,-0.07237038610430413,total
+Chain II: wsda²→dz,0.17384449947631037,direct-quadratic
+Chain II: wsda²→w direct,-0.0017109932666470782,direct-quadratic
+Chain II: wsda²→dz→w,0.23493504966751083,indirect-quadratic
+Chain II: wsda²→w total,0.23322405640086374,total-quadratic
+Chain II: wsda²→V net,0.3492199298978776,total-quadratic
+Chain III: wsda→D,0.15975450047676726,direct
+Chain III: dsh→D direct,0.40023099519454086,direct
+Chain III: dz→D,0.2228338475630291,direct
+Chain III: Δσh→D total,0.19588884148667413,total
+Chain III: wsda→C,-0.45719381001957904,direct
+Chain III: wsda²→C,0.5715482008113708,direct-quadratic
