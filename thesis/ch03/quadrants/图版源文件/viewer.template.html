@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>双甜点四象限评价图版</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#122f45;font:16px/1.55 "Microsoft YaHei",sans-serif;background:#f1f4f6}
+main{height:100vh;height:100dvh;display:flex;flex-direction:column}
+#stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;container-type:size}
+#paper{width:min(100cqw,177.77777cqh);height:auto;aspect-ratio:16/9;position:relative;background:white;touch-action:manipulation}
+#figure{display:block;width:100%;height:100%;user-select:none}
+nav{display:flex;align-items:center;justify-content:center;gap:9px;padding:9px 12px;flex-wrap:wrap;background:#fff;border-top:1px solid #dce3e8}
+button,select{font:inherit;background:transparent;color:#173951;border:1px solid transparent;border-radius:5px;padding:7px 12px;cursor:pointer;font-size:15px;line-height:1.35}
+select{border-color:#cbd7e0;max-width:170px}
+button[aria-pressed=true]{background:#13384c;color:white}
+button:hover:not([aria-pressed=true]),select:hover{background:#edf2f7}
+button:focus-visible,select:focus-visible{outline:3px solid #1a7199;outline-offset:2px}
+#read{position:absolute;left:2.8%;top:9.9%;width:94%;height:5.4%;display:flex;align-items:center;padding:0 .82cqw;gap:2.25cqw;color:#17364c;background:#fff;pointer-events:none;font-variant-numeric:tabular-nums;font-size:1.34cqw;white-space:nowrap}
+#read[hidden]{display:none}
+#ring{position:absolute;transform:translate(-50%,-50%);height:2.3%;min-height:18px;aspect-ratio:1;border:2px solid #132f47;border-radius:100%;box-shadow:0 0 0 2px white;pointer-events:none}
+#read strong{font-size:1.08em;color:#00624d}
+#read div{display:flex;gap:.63cqw}
+#read div span:last-child{font-weight:600}
+dialog{border:none;width:min(720px,91vw);border-radius:8px;max-height:90dvh;color:#163449;padding:0 30px 24px}
+dialog::backdrop{background:#0d283f88}
+dialog header{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;padding:17px 0;border-bottom:1px solid #e1ebee}
+dialog p{line-height:1.9;margin:.62em 0}
+dialog h3{font-size:1.15em;color:#006d58;margin:1em 0 .45em}
+dialog h4{margin:1em 0 0}
+dialog h2{margin:0;font-size:20px}
+#guide{font-size:13px;color:#4c6374;margin:0 14px}
+#navEnd{display:flex;gap:4px}
+:fullscreen{background:#fff}
+@media (max-width:1100px){#guide{display:none}}
+@media (max-width:780px){nav{gap:3px;padding:5px}button,select{font-size:13px;padding:7px 6px}#navEnd{gap:0}dialog{padding:0 17px 17px}}
+@media (max-width:700px) and (orientation:portrait){#stage{align-items:flex-start;background:#fff}#read{top:109%;height:auto;display:grid;gap:10px;white-space:normal;width:90%;left:5%;font-size:16px;border-top:1px solid #dce3e8;padding-top:12px}#read[hidden]{display:none}#read div{justify-content:space-between}main{justify-content:space-between}#guide{display:block;width:100%;text-align:center}#paper{margin-top:10px}#navEnd button{padding:11px 7px}}
+@media print{nav,#read,#ring,dialog{display:none!important} body,main{background:#fff}#paper{width:100%}#stage{display:block}}
+</style>
+</head>
+<body>
+<main id="app">
+<div id="stage">
+<div id="paper">
+<img id="figure" draggable="false" alt="双甜点四象限判据">
+<div id="ring" hidden></div><aside id="read" aria-live="polite" hidden></aside>
+</div></div>
+<nav aria-label="讲解模式">
+<button type="button" class="view" aria-pressed="true">四象限判据</button>
+<button type="button" class="view" aria-pressed="false">106 个位置</button>
+<button type="button" class="view" aria-pressed="false">界限放大</button>
+<span id="guide">点选象限查看代表位置，左右键切换视图</span>
+<select id="pick" aria-label="选择注入位置"><option value="">选择注入位置</option></select>
+<div id="navEnd"><button type="button" id="talk">讲解稿</button><button type="button" id="full">全屏</button></div>
+</nav>
+<dialog id="script"><header><h2>双甜点四象限评价讲解稿</h2><button id="dismiss" autofocus>关闭</button></header>@@PROSE@@</dialog>
+</main>
+<script>
+'use strict';
+const diagrams=@@PAGES@@;
+const rows=@@ROWS@@;
+const loc=@@POS@@;
+const by=id=>document.getElementById(id);
+const fig=by('figure'),read=by('read'),pick=by('pick'),ring=by('ring'),paper=by('paper');
+const tabs=[...document.querySelectorAll('.view')];
+const desc=[
+'长7段单井 90 s 零滤失模拟。以 340.5 平方米和约 0.1401 立方米每平方米为界，同时达标 3 处，仅供液达标 7 处，仅支撑面积达标 33 处，两者都未达标 63 处。',
+'106 个注入位置的双甜点分区。圆点代表在Ⅰ、Ⅱ类层注入，三角代表其他层位。u071、u072 和 u073 均在Ⅳ类层注入，同时达标。',
+'界限附近五个位置的局部放大图。u071 位于面积界限上。u074 和 u075 仅工程项达标。'
+];
+let view=0;
+for (const k of Object.keys(rows))pick.add(new Option(k,k));
+function clearInfo(){ring.hidden=true;read.hidden=true;pick.value=''}
+function activate(v){
+  view=v;clearInfo();
+  fig.src=diagrams[view];fig.alt=desc[view];
+  tabs.forEach((el,i)=>el.setAttribute('aria-pressed',String(view===i)));
+  by('guide').textContent=view===0?'点选象限查看代表位置，左右键切换视图':'点选数据点查看数值，左右键切换视图';
+}
+function inspect(id){
+  if(!rows[id]){clearInfo();return}
+  if(!loc[view][id])activate(1);
+  const [x,y]=loc[view][id], v=rows[id];
+  ring.style.left=x+'%';ring.style.top=y+'%';ring.hidden=false;
+  const title=document.createElement('strong');title.textContent=id+'　'+v.q;
+  read.replaceChildren(title);
+  title.style.color=({'双甜点':'#006d58','仅工程甜点':'#9e4c12','仅接触地质甜点':'#125995','两项均未达标':'#43566a'})[v.q];
+  for(const [label,value] of [['注入层',v.layer],['有效支撑面积',v.a.toFixed(1)+' m²'+(v.a>=340.5?'（达标）':'（未达标）')],['平均供液能力',v.g.toFixed(5)+' m³/m²'+(v.g>=0.1400734005360448?'（达标）':'（未达标）')]]){
+    const el=document.createElement('div');
+    for(const s of [label,value]){const span=document.createElement('span');span.textContent=s;el.append(span)}
+    read.append(el)
+  }
+  pick.value=id;read.hidden=false;
+  ring.style.height=view===2?'4.4%':'2.3%'
+}
+function at(e){
+  const b=paper.getBoundingClientRect(),x=(e.clientX-b.left)/b.width,y=(e.clientY-b.top)/b.height;
+  if(view===0){
+    if(x*1920<176||x*1920>1244||y*1080<211||y*1080>866)return '';
+    return (y*1080<538.5)?(x*1920<710?'u020':'u071'):(x*1920<710?'u042':'u074')
+  }
+  let d=Math.max(14,b.width*0.011),k='';
+  for(const [id,[px,py]] of Object.entries(loc[view])){
+    const dd=Math.hypot((px/100-x)*b.width,(py/100-y)*b.height);
+    if(dd<d){d=dd;k=id}
+  }
+  return k
+}
+paper.addEventListener('pointermove',ev=>paper.style.cursor=at(ev)?'pointer':'');
+paper.addEventListener('click',ev=>{const id=at(ev);inspect(id===pick.value?'':id)});
+pick.addEventListener('change',()=>{inspect(pick.value);pick.blur()});
+tabs.forEach((b,i)=>b.onclick=()=>activate(i));
+by('dismiss').onclick=()=>by('script').close();
+by('talk').onclick=()=>by('script').showModal();
+by('full').onclick=async()=>{
+  try{if(document.fullscreenElement)await document.exitFullscreen();else await by('app').requestFullscreen()}
+  catch{by('full').textContent='请按 F11'}
+};
+document.addEventListener('fullscreenchange',()=>{by('full').textContent=document.fullscreenElement?'退出全屏':'全屏'});
+window.addEventListener('resize',()=>{if(pick.value)requestAnimationFrame(()=>inspect(pick.value))});
+document.addEventListener('keydown',ev=>{
+  if(by('script').open||ev.target===pick||ev.ctrlKey||ev.metaKey||ev.altKey)return;
+  const k=ev.key;
+  if(k==='Escape'){clearInfo();return}
+  if(k==='ArrowRight'||k==='PageDown'){activate(Math.min(2,view+1));ev.preventDefault()}
+  if(k==='ArrowLeft'||k==='PageUp'){activate(Math.max(0,view-1));ev.preventDefault()}
+  if(['1','2','3'].includes(k))activate(Number(k)-1)
+});
+activate(0);
+</script>
+</body></html>
