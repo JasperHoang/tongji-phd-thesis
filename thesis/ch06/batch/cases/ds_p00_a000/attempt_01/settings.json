@@ -1,0 +1,316 @@
+{
+  "version": "V6",
+  "model_revision": "v5_fracture_restore_20260909",
+  "synthetic": false,
+  "config": {
+    "_comment": "V6 sensitivity input: prescribed horizontal stress contrast and supplied fracture geometry.",
+    "_convention": "Tension positive. sigma_h/H/V are POSITIVE magnitudes [MPa]; tensor component is negative.",
+    "_z_axis": "Positive Z points UP. Top of model at z=0 corresponds to ~2070 m true depth; bottom z=-60 corresponds to ~2130 m true depth.",
+    "_stress_orientation": {
+      "_critical": "sigma_h_min along X, sigma_H_max along Y, sigma_V along -Z",
+      "_why": "Fixed axes in all cases: X=Shmin, Y=SHmax. Supplied geometry already encodes the angle; no additional rotation.",
+      "_consequence_for_BC": "West/East faces (normal +-X) bear sigma_h(z) traction; North/South faces (normal +-Y) bear sigma_H(z) traction"
+    },
+    "_geology": [
+      "Heshui block, Ordos Basin, Chang 7 shale oil play (Yanchang Fm)",
+      "Reservoir depth range 1800-2500 m; this model centered at ~2100 m",
+      "L1 / L3 caps: tight sandstone (Chang 6 / Chang 8 type, well-cemented quartz-feldspathic)",
+      "L2 pay: Chang 7 organic-rich shale (TOC 6-14%, lacustrine source rock)"
+    ],
+    "domain": {
+      "x_bounds": [
+        0.0,
+        300.0
+      ],
+      "y_bounds": [
+        0.0,
+        300.0
+      ],
+      "z_bounds": [
+        -60.0,
+        0.0
+      ],
+      "units": "m",
+      "depth_at_z0_m": 2070.0,
+      "_depth_note": "Depth reference inherited from V6. Sv=45 MPa throughout; no vertical stress gradient is prescribed in this sensitivity study."
+    },
+    "layers": [
+      {
+        "idx": 1,
+        "name": "L1_top_cap",
+        "z_top": 0.0,
+        "z_bot": -20.0,
+        "thickness_m": 20.0,
+        "rock_type": "Tight sandstone (Chang 6 type, well-cemented quartz-feldspathic, brittle)",
+        "stress": {
+          "sigma_h_MPa": 35.0,
+          "sigma_H_MPa": 40.0,
+          "sigma_V_MPa": 45.0,
+          "_depth_at_layer_center_m": 2080.0,
+          "_note": "Prescribed total compressive magnitudes. X=Shmin; Y=SHmax; Z=Sv. No equilibrium solve has been performed."
+        },
+        "elasticity": {
+          "E_GPa": 28.0,
+          "nu": 0.22,
+          "_K_dr_GPa": "= E/(3*(1-2nu)) = 28/(3*0.56) = 16.67 GPa"
+        },
+        "biot": {
+          "alpha": 0.7,
+          "_consistency": "K_s_implied = K_dr/(1-alpha) = 16.67/0.30 = 55.6 GPa; consistent with quartz + feldspar + carbonate cement mixture in tight sandstone"
+        },
+        "flow": {
+          "phi": 0.05,
+          "k_m_m2": 5e-19,
+          "k_m_mD_equiv": 0.0005,
+          "c_s_1_per_Pa": 1.8e-11,
+          "_note": "tight sandstone cap; phi ~5%, perm ~0.0005 mD (effective seal); c_s = 1/K_s with K_s ~ 56 GPa"
+        }
+      },
+      {
+        "idx": 2,
+        "name": "L2_chang7_shale_pay",
+        "z_top": -20.0,
+        "z_bot": -40.0,
+        "thickness_m": 20.0,
+        "rock_type": "Chang 7 organic-rich shale pay zone (Yanchang Fm, TOC 6-14%, lacustrine deposit)",
+        "stress": {
+          "sigma_h_MPa": 35.0,
+          "sigma_H_MPa": 40.0,
+          "sigma_V_MPa": 45.0,
+          "_depth_at_layer_center_m": 2100.0,
+          "_note": "Prescribed total compressive magnitudes. X=Shmin; Y=SHmax; Z=Sv. No equilibrium solve has been performed."
+        },
+        "elasticity": {
+          "E_GPa": 22.0,
+          "nu": 0.25,
+          "_K_dr_GPa": "= 22/(3*0.5) = 14.67 GPa",
+          "_note": "Chang 7 shale Young's modulus typically 18-30 GPa per Yanchang Fm core tests; 22 GPa for organic-rich, laminated case"
+        },
+        "biot": {
+          "alpha": 0.8,
+          "_note": "Connected nano-pores + clay-bound water in Chang 7 shale; engineering value 0.75-0.90 for shale oil simulation"
+        },
+        "flow": {
+          "phi": 0.08,
+          "k_m_m2": 5e-18,
+          "k_m_mD_equiv": 0.005,
+          "c_s_1_per_Pa": 1.7e-11,
+          "_note": "Chang 7 phi typically 6-12% (lacustrine source rock with organic + clay micropores); real k_m ~1e-19 m^2, raised to 5e-18 for simulation tractability over 20-day window. Production dominated by induced fractures."
+        }
+      },
+      {
+        "idx": 3,
+        "name": "L3_bot_cap",
+        "z_top": -40.0,
+        "z_bot": -60.0,
+        "thickness_m": 20.0,
+        "rock_type": "Tight sandstone (Chang 8 type, mirror of L1, same petrophysics)",
+        "stress": {
+          "sigma_h_MPa": 35.0,
+          "sigma_H_MPa": 40.0,
+          "sigma_V_MPa": 45.0,
+          "_depth_at_layer_center_m": 2120.0,
+          "_note": "Prescribed total compressive magnitudes. X=Shmin; Y=SHmax; Z=Sv. No equilibrium solve has been performed."
+        },
+        "elasticity": {
+          "E_GPa": 28.0,
+          "nu": 0.22
+        },
+        "biot": {
+          "alpha": 0.7
+        },
+        "flow": {
+          "phi": 0.05,
+          "k_m_m2": 5e-19,
+          "k_m_mD_equiv": 0.0005,
+          "c_s_1_per_Pa": 1.8e-11
+        }
+      }
+    ],
+    "global": {
+      "fluid": {
+        "mu_Pa_s": 0.001,
+        "rho_kg_per_m3": 850.0,
+        "c_f_1_per_Pa": 5e-10,
+        "p_0_MPa": 20.0,
+        "p_wf_MPa": 10.0,
+        "_note": "p_0=20 MPa initial reservoir pressure (close to hydrostatic at 2100 m for Heshui Chang 7 normal-pressured zone); p_wf=10 MPa BHP gives 10 MPa drawdown."
+      },
+      "fracture_mech": {
+        "K_n_Pa_per_m": 10000000000.0,
+        "K_s_Pa_per_m": 5000000000.0,
+        "mu_f": 0.5,
+        "psi_deg": 0.0,
+        "alpha_f": 1.0,
+        "d_p_m": 0.0005,
+        "a_min_m": 0.0005,
+        "a_max_m": 0.05,
+        "_note": "20/40 mesh sand proppant; no dilation (spherical grains); mu_f=0.5 for sand-rock interface"
+      },
+      "time": {
+        "dt_days": 2.0,
+        "n_steps": 10,
+        "T_total_days": 20.0
+      },
+      "v6": {
+        "boundary_model": "v5_full_fracture_distributed_wi",
+        "Sw_init": 0.4,
+        "outer_boundary": "pressure",
+        "K_n_hydraulic": 1000000000.0,
+        "max_iter": 100,
+        "max_cutbacks": 12,
+        "_scope": "V5 full-fracture adjacent-cell WI, P1 springs, lagged cubic permeability; V6 conservative matrix phases. No wellbore or independent fracture inventory.",
+        "WI_per_fracture_m3": 1e-12,
+        "aperture_mode": "effective_stress"
+      },
+      "two_phase": {
+        "S_wc": 0.37,
+        "S_or": 0.5,
+        "a_o": 18.28,
+        "a_w": 7.13,
+        "n_o": 2.0,
+        "n_w": 2.0,
+        "mu_o": 0.0015,
+        "mu_w": 0.0005,
+        "rho_o": 850.0,
+        "rho_w": 1000.0,
+        "c_o": 5e-10,
+        "c_w": 4.4e-10
+      }
+    },
+    "bc": {
+      "scheme": "Option_A",
+      "_description": "5 face Neumann (layered traction) + bottom roller + 2 corner pins",
+      "lateral": {
+        "type": "Neumann_layered",
+        "_note": "traction t = -sigma(z) along outward normal; sigma_h on +-X faces (min horiz), sigma_H on +-Y faces (max horiz); layer assignment by face centroid z"
+      },
+      "top": {
+        "type": "Neumann",
+        "value_MPa": -45.0,
+        "_note": "Uniform imposed compressive traction -45 MPa on the top; Sv=45 MPa is the reference magnitude in every layer."
+      },
+      "bottom": {
+        "type": "roller",
+        "_note": "u_z = 0 at z=-60; deep rock fixed base provides 3 RBM constraints (uz translation + pitch + roll)"
+      },
+      "corner_pins": [
+        {
+          "location_xyz": [
+            0.0,
+            0.0,
+            -60.0
+          ],
+          "fix": [
+            "ux",
+            "uy"
+          ],
+          "_note": "remove x,y translation"
+        },
+        {
+          "location_xyz": [
+            300.0,
+            0.0,
+            -60.0
+          ],
+          "fix": [
+            "uy"
+          ],
+          "_note": "remove yaw (rotation around z)"
+        }
+      ],
+      "_rbm_check": "bottom roller (3 DOF) + corner pins (2+1 = 3 DOF) = 6 RBM removed exactly"
+    },
+    "mesh_path": "data/mesh_v6.npz",
+    "_version": "6.0.0",
+    "_parameter_status": "Inherited V5 engineering/sensitivity inputs. Not calibrated field values. Permeability changes alter physical diffusion time.",
+    "_model_revision": "v5_fracture_restore_20260909",
+    "_sensitivity": {
+      "case_id": "ds_p00_a000",
+      "stress_difference_MPa": 0,
+      "angle_deg": 0,
+      "physical_fractures": 5,
+      "vertical_stress_MPa": 45.0,
+      "initial_pressure_MPa": 20.0,
+      "geometry_transform": "translation only; fracture bounding-box center -> (150,150,-30) m",
+      "preparation_only": true,
+      "geostatic_solve_performed": false,
+      "production_solve_performed": false
+    }
+  },
+  "config_source": "G:\\thesis_code\\v6_layered\\sensitivity_analysis\\production_batch_20260910\\inputs\\ds_p00_a000\\config\\layers.json",
+  "config_sha256": "3ad0034b626595c83a0fbea0a985b4aa096277fe446268a61463b39f9fdba76b",
+  "source_sha256": {
+    "benchmark_numerics.py": "dadba80673bc269fa008cd9b3222bdae4af8e871143d3a50ef95c98f5c98299e",
+    "biot_coupling.py": "da57105f3b1e6b9c9af1894d85e353a95c32cdcf0b2497e16f25ae5d77d2d910",
+    "elasticity_fem.py": "e03fabba143f385c7d0faf5005acf882fbdc32c0822eece1b1f9c8a3e9378f0b",
+    "examples.py": "357d6952ee9fdeae3a290870b12853434317b300dac17bc46fe2f8082fc2a4a4",
+    "fracture_contact.py": "080a204d7b60aad0f853cb2b9d80f68602bb98b5c8c9573ea5ae83172a72f55d",
+    "fracture_flow.py": "e0d94183e0dbd0cd7353c760e7a08ea8d5b920514120130e18bf9abee77b7ee8",
+    "hmm_flow.py": "7896f772bf2e6fb5edc27995bdff98d7d7efc558510e6367500fa02ec93a605b",
+    "implicit_transport.py": "fa55ae3e43b71b23efb908e1a0456ead837ea1cd8df1aa684444a9e24afb6073",
+    "iteration_acceleration.py": "60676c5cf0f8ed565ca7ec7af8f63d849102a77fed466b9829daa024170d7b40",
+    "layer_config.py": "ccd482d401c67678fc49462781c501d699fd320d41d370a637de35202fee5806",
+    "material_fields.py": "d44497ddf2d43d2fb70c5df04352e499c828acac77f79131956fe98961c1026b",
+    "mechanics.py": "45366e3ea4f012d652e733f7da01efad9fe428c02bccf96fe69e39ded9c85820",
+    "mesh.py": "ee1f8362e20277f11852c29f8e90fec983eeeb94bbd9c60dfbf42c8585a275a7",
+    "mesh_tools.py": "c26e1535b37f702473418c8090941081fa35cf32f3d6403f14bccf605713ad6c",
+    "numerics.py": "4c4bafb93fc79f187bd04466322196b3538d080818a944e9b3dc339adc011bd2",
+    "phase_inventory.py": "24da141557432e2d18c406d6fff47a9b247055fa56d228acfcca1f32c1893211",
+    "prepare_mesh.py": "848a25146a11d6708952d810422df55467b9b4e4a83f27c70a0cf4700fe38814",
+    "relperm.py": "3d777ed2aac4c3b9737a34160dd3234dae3f0082ecb577fcbe5b663d376f4cb9",
+    "run.py": "72ba0e665f0f44ec4129bbf502507d2e49d1580020851da8425f17587bd8d461",
+    "solver.py": "f9172d8fe973e0b8b5f1c7673f6123b4aaaea79a1910f3b5ae426453c2566207",
+    "v5_fracture.py": "ed37d9caa2240003c34c4ef728c7149eab5b391f4e21f921d7b6da7304decf33",
+    "validate.py": "40a243088363b78d2a71f036afcc6739be745d02d6367118a896914b8ca38c68"
+  },
+  "mesh_sha256": "27cf2a6a0df95148b6681eaf5329d65164712465c1f90fdd59eb8a280087b6e4",
+  "driver_sha256": "d3491abcfa4a8223f4783b1ba13ed820c9853966251970e04554f2e4d8e4574a",
+  "end_day": 365.0,
+  "requested_dt_days": 2.0,
+  "math_threads": 4,
+  "reuse_correction": true,
+  "masked_anderson": true,
+  "solver": "Pardiso; current V6 equations and acceptance tolerances unchanged",
+  "reference": "each version uses its own actual saved day-0 total stress field",
+  "time_controls": {
+    "dt": 172800.0,
+    "max_iter": 100,
+    "max_cutbacks": 12,
+    "min_dt": 0.001,
+    "mass_tol": 1e-10,
+    "nonlinear_tol": 1e-08,
+    "mechanics_tol": 1e-09,
+    "relaxation": 0.8,
+    "anderson_depth": 4
+  },
+  "fluid_relperm": {
+    "S_wc": 0.37,
+    "S_or": 0.5,
+    "a_o": 18.28,
+    "a_w": 7.13,
+    "n_o": 2.0,
+    "n_w": 2.0,
+    "mu_o": 0.0015,
+    "mu_w": 0.0005,
+    "rho_o": 850.0,
+    "rho_w": 1000.0,
+    "c_o": 5e-10,
+    "c_w": 4.4e-10
+  },
+  "contact": {
+    "K_n": 10000000000.0,
+    "K_s": 5000000000.0,
+    "friction": 0.5,
+    "plasticity": true
+  },
+  "p0_Pa": 20000000.0,
+  "p_wf_Pa": 10000000.0,
+  "WI_per_fracture_m3": [
+    1e-12,
+    1e-12,
+    1e-12,
+    1e-12,
+    1e-12
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "case_id": "ds_p10_a045",
+  "radius_m": 110,
+  "native_cells": 78933,
+  "mechanical_nodes": 17704,
+  "interface_nodes": 768,
+  "records": [
+    {
+      "day": 0,
+      "replayA": {
+        "residual": 1.401752380787594e-14,
+        "newton_iterations": 0,
+        "additional_sliding_faces": 27,
+        "maximum_additional_slip_m": 5.3448846114721747e-17,
+        "minimum_dissipation": 0.0,
+        "resultant_N": [
+          0.0008686725050210953,
+          0.0008356533944606781,
+          0.0015102108009159565
+        ],
+        "moment_Nm": [
+          -0.007722176611423492,
+          0.03644668869674206,
+          -0.019127488136291504
+        ],
+        "force_balance_relative": 4.1695168580236423e-16,
+        "moment_balance_relative": 3.012275350897709e-17,
+        "maximum_horizontal_gauge_reaction_N": 0.0006561279296875,
+        "gauge_reaction_relative": 1.4158190041845248e-16
+      },
+      "referenceB": {
+        "residual": 1.3886856987600955e-14,
+        "newton_iterations": 0,
+        "additional_sliding_faces": 27,
+        "maximum_additional_slip_m": 8.65580488467566e-17,
+        "minimum_dissipation": 0.0,
+        "resultant_N": [
+          0.0012274924665689468,
+          0.0008967183530330658,
+          0.0002895374782383442
+        ],
+        "moment_Nm": [
+          -0.016513146460056305,
+          0.059882281348109245,
+          -0.04256117343902588
+        ],
+        "force_balance_relative": 3.339199507394261e-16,
+        "moment_balance_relative": 5.416147072656796e-17,
+        "maximum_horizontal_gauge_reaction_N": 0.0003376007080078125,
+        "gauge_reaction_relative": 7.284882666879677e-17
+      },
+      "interior_leakage": 1.4482186842450268e-14,
+      "max_native_Sn_reproduction_error_MPa": 1.3997691894473974e-12,
+      "max_actual_aperture_reproduction_error_m": 1.3999218451132833e-15,
+      "C_gamma_mean_MPa": -2.7319173069622624e-14,
+      "C_gamma_q05_q50_q95_MPa": [
+        -3.765876499528531e-13,
+        -2.842170943040401e-14,
+        3.197442310920451e-13
+      ],
+      "closure_promoted_area_fraction": 0.0,
+      "closure_relieved_area_fraction": 0.0,
+      "actual_b_mean_mm": 4.843984843344804,
+      "reference_b_mean_mm": 4.843984843344776,
+      "actual_C_retention": 1.000000000000005,
+      "reference_C_retention": 1.0000000000000009
+    },
+    {
+      "day": 2,
+      "replayA": {
+        "residual": 1.815473751943839e-14,
+        "newton_iterations": 0,
+        "additional_sliding_faces": 11,
+        "maximum_additional_slip_m": 5.581275751857546e-13,
+        "minimum_dissipation": 0.0,
+        "resultant_N": [
+          0.00046226754784584045,
+          0.0022605578415095806,
+          0.0011738601606339216
+        ],
+        "moment_Nm": [
+          0.013382494449615479,
+          0.024200784042477608,
+          -0.1483830213546753
+        ],
+        "force_balance_relative": 5.58144382853036e-16,
+        "moment_balance_relative": 1.0847496883714605e-16,
+        "maximum_horizontal_gauge_reaction_N": 2.936558246612549,
+        "gauge_reaction_relative": 6.331268316075922e-13
+      },
+      "referenceB": {
+        "residual": 1.435245468391417e-14,
+        "newton_iterations": 1,
+        "additional_sliding_faces": 11,
+        "maximum_additional_slip_m": 9.82791841492941e-08,
+        "minimum_dissipation": 0.0,
+        "resultant_N": [
+          0.00025108829140663147,
+          0.0008986811153590679,
+          0.0004848602693527937
+        ],
+        "moment_Nm": [
+          0.018043100833892822,
+          0.05688272602856159,
+          -0.09133803844451904
+        ],
+        "force_balance_relative": 2.2671910022838344e-16,
+        "moment_balance_relative": 7.841142900740295e-17,
+        "maximum_horizontal_gauge_reaction_N": 0.0009107589721679688,
+        "gauge_reaction_relative": 1.963634381013641e-16
+      },
+      "interior_leakage": 7.225154926099623e-10,
+      "max_native_Sn_reproduction_error_MPa": 2.7245846467849333e-08,
+      "max_actual_aperture_reproduction_error_m": 1.1421953660661899e-11,
+      "C_gamma_mean_MPa": -0.002089251424283617,
+      "C_gamma_q05_q50_q95_MPa": [
+        -0.003052400308710901,
+        -0.0021678153815898327,
+        -0.0006120071138511207
+      ],
+      "closure_promoted_area_fraction": 0.0,
+      "closure_relieved_area_fraction": 0.0,
+      "actual_b_mean_mm": 0.5444130137958538,
+      "reference_b_mean_mm": 0.5443486023254281,
+      "actual_C_retention": 0.004558081485143596,
+      "reference_C_retention": 0.004550234425420517
+    },
+    {
+      "day": 30,
+      "replayA": {
+        "residual": 4.526644629356821e-14,
+        "newton_iterations": 0,
+        "additional_sliding_faces": 11,
+        "maximum_additional_slip_m": 1.508245598915007e-12,
+        "minimum_dissipation": 0.0,
+        "resultant_N": [
+          0.0001588938757777214,
+          0.0023709950037300587,
+          -1.0631978511810303e-05
+        ],
+        "moment_Nm": [
+          -0.0011276118457317352,
+          -0.049446956254541874,
+          -0.14315825700759888
+        ],
+        "force_balance_relative": 5.131932524241968e-16,
+        "moment_balance_relative": 1.0903191831938793e-16,
+        "maximum_horizontal_gauge_reaction_N": 0.8684744834899902,
+        "gauge_reaction_relative": 1.8755557059202722e-13
+      },
+      "referenceB": {
+        "residual": 1.4359064225274857e-14,
+        "newton_iterations": 1,
+        "additional_sliding_faces": 11,
+        "maximum_additional_slip_m": 4.227021366901261e-07,
+        "minimum_dissipation": 0.0,
+        "resultant_N": [
+          0.0005614934489130974,
+          0.0006544110365211964,
+          -0.0006439909338951111
+        ],
+        "moment_Nm": [
+          0.0068327076733112335,
+          -0.01547254715114832,
+          -0.022522270679473877
+        ],
+        "force_balance_relative": 2.3243141965089715e-16,
+        "moment_balance_relative": 2.027687697118791e-17,
+        "maximum_horizontal_gauge_reaction_N": 0.0007894039154052734,
+        "gauge_reaction_relative": 1.7048744024820081e-16
+      },
+      "interior_leakage": 8.561139727726227e-10,
+      "max_native_Sn_reproduction_error_MPa": 2.6151056431444886e-08,
+      "max_actual_aperture_reproduction_error_m": 1.6720886827914505e-11,
+      "C_gamma_mean_MPa": -0.009223694713962829,
+      "C_gamma_q05_q50_q95_MPa": [
+        -0.01328265191131095,
+        -0.009615823919858713,
+        -0.0026959356615634533
+      ],
+      "closure_promoted_area_fraction": 0.0,
+      "closure_relieved_area_fraction": 0.4427900925478151,
+      "actual_b_mean_mm": 0.6136916426260155,
+      "reference_b_mean_mm": 0.6127774952909352,
+      "actual_C_retention": 0.011656093040230036,
+      "reference_C_retention": 0.011566724306236434
+    },
+    {
+      "day": 90,
+      "replayA": {
+        "residual": 1.8013089591067425e-14,
+        "newton_iterations": 0,
+        "additional_sliding_faces": 11,
+        "maximum_additional_slip_m": 3.30878978963872e-13,
+        "minimum_dissipation": 0.0,
+        "resultant_N": [
+          0.0013763587921857834,
+          0.002320504281669855,
+          -0.00028051529079675674
+        ],
+        "moment_Nm": [
+          -0.014212144538760185,
+          0.060023462399840355,
+          -0.26279574632644653
+        ],
+        "force_balance_relative": 5.859727851127034e-16,
+        "moment_balance_relative": 1.9437754693514548e-16,
+        "maximum_horizontal_gauge_reaction_N": 1.6976795196533203,
+        "gauge_reaction_relative": 3.6674093543061095e-13
+      },
+      "referenceB": {
+        "residual": 1.43762763975929e-14,
+        "newton_iterations": 1,
+        "additional_sliding_faces": 11,
+        "maximum_additional_slip_m": 7.448973472122083e-07,
+        "minimum_dissipation": 0.0,
+        "resultant_N": [
+          -0.000683935359120369,
+          0.0003891349770128727,
+          -0.0004693279042840004
+        ],
+        "moment_Nm": [
+          -0.032397760078310966,
+          0.04047623835504055,
+          -0.07458049058914185
+        ],
+        "force_balance_relative": 1.9794168590611232e-16,
+        "moment_balance_relative": 6.541048935328642e-17,
+        "maximum_horizontal_gauge_reaction_N": 0.0018854141235351562,
+        "gauge_reaction_relative": 4.0732721302762924e-16
+      },
+      "interior_leakage": 8.62393603101266e-10,
+      "max_native_Sn_reproduction_error_MPa": 1.7667602492110746e-08,
+      "max_actual_aperture_reproduction_error_m": 1.516502895482219e-11,
+      "C_gamma_mean_MPa": -0.016625577367120375,
+      "C_gamma_q05_q50_q95_MPa": [
+        -0.024025410962373428,
+        -0.01732377474098712,
+        -0.004851476256142462
+      ],
+      "closure_promoted_area_fraction": 0.0,
+      "closure_relieved_area_fraction": 0.8780332631811508,
+      "actual_b_mean_mm": 0.6700414649197831,
+      "reference_b_mean_mm": 0.6677054769747774,
+      "actual_C_retention": 0.017504857288099702,
+      "reference_C_retention": 0.017261101953191416
+    },
+    {
+      "day": 180,
+      "replayA": {
+        "residual": 1.5523257133183665e-14,
+        "newton_iterations": 0,
+        "additional_sliding_faces": 11,
+        "maximum_additional_slip_m": 2.3236076645701714e-13,
+        "minimum_dissipation": 0.0,
+        "resultant_N": [
+          -0.0006154384464025497,
+          0.0008085086010396481,
+          -0.0009186742827296257
+        ],
+        "moment_Nm": [
+          0.0077225156128406525,
+          0.014636618085205555,
+          -0.12585508823394775
+        ],
+        "force_balance_relative": 2.9569851907830697e-16,
+        "moment_balance_relative": 9.133913060351486e-17,
+        "maximum_horizontal_gauge_reaction_N": 1.1129040718078613,
+        "gauge_reaction_relative": 2.402385264641956e-13
+      },
+      "referenceB": {
+        "residual": 1.4630776272929177e-14,
+        "newton_iterations": 1,
+        "additional_sliding_faces": 11,
+        "maximum_additional_slip_m": 1.0576543287012922e-06,
+        "minimum_dissipation": 0.0,
+        "resultant_N": [
+          -0.0006464328616857529,
+          0.0001222803257405758,
+          -0.0006346581503748894
+        ],
+        "moment_Nm": [
+          -0.047811370342969894,
+          0.01883826870471239,
+          -0.17463552951812744
+        ],
+        "force_balance_relative": 1.973475407471333e-16,
+        "moment_balance_relative": 1.310001967368456e-16,
+        "maximum_horizontal_gauge_reaction_N": 0.0018029212951660156,
+        "gauge_reaction_relative": 3.8922825797279765e-16
+      },
+      "interior_leakage": 7.219152433910788e-10,
+      "max_native_Sn_reproduction_error_MPa": 1.724908571532069e-08,
+      "max_actual_aperture_reproduction_error_m": 1.0231752944900308e-11,
+      "C_gamma_mean_MPa": -0.024079856009987747,
+      "C_gamma_q05_q50_q95_MPa": [
+        -0.034993986112674236,
+        -0.025078154853289902,
+        -0.006965988895139219
+      ],
+      "closure_promoted_area_fraction": 0.0,
+      "closure_relieved_area_fraction": 0.9260584301367318,
+      "actual_b_mean_mm": 0.6869728921273721,
+      "reference_b_mean_mm": 0.6832685860412466,
+      "actual_C_retention": 0.01934626352007856,
+      "reference_C_retention": 0.01895533977881433
+    },
+    {
+      "day": 364,
+      "replayA": {
+        "residual": 1.482163615593907e-14,
+        "newton_iterations": 0,
+        "additional_sliding_faces": 11,
+        "maximum_additional_slip_m": 1.5841250477706735e-13,
+        "minimum_dissipation": 0.0,
+        "resultant_N": [
+          0.0013199690729379654,
+          0.0019319751299917698,
+          -0.0014742841012775898
+        ],
+        "moment_Nm": [
+          -0.0015856921672821045,
+          0.0057425303384661674,
+          -0.17116063833236694
+        ],
+        "force_balance_relative": 5.960907007485236e-16,
+        "moment_balance_relative": 1.2304776786406067e-16,
+        "maximum_horizontal_gauge_reaction_N": 0.26827073097229004,
+        "gauge_reaction_relative": 5.782311478664607e-14
+      },
+      "referenceB": {
+        "residual": 1.4417102852988795e-14,
+        "newton_iterations": 1,
+        "additional_sliding_faces": 11,
+        "maximum_additional_slip_m": 1.5222727575587025e-06,
+        "minimum_dissipation": 0.0,
+        "resultant_N": [
+          -0.0002681966871023178,
+          -0.0002787313424050808,
+          0.0008393744938075542
+        ],
+        "moment_Nm": [
+          -0.05229160189628601,
+          0.022021989338099957,
+          0.11776834726333618
+        ],
+        "force_balance_relative": 1.9922867720697905e-16,
+        "moment_balance_relative": 9.393203134096802e-17,
+        "maximum_horizontal_gauge_reaction_N": 0.002385854721069336,
+        "gauge_reaction_relative": 5.143084355697631e-16
+      },
+      "interior_leakage": 5.530123510341605e-10,
+      "max_native_Sn_reproduction_error_MPa": 1.2959539219536964e-08,
+      "max_actual_aperture_reproduction_error_m": 6.677745162386728e-12,
+      "C_gamma_mean_MPa": -0.03570256046316233,
+      "C_gamma_q05_q50_q95_MPa": [
+        -0.05223253253171123,
+        -0.03725368285639519,
+        -0.01026058385372508
+      ],
+      "closure_promoted_area_fraction": 0.0,
+      "closure_relieved_area_fraction": 0.9530505099325136,
+      "actual_b_mean_mm": 0.6881897340043086,
+      "reference_b_mean_mm": 0.6826731327784235,
+      "actual_C_retention": 0.01956872039948288,
+      "reference_C_retention": 0.018981900238391358
+    },
+    {
+      "day": 365,
+      "replayA": {
+        "residual": 1.472253394762922e-14,
+        "newton_iterations": 0,
+        "additional_sliding_faces": 11,
+        "maximum_additional_slip_m": 1.6966364813157771e-13,
+        "minimum_dissipation": 0.0,
+        "resultant_N": [
+          -0.0005759699270129204,
+          0.0020201019942760468,
+          -0.00038505555130541325
+        ],
+        "moment_Nm": [
+          -0.04795150272548199,
+          0.01670424733310938,
+          -0.22685027122497559
+        ],
+        "force_balance_relative": 4.603055735738866e-16,
+        "moment_balance_relative": 1.670162818917933e-16,
+        "maximum_horizontal_gauge_reaction_N": 0.3009006977081299,
+        "gauge_reaction_relative": 6.485566322441208e-14
+      },
+      "referenceB": {
+        "residual": 1.4450070001786228e-14,
+        "newton_iterations": 1,
+        "additional_sliding_faces": 11,
+        "maximum_additional_slip_m": 1.5244311580339822e-06,
+        "minimum_dissipation": 0.0,
+        "resultant_N": [
+          0.00045453477650880814,
+          0.00012091919779777527,
+          0.00017279922030866146
+        ],
+        "moment_Nm": [
+          -0.02112559787929058,
+          -0.0010042926296591759,
+          -0.12162947654724121
+        ],
+        "force_balance_relative": 1.0801516951308638e-16,
+        "moment_balance_relative": 8.870785672892253e-17,
+        "maximum_horizontal_gauge_reaction_N": 0.0008335113525390625,
+        "gauge_reaction_relative": 1.7967502541399874e-16
+      },
+      "interior_leakage": 4.753504515860221e-10,
+      "max_native_Sn_reproduction_error_MPa": 1.532836790829606e-08,
+      "max_actual_aperture_reproduction_error_m": 9.164623920865367e-12,
+      "C_gamma_mean_MPa": -0.035758572603298386,
+      "C_gamma_q05_q50_q95_MPa": [
+        -0.05231352578358894,
+        -0.03731887104116538,
+        -0.010278130903355276
+      ],
+      "closure_promoted_area_fraction": 0.0,
+      "closure_relieved_area_fraction": 0.9533436060265692,
+      "actual_b_mean_mm": 0.6881721372027642,
+      "reference_b_mean_mm": 0.6826472223406456,
+      "actual_C_retention": 0.019567272008873184,
+      "reference_C_retention": 0.018979574211297274
+    }
+  ],
+  "conditioning": "Same actual full internal pressure and actual committed slip at each snapshot; solve additional native Coulomb return map. This is a conditional static counterfactual, not a new production history.",
+  "boundary_convention": "Original bottom vertical roller retained. Side interface forces assembled from internal native elements; vertical force at roller DOFs assigned to support reactions. Three horizontal rigid-mode gauges use actual displacements; negligible reactions verified."
+}

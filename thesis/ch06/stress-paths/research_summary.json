@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-05",
+  "status": "verified",
+  "scope": "24 native fracture-path scenarios and 84 conditional same-pressure mechanical state pairs; not a new coupled production campaign",
+  "case_count": 24,
+  "pay_facet_records": 203573,
+  "days": [
+    0,
+    2,
+    30,
+    90,
+    180,
+    364,
+    365
+  ],
+  "mechanical_case_count": 6,
+  "control_halfwidths_m": [
+    90,
+    110
+  ],
+  "mechanical_state_pairs": 84,
+  "kappa_eq_range": [
+    0.7012333531561181,
+    0.7483457251030656
+  ],
+  "total_normal_increment_range_MPa": [
+    -2.9863502238521478,
+    -2.5153519556351496
+  ],
+  "effective_normal_increment_range_MPa": [
+    7.009244182014182,
+    7.479916182231047
+  ],
+  "recovery_area_fraction_range": [
+    0.0324329496314084,
+    0.3903890840103925
+  ],
+  "conductivity_retention_range": [
+    0.0021881544907718,
+    0.1922053111055032
+  ],
+  "late_pressure_drop_range_MPa": [
+    0.0010557989143978,
+    0.0032083049888418
+  ],
+  "all_late_support_zero_at_0p05MPa": true,
+  "all_twelve_mechanical_mean_contributions_negative": true,
+  "mechanical_mean_contribution_range_MPa": [
+    -0.1546533703799933,
+    -0.0357585726032983
+  ],
+  "max_native_reproduction_error_MPa": 4.5787221125692674e-08,
+  "source_files_verified_unchanged": 242
+}

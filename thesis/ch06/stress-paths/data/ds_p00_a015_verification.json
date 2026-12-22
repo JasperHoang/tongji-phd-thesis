@@ -1,0 +1,34 @@
+{
+  "case_id": "ds_p00_a015",
+  "contrast_MPa": 0,
+  "angle_deg": 15,
+  "source_run": "G:\\thesis_code\\v6_layered\\sensitivity_analysis\\production_batch_20260910\\cases\\ds_p00_a015\\attempt_01",
+  "mesh_path": "G:\\thesis_code\\v6_layered\\sensitivity_analysis\\production_batch_20260910\\inputs\\ds_p00_a015\\data\\mesh_v6.npz",
+  "source_hashes": {
+    "G:\\thesis_code\\v6_layered\\sensitivity_analysis\\production_batch_20260910\\inputs\\ds_p00_a015\\data\\mesh_v6.npz": "18eca66aa0ead02311cc737bc77bd88a49edbeb70528db9d9d46cdfeac261c09",
+    "G:\\thesis_code\\v6_layered\\sensitivity_analysis\\production_batch_20260910\\cases\\ds_p00_a015\\attempt_01\\settings.json": "0e5ab3d575f84ea4f235a076887560a01c3d3fb982f9b77f60d39e3fd6235018",
+    "G:\\thesis_code\\v6_layered\\sensitivity_analysis\\production_batch_20260910\\cases\\ds_p00_a015\\attempt_01\\reference.npz": "4c647c562bbf18d594c2bd3f6dccc83fec7f5e9e260cbdbca2f62f75a7c84191",
+    "G:\\thesis_code\\v6_layered\\sensitivity_analysis\\production_batch_20260910\\runtime\\core\\mesh.py": "ee1f8362e20277f11852c29f8e90fec983eeeb94bbd9c60dfbf42c8585a275a7",
+    "G:\\thesis_code\\v6_layered\\sensitivity_analysis\\production_batch_20260910\\runtime\\core\\mesh_tools.py": "c26e1535b37f702473418c8090941081fa35cf32f3d6403f14bccf605713ad6c",
+    "G:\\thesis_code\\v6_layered\\sensitivity_analysis\\production_batch_20260910\\cases\\ds_p00_a015\\attempt_01\\state_day_000.npz": "edb72bbe14285983ee929bf8d6003af2914728b9a0b8a8239d9dc4a82e9c7cfe",
+    "G:\\thesis_code\\v6_layered\\sensitivity_analysis\\production_batch_20260910\\cases\\ds_p00_a015\\attempt_01\\state_day_002.npz": "f81e6851642ff2b576c8a605dfff1a97df1d69101e34e96bed49505aea22261e",
+    "G:\\thesis_code\\v6_layered\\sensitivity_analysis\\production_batch_20260910\\cases\\ds_p00_a015\\attempt_01\\state_day_030.npz": "76c665605a53213f5fe4f4e3e49a1cf2eae4ee8d4c0bf419a3bd5c787cd38a55",
+    "G:\\thesis_code\\v6_layered\\sensitivity_analysis\\production_batch_20260910\\cases\\ds_p00_a015\\attempt_01\\state_day_090.npz": "14736716cc616d0cbfe768a00492403cf81190fe6d2309c20d8ad2d889687564",
+    "G:\\thesis_code\\v6_layered\\sensitivity_analysis\\production_batch_20260910\\cases\\ds_p00_a015\\attempt_01\\state_day_180.npz": "2e03e584149f41ed86b843fc9e75b17b2afcea1124e7d1ff8a98a7b0c5bbf140",
+    "G:\\thesis_code\\v6_layered\\sensitivity_analysis\\production_batch_20260910\\cases\\ds_p00_a015\\attempt_01\\predictor_previous.npz": "57e34b8d7df70c45fe4ca6e24524d07203870de12ce35d378622406564c76b48",
+    "G:\\thesis_code\\v6_layered\\sensitivity_analysis\\production_batch_20260910\\cases\\ds_p00_a015\\attempt_01\\state_day_365.npz": "5843059c1832e1da4e881db9d506bf583e44562d962bfa5df3e0ca077ba0cfbe"
+  },
+  "checks": {
+    "aperture_max_error_m": 2.3592239273284576e-16,
+    "pressure_average_max_error_Pa": 0.0,
+    "stored_C_relative_error": 4.949610252347222e-16,
+    "existing_mean_max_error_MPa": 7.105427357601002e-15,
+    "algebra_max_error_MPa": 7.105427357601002e-15
+  },
+  "output": "G:\\长庆扇形布井产能文章\\fracture_stress_path_research_20261105\\data\\ds_p00_a015_native_faces.npz",
+  "output_sha256": "dfd7e3dd39c3d026eb744c437308b5140d22baadba40476ad751b3d4f992657c",
+  "pay_faces": 11870,
+  "pay_area_m2": 3893.877665394939,
+  "whole_faces": 20129,
+  "elapsed_seconds": 3.136714900028892
+}

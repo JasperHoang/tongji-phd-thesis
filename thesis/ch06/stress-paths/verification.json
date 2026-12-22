@@ -1,0 +1,208 @@
+{
+  "status": "passed",
+  "case_count": 24,
+  "pay_facet_records": 203573,
+  "time_count": 7,
+  "native_checks": [
+    {
+      "case_id": "ds_m05_a000",
+      "pay_facets": 3272,
+      "passed": true
+    },
+    {
+      "case_id": "ds_m05_a015",
+      "pay_facets": 10964,
+      "passed": true
+    },
+    {
+      "case_id": "ds_m05_a030",
+      "pay_facets": 3799,
+      "passed": true
+    },
+    {
+      "case_id": "ds_m05_a045",
+      "pay_facets": 8292,
+      "passed": true
+    },
+    {
+      "case_id": "ds_m05_a060",
+      "pay_facets": 2661,
+      "passed": true
+    },
+    {
+      "case_id": "ds_m05_a075",
+      "pay_facets": 2759,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p00_a000",
+      "pay_facets": 11591,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p00_a015",
+      "pay_facets": 11870,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p00_a030",
+      "pay_facets": 12672,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p00_a045",
+      "pay_facets": 8378,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p00_a060",
+      "pay_facets": 7481,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p00_a075",
+      "pay_facets": 6819,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p05_a000",
+      "pay_facets": 13005,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p05_a015",
+      "pay_facets": 11972,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p05_a030",
+      "pay_facets": 12397,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p05_a045",
+      "pay_facets": 8056,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p05_a060",
+      "pay_facets": 7253,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p05_a075",
+      "pay_facets": 7056,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p10_a000",
+      "pay_facets": 4145,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p10_a015",
+      "pay_facets": 12531,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p10_a030",
+      "pay_facets": 12403,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p10_a045",
+      "pay_facets": 8276,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p10_a060",
+      "pay_facets": 7724,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p10_a075",
+      "pay_facets": 8197,
+      "passed": true
+    }
+  ],
+  "control_domain_checks": [
+    {
+      "case_id": "ds_p00_a000",
+      "radius_m": 90,
+      "max_A_reproduction_error_MPa": 3.5361082950657874e-08,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p00_a000",
+      "radius_m": 110,
+      "max_A_reproduction_error_MPa": 3.570007933717534e-08,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p00_a030",
+      "radius_m": 90,
+      "max_A_reproduction_error_MPa": 2.6814799269914147e-08,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p00_a030",
+      "radius_m": 110,
+      "max_A_reproduction_error_MPa": 2.709136381895405e-08,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p00_a045",
+      "radius_m": 90,
+      "max_A_reproduction_error_MPa": 3.1733460303939864e-08,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p00_a045",
+      "radius_m": 110,
+      "max_A_reproduction_error_MPa": 3.197047249159368e-08,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p00_a075",
+      "radius_m": 90,
+      "max_A_reproduction_error_MPa": 4.578722112569267e-08,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p00_a075",
+      "radius_m": 110,
+      "max_A_reproduction_error_MPa": 4.57808972953444e-08,
+      "passed": true
+    },
+    {
+      "case_id": "ds_m05_a045",
+      "radius_m": 90,
+      "max_A_reproduction_error_MPa": 3.285037664113588e-08,
+      "passed": true
+    },
+    {
+      "case_id": "ds_m05_a045",
+      "radius_m": 110,
+      "max_A_reproduction_error_MPa": 3.2783898262778166e-08,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p10_a045",
+      "radius_m": 90,
+      "max_A_reproduction_error_MPa": 2.7093836507674496e-08,
+      "passed": true
+    },
+    {
+      "case_id": "ds_p10_a045",
+      "radius_m": 110,
+      "max_A_reproduction_error_MPa": 2.7245846467849333e-08,
+      "passed": true
+    }
+  ],
+  "control_state_pairs": 84,
+  "sources_unchanged": true,
+  "source_files_verified": 242,
+  "vtk_files": 24,
+  "prior_independent_pay_summary_cases_verified": 6,
+  "interpretation": "Algebra, source preservation, native replay, force/moment and export checks; NOT mesh/time convergence or uncertainty confidence levels."
+}

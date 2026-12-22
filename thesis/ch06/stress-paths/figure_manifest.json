@@ -1,0 +1,121 @@
+[
+  {
+    "name": "f01_stress_path_decomposition",
+    "purpose": "Separate mechanical and pore-pressure contributions in all24 cases.",
+    "observation": "All case means unload in total-normal stress but gain effective closure; integral kappa remains below1.",
+    "caveat": "Ratio of area means; not mean local kappa. Different geometries confound pure angle effects.",
+    "source": "terminal_metrics.csv"
+  },
+  {
+    "name": "f02_recovery_and_hydraulics",
+    "purpose": "Compare cumulative paths, local recovery and hydraulic state.",
+    "observation": "Recovery area and final conductivity do not obey a single common angle ranking.",
+    "caveat": "Recovery uses7 saved states and0.01MPa dual excursion/recovery screening. Floor is a constitutive cutoff.",
+    "source": "terminal_metrics.csv"
+  },
+  {
+    "name": "f03_total_stress_paths",
+    "purpose": "Show native pressure-normal-stress trajectories, not only terminal ratios.",
+    "observation": "Late trajectories are nearly vertical because fracture pressure has almost stabilized while normal load continues evolving.",
+    "caveat": "No interpolation of missing days; normalized increments refer to each face own equilibratedday0.",
+    "source": "case_cluster_history.csv"
+  },
+  {
+    "name": "f03_effective_stress_paths",
+    "purpose": "Show native pressure-normal-stress trajectories, not only terminal ratios.",
+    "observation": "Late trajectories are nearly vertical because fracture pressure has almost stabilized while normal load continues evolving.",
+    "caveat": "No interpolation of missing days; normalized increments refer to each face own equilibratedday0.",
+    "source": "case_cluster_history.csv"
+  },
+  {
+    "name": "f04_kappa_time_spatial_bands",
+    "purpose": "Track cumulative closure loading and spatial heterogeneity.",
+    "observation": "Integral paths remain below1 while local tails can differ; spatial bands do not measure uncertainty in a mean.",
+    "caveat": "Band and line are distinct estimands: local-area quantiles versus ratio of integrated increments.",
+    "source": "case_cluster_history.csv"
+  },
+  {
+    "name": "f05_late_stage_identifiability",
+    "purpose": "Check whether late interval path ratios have a meaningful pressure denominator.",
+    "observation": "All24 cases have zero eligible area at0.05MPa, despite measurable late stress changes.",
+    "caveat": "The threshold is an explicit denominator screening choice, not a95% numerical error bound.",
+    "source": "interval_paths.csv"
+  },
+  {
+    "name": "f06_pressure_only_constitutive_replay",
+    "purpose": "Quantify the water-aperture effect of net mechanical unloading relative to a fixedSn replay.",
+    "observation": "All24 actual conductivity diagnostics exceed the fixedSn pressure-only values.",
+    "caveat": "This replay is not mechanically equilibrated and is not a no-arching simulation; C loss is not production loss.",
+    "source": "terminal_metrics.csv"
+  },
+  {
+    "name": "f07_kappa_m05_native_facets",
+    "purpose": "Locate local path or late stress variations on genuine3D fracture faces.",
+    "observation": "Spatial heterogeneity is resolved per native facet; orientation differs between supplied geometries.",
+    "caveat": "z aspect exaggerated for visibility; fixed selection by facet centroid, no interpolation. Shared scales encompass pay-facet data; late stress uses symmetric log color with0.02MPa linear core.",
+    "source": "data/*_native_faces.npz"
+  },
+  {
+    "name": "f07_late_total_m05_native_facets",
+    "purpose": "Locate local path or late stress variations on genuine3D fracture faces.",
+    "observation": "Spatial heterogeneity is resolved per native facet; orientation differs between supplied geometries.",
+    "caveat": "z aspect exaggerated for visibility; fixed selection by facet centroid, no interpolation. Shared scales encompass pay-facet data; late stress uses symmetric log color with0.02MPa linear core.",
+    "source": "data/*_native_faces.npz"
+  },
+  {
+    "name": "f07_kappa_p00_native_facets",
+    "purpose": "Locate local path or late stress variations on genuine3D fracture faces.",
+    "observation": "Spatial heterogeneity is resolved per native facet; orientation differs between supplied geometries.",
+    "caveat": "z aspect exaggerated for visibility; fixed selection by facet centroid, no interpolation. Shared scales encompass pay-facet data; late stress uses symmetric log color with0.02MPa linear core.",
+    "source": "data/*_native_faces.npz"
+  },
+  {
+    "name": "f07_late_total_p00_native_facets",
+    "purpose": "Locate local path or late stress variations on genuine3D fracture faces.",
+    "observation": "Spatial heterogeneity is resolved per native facet; orientation differs between supplied geometries.",
+    "caveat": "z aspect exaggerated for visibility; fixed selection by facet centroid, no interpolation. Shared scales encompass pay-facet data; late stress uses symmetric log color with0.02MPa linear core.",
+    "source": "data/*_native_faces.npz"
+  },
+  {
+    "name": "f07_kappa_p05_native_facets",
+    "purpose": "Locate local path or late stress variations on genuine3D fracture faces.",
+    "observation": "Spatial heterogeneity is resolved per native facet; orientation differs between supplied geometries.",
+    "caveat": "z aspect exaggerated for visibility; fixed selection by facet centroid, no interpolation. Shared scales encompass pay-facet data; late stress uses symmetric log color with0.02MPa linear core.",
+    "source": "data/*_native_faces.npz"
+  },
+  {
+    "name": "f07_late_total_p05_native_facets",
+    "purpose": "Locate local path or late stress variations on genuine3D fracture faces.",
+    "observation": "Spatial heterogeneity is resolved per native facet; orientation differs between supplied geometries.",
+    "caveat": "z aspect exaggerated for visibility; fixed selection by facet centroid, no interpolation. Shared scales encompass pay-facet data; late stress uses symmetric log color with0.02MPa linear core.",
+    "source": "data/*_native_faces.npz"
+  },
+  {
+    "name": "f07_kappa_p10_native_facets",
+    "purpose": "Locate local path or late stress variations on genuine3D fracture faces.",
+    "observation": "Spatial heterogeneity is resolved per native facet; orientation differs between supplied geometries.",
+    "caveat": "z aspect exaggerated for visibility; fixed selection by facet centroid, no interpolation. Shared scales encompass pay-facet data; late stress uses symmetric log color with0.02MPa linear core.",
+    "source": "data/*_native_faces.npz"
+  },
+  {
+    "name": "f07_late_total_p10_native_facets",
+    "purpose": "Locate local path or late stress variations on genuine3D fracture faces.",
+    "observation": "Spatial heterogeneity is resolved per native facet; orientation differs between supplied geometries.",
+    "caveat": "z aspect exaggerated for visibility; fixed selection by facet centroid, no interpolation. Shared scales encompass pay-facet data; late stress uses symmetric log color with0.02MPa linear core.",
+    "source": "data/*_native_faces.npz"
+  },
+  {
+    "name": "f08_same_pressure_mechanical_contribution",
+    "purpose": "Test how evolving exterior equivalent forces affect native fracture normal loading at identical pressure.",
+    "observation": "Evaluate sign and support from mechanically equilibrated conditional comparisons, including dependence on control-domain size.",
+    "caveat": "Actual committed friction history is conditioned at each snapshot; not a complete alternative production history. Bands are spatial ranges, not confidence intervals.",
+    "source": "mechanical_controls/summary.csv"
+  },
+  {
+    "name": "f09_mechanical_control_hydraulic_effect",
+    "purpose": "Connect controlled normal-load changes to aperture/conductivity at the same pressure.",
+    "observation": "The mechanical sign need not match a naive stronger-arching-means-more-closure narrative.",
+    "caveat": "C remains a local conductivity diagnostic; these are not production-rate differences. Domain sizes define different reference questions.",
+    "source": "mechanical_controls/summary.csv"
+  }
+]
