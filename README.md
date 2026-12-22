@@ -7,7 +7,7 @@
 
 [下载整稿 Word v16](https://github.com/JasperHoang/tongji-phd-thesis/releases/download/thesis-2026-12-22/thesis-v16.docx)　·　[阅读整稿 PDF，276 页](thesis/thesis-v16.pdf)　·　[第二章独立稿 v19](thesis/ch02/chapter-2-v19.docx)　·　[本次版本及附件](https://github.com/JasperHoang/tongji-phd-thesis/releases/tag/thesis-2026-12-22)
 
-> **整篇通读用 v16，修改第二章用 v19。** 完整稿 v16 于 11 月 22 日导出。第二章后来单独修订，尚未合回整稿。第三章 12 月补充的算法和图版单列保存。本文为研究工作稿，留待审阅。
+> **整篇通读用 v16，修改第二章用 v19，第六章请同时参照[第 6.3 节释义修订稿](thesis/ch06/chapter-6-section-6.3.docx)。** 完整稿 v16 于 11 月 22 日导出，未合入上述两份独立修订。第三章 12 月补充的算法和图版单列保存。本文为研究工作稿，留待审阅。
 
 ## 七章正文
 
@@ -15,7 +15,7 @@
 
 | 章 | 研究内容与分章 PDF | 正文页 | 可编辑稿和配套资料 |
 |---|---|---:|---|
-| 一 | [绪论](thesis/pdf/ch01.pdf) | 1–14 | [独立稿 v10](thesis/ch01/introduction-v10.docx) · [技术路线图](thesis/ch01/roadmap.png) |
+| 一 | [绪论](thesis/pdf/ch01.pdf) | 1–14 | [独立稿 v10](thesis/ch01/introduction-v10.docx) · [整稿技术路线图](thesis/ch01/roadmap-v16.png) |
 | 二 | [二维层状非均质储层 PL3D 数值失效机理与稳定性研究](thesis/pdf/ch02.pdf) | 15–48 | [独立稿 v19](thesis/ch02/chapter-2-v19.docx) · [流程图](thesis/ch02/figures) · [算例核查](thesis/ch02/checks) |
 | 三 | [分层储层工程甜点与地质甜点的有效匹配机制研究](thesis/pdf/ch03.pdf) | 49–108 | [第二、三章 v16](thesis/ch02-03/chapters-2-3-v16.docx) · [产能代码](thesis/ch03/productivity) · [双甜点图版](thesis/ch03/quadrants) |
 | 四 | [受限井场下多簇压裂裂缝弯曲扩展行为与合成微地震响应研究](thesis/pdf/ch04.pdf) | 109–129 | [独立稿 v2](thesis/ch04/chapter-4-v2.docx) · [合成微地震算法](thesis/ch04/microseismic) · [XSite 理论译读](thesis/ch04/xsite-theory.docx) |
@@ -28,7 +28,7 @@
 ## 从结果追到计算
 
 - **数值稳定性与选层**　先看[第二章数值问题](docs/01_numerical_problems.md)和[第三章预测流程](docs/02_prediction_workflow.md)，再查看 [v16 图表数据](v16-results/chapters)和[对照计算](v16-results/simulations)。[网格建模](thesis/ch03/productivity/code/productivity/model.py)与[产能求解入口](thesis/ch03/productivity/code/productivity/run_productivity.py)均在[九个源码文件的下载包](thesis/ch03/productivity.zip)中。
-- **双甜点评价**　[12 月 21 日四象限图版](thesis/ch03/quadrants/四象限图版与算例.pdf)使用 90 s 零滤失基准组中的 106 个位置。[离线讲解包](thesis/ch03/quadrants.zip)附图件、数据和讲稿。[期刊衍生研究](thesis/ch03/related-study)采用 120 s 分层滤失等计算资料，两组统计口径应分开。
+- **双甜点评价**　[12 月 21 日四象限图版](thesis/ch03/quadrants/四象限图版与算例.pdf)使用 90 s 零滤失基准组中的 106 个位置。[五份输入文件](thesis/ch03/quadrants/inputs.csv)已按校验值对应至仓库路径。[离线讲解包](thesis/ch03/quadrants.zip)附图件、数据和讲稿。[期刊衍生研究](thesis/ch03/related-study)采用 120 s 分层滤失等计算资料，两组统计口径应分开。
 - **弯曲扩展与曲面重构**　由[合成微地震脚本](thesis/ch04/microseismic/ms_simulator_cn_checked.py)进入第四章。第五章可查 [24 组点云](thesis/ch05/fracrecon3d/data/xsite)、[STL 和 VTK 曲面](thesis/ch05/fracrecon3d/data/recon_outputs)与 [SEM 路径表](thesis/ch05/sem/full_output_2547538888/Table_SEM_paths.csv)。SEM 在本文指结构方程模型。
 - **衰竭与导流能力**　查看[24 组计算输入](thesis/ch06/batch/inputs)、[逐簇时程](thesis/ch06/stress-paths/case_cluster_history.csv)和[离线研究网页](thesis/ch06/stress-paths/research_results.html)。[应力路径与三维数据包](https://github.com/JasperHoang/tongji-phd-thesis/releases/download/thesis-2026-12-22/ch06-stress-paths.zip)含 24 组原生裂缝面结果、12 组对照与 24 份 VTP 文件。
 
