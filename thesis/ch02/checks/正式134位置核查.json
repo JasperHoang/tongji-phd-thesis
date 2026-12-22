@@ -1,0 +1,55 @@
+{
+  "n": 134,
+  "方法": {
+    "area_floor_continuation": 20,
+    "recovery_front_pause": 56,
+    "fresh_front_pause": 40,
+    "pilot_front_pause": 1,
+    "same_operator_linear_fallback_nonlinear20_area_floor_continuation": 4,
+    "native6_front_pause_area_floor_continuation": 2,
+    "original": 2,
+    "domain_extended_area_floor_fresh": 5,
+    "shared_edge_terminal_boundary_limited_continuation": 1,
+    "shared_edge_front_pause_area_floor_continuation": 1,
+    "boundary_limited_area_floor_continuation": 2
+  },
+  "有暂缓": 131,
+  "边界暂缓": 3,
+  "全134_暂缓四分位及最大_s": [
+    2.085828421092825,
+    17.138933073181423,
+    29.491175965488228,
+    76.0469170466749
+  ],
+  "有暂缓的131_四分位及最大_s": [
+    2.8500189473951996,
+    17.350570766148778,
+    30.202348306651757,
+    76.0469170466749
+  ],
+  "超60秒_位置": [
+    "u000",
+    "u001",
+    "u002",
+    "u003",
+    "u004",
+    "u005",
+    "u006",
+    "u007",
+    "u008",
+    "u009",
+    "u010",
+    "u011",
+    "u012",
+    "u013",
+    "u014",
+    "u015",
+    "u016",
+    "u017",
+    "u018"
+  ],
+  "终态误差最大": 1.0140602557107744e-08,
+  "历史误差最大": 3.649854583335121e-08,
+  "历史最低绝对压力_MPa": 0.07138390863709133,
+  "局部残差比最大": 0.0009501507299250685
+}
