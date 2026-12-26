@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "accepted_frames": 149,
+  "last_time_s": 107.63801073932795,
+  "baseline_sha256": "cc449e6ae8fb47369f85488611adb6894f40aa0861d8b1117331cfeadef8eccf",
+  "log_sha256": "d1bfe4872d5220bf0549e0b43d21ce2a3554af1f693543ae91a3b2f41481c256",
+  "invalid_cast_warnings": 2,
+  "timestep_limit_warnings": 1,
+  "fields_finite_everywhere": [
+    "w",
+    "pFluid",
+    "pNet",
+    "Ffront",
+    "LkOff",
+    "v",
+    "FillF",
+    "sgndDist"
+  ],
+  "arrival_times_finite_on_respective_support": true,
+  "signed_distance_finite_on_inversion_ribbon": true,
+  "nonfinite_masks_unchanged": true,
+  "preexisting_nonfinite_counts": {
+    "Tarrival": 22100,
+    "TarrvlZrVrtx": 21748,
+    "implicit_inversion_sgndDist": 22916
+  },
+  "note": "Checks cover numerical arrays of each accepted fracture state. The warning trace alone does not identify the temporary array giving rise to the cast."
+}

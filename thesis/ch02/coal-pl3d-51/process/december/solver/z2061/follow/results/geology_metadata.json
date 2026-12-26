@@ -1,0 +1,47 @@
+{
+  "provider": "tabulated_layered",
+  "mode": "logging_constrained_conditional_scenario",
+  "source_files": [
+    {
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\inputs\\heterogeneous_q030\\stress_field.npz",
+      "sha256": "02a18b9d966028a3a119c47feefd41b2f021d669a5c4101db5f95d152b3af38f"
+    }
+  ],
+  "coordinates": {
+    "x_m": [
+      -120.0,
+      120.0
+    ],
+    "relative_depth_m": [
+      1890.0,
+      2160.0
+    ],
+    "depth_reference_m": 2061.0,
+    "rule": "relative_depth_m = fixed mesh.depth_reference_m - PyFrac_y_m"
+  },
+  "stress_rule": "layer.stress_pa + bilinear(background) - layer.stress_background_reference_pa",
+  "interpolation": "Background only; sharp layer offsets applied after interpolation; no extrapolation.",
+  "units": {
+    "coordinates": "m",
+    "stress": "Pa",
+    "toughness": "Pa sqrt(m)",
+    "carter": "m/sqrt(s)"
+  },
+  "uniform_elasticity": {
+    "young_modulus_pa": 11383333333.333332,
+    "poisson_ratio": 0.2849666666666666
+  },
+  "scenario_assumptions": {
+    "stress": "Exact original layer baseline plus frozen global 8m/1.5m residual, nominal SD0.8MPa",
+    "fine_scale_evidence": "Synthetic correlated scenario, not measured coal data",
+    "randomization": "One global frozen field, never resampled per perforation"
+  },
+  "source_proxy_approved_for_solver": false,
+  "scope": "Conditional exploratory simulation authorized by user; not field calibration or source-data approval.",
+  "material_sampling": "cellwise",
+  "tip_toughness_rule": "Stock local ribbon-cell Kprime array on a fixed grid. Frozen cellwise arrays are resampled after stock checkpoint material refresh. Spatial K is a discretization approximation requiring refinement.",
+  "solver_Kprime_range": [
+    1914922.945926877,
+    1914922.945926877
+  ]
+}

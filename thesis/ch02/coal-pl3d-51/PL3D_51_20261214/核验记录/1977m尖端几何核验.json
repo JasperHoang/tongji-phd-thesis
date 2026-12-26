@@ -1,0 +1,185 @@
+{
+  "passed": true,
+  "source": "G:\\thesis_code\\\u53ef\u538b\u6027\u6307\u6570\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\step_001\\native_outer\\map_005",
+  "source_sha256": "7164215d8f6281f5f8694fbafa8e4e15c737b95244e2d4b519d928ddc6bf2c24",
+  "proof_sha256": "d74c4d0d4496dcef44fbf8268cc1ca1789c3ee67a483d01fd39f83e5f1ade4ed",
+  "notes": "Order 48 is a diagnostic only. State uses unchanged order 32.",
+  "records": [
+    {
+      "first_wetting_verification": {
+        "original_slab_sha256": "361ba9d9c2001b02cb1e9038b0dc7efb2bfb4183968229cfd7bd3ce50bd98d24",
+        "triangles": 2,
+        "zero_previous_area": true,
+        "old_time_s": 89.16442042689269,
+        "actual_dt_s": 0.11196794965256629,
+        "carter_limit_m3": 9.560886922395875e-08,
+        "actual_leakoff_m3": 9.560886922395875e-08
+      },
+      "parent": 9900,
+      "node": 1,
+      "map": "G:\\thesis_code\\\u53ef\u538b\u6027\u6307\u6570\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\step_001\\native_outer\\map_005",
+      "applied_volume_m3": 4.701418913771469e-06,
+      "imposed_storage_m3": 4.701418913771469e-06,
+      "order32_volume_m3": 4.701418913771469e-06,
+      "order48_volume_m3": 4.701418915920001e-06,
+      "relative_order_difference": 4.569965245428546e-10,
+      "quadrature_constant_area_m2": 0.04970164626542757,
+      "geometry_area_m2": 0.04970164626542761,
+      "max_errors_distance_boundary_projection_speed": [
+        8.98586760555986e-16,
+        9.020562075079397e-16,
+        9.020562075079397e-16,
+        8.215650382226158e-15
+      ],
+      "exact_proof_replayed": true
+    },
+    {
+      "first_wetting_verification": {
+        "original_slab_sha256": "4699be320d0242ff759ab00afd2fe3aded0f67bc87daef3c1bbd564a091d5295",
+        "triangles": 2,
+        "zero_previous_area": true,
+        "old_time_s": 89.16442042689269,
+        "actual_dt_s": 0.11196794965256629,
+        "carter_limit_m3": 1.4680077851508156e-07,
+        "actual_leakoff_m3": 1.4680077851508156e-07
+      },
+      "parent": 9901,
+      "node": 2,
+      "map": "G:\\thesis_code\\\u53ef\u538b\u6027\u6307\u6570\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\step_001\\native_outer\\map_005",
+      "applied_volume_m3": 7.267130949706178e-06,
+      "imposed_storage_m3": 7.267130949706178e-06,
+      "order32_volume_m3": 7.267130949706178e-06,
+      "order48_volume_m3": 7.267130942637989e-06,
+      "relative_order_difference": 9.726244516484643e-10,
+      "quadrature_constant_area_m2": 0.06981695012991902,
+      "geometry_area_m2": 0.06981695012991906,
+      "max_errors_distance_boundary_projection_speed": [
+        9.037909309839165e-16,
+        9.020562075079397e-16,
+        9.020562075079397e-16,
+        8.215650382226158e-15
+      ],
+      "exact_proof_replayed": true
+    },
+    {
+      "first_wetting_verification": null,
+      "parent": 10058,
+      "node": 13,
+      "map": "G:\\thesis_code\\\u53ef\u538b\u6027\u6307\u6570\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\step_001\\native_outer\\map_005",
+      "applied_volume_m3": 1.9303263861897363e-05,
+      "imposed_storage_m3": 1.9303263861897363e-05,
+      "order32_volume_m3": 1.9303263861897363e-05,
+      "order48_volume_m3": 1.9303262114343534e-05,
+      "relative_order_difference": 9.053152877822492e-08,
+      "quadrature_constant_area_m2": 0.12347863323309044,
+      "geometry_area_m2": 0.12347863323309038,
+      "max_errors_distance_boundary_projection_speed": [
+        9.43689570931383e-16,
+        9.377780978759429e-16,
+        9.445569326693715e-16,
+        8.43769498715119e-15
+      ],
+      "exact_proof_replayed": true
+    },
+    {
+      "first_wetting_verification": null,
+      "parent": 11359,
+      "node": 418,
+      "map": "G:\\thesis_code\\\u53ef\u538b\u6027\u6307\u6570\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\step_001\\native_outer\\map_005",
+      "applied_volume_m3": 1.427832849829844e-05,
+      "imposed_storage_m3": 1.427832849829844e-05,
+      "order32_volume_m3": 1.427832849829844e-05,
+      "order48_volume_m3": 1.4278317027834145e-05,
+      "relative_order_difference": 8.033484809370568e-07,
+      "quadrature_constant_area_m2": 0.0768736591871604,
+      "geometry_area_m2": 0.07687365918716038,
+      "max_errors_distance_boundary_projection_speed": [
+        9.610368056911511e-16,
+        9.829745943304315e-16,
+        9.827750592494855e-16,
+        8.659739592076221e-15
+      ],
+      "exact_proof_replayed": true
+    },
+    {
+      "first_wetting_verification": null,
+      "parent": 11520,
+      "node": 483,
+      "map": "G:\\thesis_code\\\u53ef\u538b\u6027\u6307\u6570\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\step_001\\native_outer\\map_005",
+      "applied_volume_m3": 7.716547595996079e-05,
+      "imposed_storage_m3": 7.716547595996079e-05,
+      "order32_volume_m3": 7.716547595996079e-05,
+      "order48_volume_m3": 7.716524305082579e-05,
+      "relative_order_difference": 3.0183166123806148e-06,
+      "quadrature_constant_area_m2": 0.21624502763040795,
+      "geometry_area_m2": 0.21624502763040798,
+      "max_errors_distance_boundary_projection_speed": [
+        1.0076574991080278e-15,
+        9.820925191391734e-16,
+        9.992007221626409e-16,
+        9.103828801926284e-15
+      ],
+      "exact_proof_replayed": true
+    },
+    {
+      "first_wetting_verification": null,
+      "parent": 10059,
+      "node": 14,
+      "map": "G:\\thesis_code\\\u53ef\u538b\u6027\u6307\u6570\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\step_001\\native_outer\\map_005",
+      "applied_volume_m3": 7.437974324659724e-05,
+      "imposed_storage_m3": 7.437974324659724e-05,
+      "order32_volume_m3": 7.437974324659724e-05,
+      "order48_volume_m3": 7.437974319597297e-05,
+      "relative_order_difference": 6.806190824795179e-10,
+      "quadrature_constant_area_m2": 0.28362372335304814,
+      "geometry_area_m2": 0.2836237233530481,
+      "max_errors_distance_boundary_projection_speed": [
+        9.484600604903193e-16,
+        9.424642647609475e-16,
+        9.484216793098968e-16,
+        8.215650382226158e-15
+      ],
+      "exact_proof_replayed": true
+    },
+    {
+      "first_wetting_verification": null,
+      "parent": 10064,
+      "node": 19,
+      "map": "G:\\thesis_code\\\u53ef\u538b\u6027\u6307\u6570\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\step_001\\native_outer\\map_005",
+      "applied_volume_m3": 8.167058616403725e-05,
+      "imposed_storage_m3": 8.167058616403725e-05,
+      "order32_volume_m3": 8.167058616403725e-05,
+      "order48_volume_m3": 8.167058651722931e-05,
+      "relative_order_difference": 4.32459313579306e-09,
+      "quadrature_constant_area_m2": 0.30571541047886513,
+      "geometry_area_m2": 0.3057154104788653,
+      "max_errors_distance_boundary_projection_speed": [
+        9.43689570931383e-16,
+        9.460069978382745e-16,
+        9.575673587391975e-16,
+        8.326672684688674e-15
+      ],
+      "exact_proof_replayed": true
+    },
+    {
+      "first_wetting_verification": null,
+      "parent": 12504,
+      "node": 909,
+      "map": "G:\\thesis_code\\\u53ef\u538b\u6027\u6307\u6570\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\step_001\\native_outer\\map_005",
+      "applied_volume_m3": 1.4554636081930695e-06,
+      "imposed_storage_m3": 1.4554636081930695e-06,
+      "order32_volume_m3": 1.4554636081930695e-06,
+      "order48_volume_m3": 1.4554636033252188e-06,
+      "relative_order_difference": 3.344536195302903e-09,
+      "quadrature_constant_area_m2": 0.030743724153047058,
+      "geometry_area_m2": 0.030743724153047047,
+      "max_errors_distance_boundary_projection_speed": [
+        1.7728873924482969e-15,
+        1.7704924675029445e-15,
+        1.7710442487550715e-15,
+        1.5737411374061594e-14
+      ],
+      "exact_proof_replayed": true
+    }
+  ]
+}

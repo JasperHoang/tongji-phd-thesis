@@ -16,7 +16,7 @@
 | 章 | 研究内容与分章 PDF | 正文页 | 可编辑稿和配套资料 |
 |---|---|---:|---|
 | 一 | [绪论](thesis/pdf/ch01.pdf) | 1–14 | [独立稿 v10](thesis/ch01/introduction-v10.docx) · [整稿技术路线图](thesis/ch01/roadmap-v16.png) |
-| 二 | [二维层状非均质储层 PL3D 数值失效机理与稳定性研究](thesis/pdf/ch02.pdf) | 15–48 | [独立稿 v19](thesis/ch02/chapter-2-v19.docx) · [流程图](thesis/ch02/figures) · [算例核查](thesis/ch02/checks) |
+| 二 | [二维层状非均质储层 PL3D 数值失效机理与稳定性研究](thesis/pdf/ch02.pdf) | 15–48 | [独立稿 v19](thesis/ch02/chapter-2-v19.docx) · [流程图](thesis/ch02/figures) · [算例核查](thesis/ch02/checks) · [薄互层煤层 51 深度补充](thesis/ch02/coal-pl3d-51/README.md) |
 | 三 | [分层储层工程甜点与地质甜点的有效匹配机制研究](thesis/pdf/ch03.pdf) | 49–108 | [第二、三章 v16](thesis/ch02-03/chapters-2-3-v16.docx) · [产能代码](thesis/ch03/productivity) · [双甜点图版](thesis/ch03/quadrants) |
 | 四 | [受限井场下多簇压裂裂缝弯曲扩展行为与合成微地震响应研究](thesis/pdf/ch04.pdf) | 109–129 | [独立稿 v2](thesis/ch04/chapter-4-v2.docx) · [合成微地震算法](thesis/ch04/microseismic) · [XSite 理论译读](thesis/ch04/xsite-theory.docx) |
 | 五 | [非平面多簇裂缝曲面重构与形成机理研究](thesis/pdf/ch05.pdf) | 130–163 | [独立稿](thesis/ch05/chapter-5.docx) · [点云与曲面](thesis/ch05/fracrecon3d) · [结构方程模型](thesis/ch05/sem) |

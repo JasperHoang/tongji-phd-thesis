@@ -1,0 +1,108 @@
+{
+  "source_generator": "G:\\thesis_code\\Fortran转Python_sr311\\research\\petrel_chang7_heterogeneity_20261008\\generate_stress_heterogeneity.py",
+  "source_generator_sha256": "edd0a9504e9adf087177562d32330294e30c4ec668e184ce0854150e7a50b5eb",
+  "frozen_generator": "inputs/heterogeneous_q030/source_generator.py",
+  "source_layer_table": "inputs/regional_context_layers_150m.csv",
+  "source_layer_sha256": "59257b4288afce81c43d6a6dbed4e546e7bdc0df88afc85a44ed945fcb79ca84",
+  "parameters": {
+    "seed": 20260804,
+    "layer_token": 0,
+    "lc_x_m": 8.0,
+    "lc_z_m": 1.5,
+    "population_stress_sd_MPa": 0.8,
+    "parent_x_bounds_m": [
+      -152.0,
+      152.0
+    ],
+    "parent_relative_depth_bounds_m": [
+      1884.0,
+      2166.0
+    ],
+    "parent_dx_m": 0.5,
+    "parent_dz_m": 0.1,
+    "filter_mode": "constant",
+    "filter_cval": 0.0,
+    "filter_truncate": 4.0
+  },
+  "parent": {
+    "seed_token": "global-parent-v1|20260804|8|1.5|0",
+    "mixed_seed_uint64": 15593238018482158191,
+    "sigma_cells_z_x": [
+      7.5,
+      8.0
+    ],
+    "sigma_physical_z_x_m": [
+      0.75,
+      4.0
+    ],
+    "discrete_output_std_before_normalization": 0.03642174366043958,
+    "parent_shape_z_x": [
+      2821,
+      609
+    ],
+    "parent_eta_array_sha256": "4c73eee3af660fef645c00e9302a42178ce277fc98cb84ff32c231e9e774c897"
+  },
+  "physical_coordinate_convention": "x and absolute model depth in m; no B106 MD transformation",
+  "field_x_bounds_m": [
+    -120.0,
+    120.0
+  ],
+  "field_depth_bounds_m": [
+    1890.0,
+    2160.0
+  ],
+  "target_spacing_x_depth_m": [
+    0.5,
+    0.1
+  ],
+  "field_shape_depth_x": [
+    2701,
+    481
+  ],
+  "parent_guard_left_right_top_bottom_m": [
+    32.0,
+    32.0,
+    6.0,
+    6.0
+  ],
+  "correlation_definition": "Approximate interior rho(dx,dz)=exp[-(dx/8m)^2-(dz/1.5m)^2]; scales are 1/e lengths, not Gaussian kernel sigma.",
+  "normalization": "Original discrete Gaussian-kernel L2 population variance correction; no sample demeaning and no case-window normalization.",
+  "stress_rule": "layer.stress_pa + bilinear(stress_background_pa); every layer stress_background_reference_pa is zero",
+  "table_semantics": "stress_background_pa stores only the residual, not the total layered stress; sharp baseline jumps are applied after interpolation.",
+  "random_field_scope": "One continuous frozen realization across all layers and all 51 injection windows.",
+  "new_realization": true,
+  "new_realization_reason": "Same B106 method/seed token on a new coal physical domain; original B106 values are not stretched or duplicated.",
+  "nominal_population_residual_sd_pa": 800000.0,
+  "statistics_pa": {
+    "whole_field_residual": {
+      "mean": 25112.626986533855,
+      "std_ddof0": 803632.6036936733,
+      "min": -3441587.448120117,
+      "max": 3368564.6057128906
+    },
+    "scanned_interior_residual": {
+      "mean": 20157.41125118457,
+      "std_ddof0": 817967.0834178313,
+      "min": -2822123.336791992,
+      "max": 3368564.6057128906
+    },
+    "whole_field_total": {
+      "mean": 38596678.71362111,
+      "std_ddof0": 1965627.156030707,
+      "min": 31085938.07220459,
+      "max": 44489507.86590576
+    }
+  },
+  "empirical_correlation_scanned_interior": {
+    "x_lag8m": 0.40695168392380987,
+    "depth_lag1p5m": 0.40203554890741566,
+    "theoretical_1e": 0.36787944117144233
+  },
+  "parent_file": "inputs/heterogeneous_q030/random_field_parent.npz",
+  "parent_sha256": "c04deb72e1904155ca3eaeeb4d02376c746837e8a4bed2bfd72cbe4c7470bc96",
+  "field_file": "inputs/heterogeneous_q030/stress_field.npz",
+  "field_sha256": "02a18b9d966028a3a119c47feefd41b2f021d669a5c4101db5f95d152b3af38f",
+  "added_fine_scale_is_synthetic": true,
+  "field_calibrated": false,
+  "scope": "User-requested exploratory 2D heterogeneity, not additional measured coal data."
+}

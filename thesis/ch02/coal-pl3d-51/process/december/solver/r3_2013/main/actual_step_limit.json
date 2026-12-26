@@ -1,0 +1,48 @@
+{
+  "maximum_s": 0.155,
+  "every_actual_attempt_capped": true,
+  "events": [
+    {
+      "old_time_s": 48.62089926678554,
+      "native_proposed_dt_s": 0.155,
+      "forwarded_dt_s": 0.155,
+      "returned_status": 1,
+      "actual_returned_duration_s": 0.15500000000000114
+    },
+    {
+      "old_time_s": 48.775899266785544,
+      "native_proposed_dt_s": 0.155,
+      "forwarded_dt_s": 0.155,
+      "returned_status": 1,
+      "actual_returned_duration_s": 0.15500000000000114
+    },
+    {
+      "old_time_s": 48.930899266785545,
+      "native_proposed_dt_s": 0.155,
+      "forwarded_dt_s": 0.155,
+      "returned_status": 3
+    },
+    {
+      "old_time_s": 48.930899266785545,
+      "native_proposed_dt_s": 0.0775,
+      "forwarded_dt_s": 0.0775,
+      "returned_status": 1,
+      "actual_returned_duration_s": 0.07750000000000057
+    },
+    {
+      "old_time_s": 49.008399266785545,
+      "native_proposed_dt_s": 0.155,
+      "forwarded_dt_s": 0.155,
+      "returned_status": 1,
+      "actual_returned_duration_s": 0.12105169287246298
+    },
+    {
+      "old_time_s": 49.12945095965801,
+      "native_proposed_dt_s": 0.12105169287246298,
+      "forwarded_dt_s": 0.12105169287246298,
+      "returned_status": 1,
+      "actual_returned_duration_s": 0.12105169287246298
+    }
+  ],
+  "successful_duration_checked": true
+}

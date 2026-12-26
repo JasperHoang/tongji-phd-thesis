@@ -1,0 +1,25 @@
+{
+  "maximum_s": 0.675,
+  "every_actual_attempt_capped": true,
+  "events": [
+    {
+      "old_time_s": 51.41519084662925,
+      "native_proposed_dt_s": 0.675,
+      "forwarded_dt_s": 0.675,
+      "returned_status": 1,
+      "actual_returned_duration_s": 0.6749999999999972
+    },
+    {
+      "old_time_s": 52.09019084662925,
+      "native_proposed_dt_s": 0.675,
+      "forwarded_dt_s": 0.675,
+      "returned_status": 5
+    },
+    {
+      "old_time_s": 52.09019084662925,
+      "native_proposed_dt_s": 0.3375,
+      "forwarded_dt_s": 0.3375
+    }
+  ],
+  "successful_duration_checked": true
+}

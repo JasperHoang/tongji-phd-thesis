@@ -1,0 +1,41 @@
+{
+  "independent_prefix_checks_passed": true,
+  "steps": [
+    {
+      "depth": 2067,
+      "time_s": 100.05737175352431,
+      "elapsed_s": 99.71288342331903,
+      "dt": 0.08370437387731045,
+      "added_m3": 3.533036500898149,
+      "raw": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2067\\direct\\capture\\accepted_states\\output_000001.npz",
+      "sha256": "9e229619daa90cb7e75daf04eb1441e57de92eb4138489edf1fac703f70c5efb",
+      "geometry_passed": true,
+      "front_retreat_m2": 0.0,
+      "min_p_pa": 1.0,
+      "width_R": 0.09073604733266448,
+      "step_mass_rel": 4.9315684927122206e-15,
+      "cumulative_mass_rel": 1.899127153082166e-12,
+      "volume": 3.4134690891458863,
+      "leakoff": 0.1294193412078949
+    },
+    {
+      "depth": 2067,
+      "time_s": 100.14107612740162,
+      "elapsed_s": 99.79658779719634,
+      "dt": 0.08370437387731045,
+      "added_m3": 3.5999999999999974,
+      "raw": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2067\\direct\\capture\\accepted_states\\output_000002.npz",
+      "sha256": "5bb8f4d4d06534c5928020b78adcd51cefa9b2d43949c2a03f1ad9cdb6a206fa",
+      "geometry_passed": true,
+      "front_retreat_m2": 0.0,
+      "min_p_pa": 1.0,
+      "width_R": 0.7428789830454627,
+      "step_mass_rel": 2.6497235334950975e-14,
+      "cumulative_mass_rel": 1.8893633916704894e-12,
+      "volume": 3.4802838415858335,
+      "leakoff": 0.12956808786970414
+    }
+  ],
+  "reached_volume": true,
+  "terminal_audit": "separate"
+}

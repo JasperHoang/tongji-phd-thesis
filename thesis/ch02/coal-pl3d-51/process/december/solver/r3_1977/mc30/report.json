@@ -1,0 +1,137 @@
+{
+  "case_id": "z1977",
+  "status": "bounded_original_continuation_finished",
+  "native_attempts": 1,
+  "actual_extended_maps": 5,
+  "accepted_steps": 1,
+  "checkpoint_commits": 1,
+  "automatic_formal_launch": false,
+  "source_time_s": 89.16442042689269,
+  "rate_m3_s": 0.8,
+  "steps": [
+    {
+      "step": 1,
+      "status": "original_checks_passed_atomic_committed",
+      "source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\earlyD\\accepted_step_003",
+      "source_manifest_sha256": "26d87be0229f03ca6759a20cc4f036f5d4b08c266851e20da060199b97d915fd",
+      "source_time_s": 89.16442042689269,
+      "step_contract": {
+        "maximum_requested_dt_s": 0.114,
+        "source_manifest_sha256": "26d87be0229f03ca6759a20cc4f036f5d4b08c266851e20da060199b97d915fd",
+        "previous_accepted_dt_s": 0.114,
+        "previous_accepted_dt_hex": "0x1.d2f1a9fbe76c9p-4",
+        "requested_dt_s": 0.11196794965256629,
+        "requested_dt_hex": "0x1.ca9ee79f53c00p-4",
+        "requested_factor": 0.9821749969523358,
+        "expected_scheduled_dt_s": 0.11196794965256629,
+        "expected_scheduled_dt_hex": "0x1.ca9ee79f53c00p-4",
+        "old_time_s": 89.16442042689269,
+        "expected_end_time_s": 89.27638837654526,
+        "next_original_target_s": 89.27638837654526,
+        "expected_original_scheduler_cap": false,
+        "original_rate_m3_s": 0.8,
+        "seed_time_s": 0.344488330205279,
+        "seed_volume_m3": 0.009851929462360718,
+        "source_history_rows": 578,
+        "maximum_source_history_cumulative_relative_error": 1.6076691226613663e-13,
+        "maximum_recorded_schedule_error_m3": 0.0,
+        "original_added_m3": 3.510425640277949,
+        "prospective_added_m3": 3.6000000000000023,
+        "original_added_target_m3": 3.6,
+        "prospective_remaining_m3": -2.220446049250313e-15,
+        "old_volume_m3": 3.38602166200206,
+        "old_cumulative_leakoff_m3": 0.13425590773823018,
+        "no_frozen_F_width_pressure_or_velocity_scaling": true
+      },
+      "actual_dt_s": 0.11196794965256629,
+      "actual_map_dt_s": [
+        0.11196794965256629,
+        0.11196794965256629,
+        0.11196794965256629,
+        0.11196794965256629,
+        0.11196794965256629
+      ],
+      "actual_extended_maps": 5,
+      "committed": true,
+      "native_status": 1,
+      "native_outer_complete": true,
+      "exploratory_input_events": [
+        {
+          "action": "actual_fresh_candidate_to_original_outer",
+          "R": 341.3858317110532,
+          "actual_map": 1,
+          "accepted_steps": 0,
+          "checkpoint_commits": 0
+        },
+        {
+          "action": "actual_fresh_candidate_to_original_outer",
+          "R": 42.293847742275865,
+          "actual_map": 2,
+          "accepted_steps": 0,
+          "checkpoint_commits": 0
+        },
+        {
+          "action": "actual_fresh_candidate_to_original_outer",
+          "R": 6.003768651051416,
+          "actual_map": 3,
+          "accepted_steps": 0,
+          "checkpoint_commits": 0
+        },
+        {
+          "action": "actual_fresh_candidate_to_original_outer",
+          "R": 1.0446551847997116,
+          "actual_map": 4,
+          "accepted_steps": 0,
+          "checkpoint_commits": 0
+        },
+        {
+          "action": "actual_fresh_candidate_to_original_outer",
+          "R": 0.1371996506749247,
+          "actual_map": 5,
+          "accepted_steps": 0,
+          "checkpoint_commits": 0
+        }
+      ],
+      "unaccepted_candidate": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\step_001\\complete_unaccepted_candidate.npz",
+        "sha256": "a66d38051f51f62aee7f7162cf80f025406b6a653603cf70379481bc92d8104e",
+        "array_count": 3130,
+        "schema_sha256": "16bbbfe56952f7be5b18fe24bc83620389fe641a740d4cde77f17dfcd1f08030",
+        "roundtrip_passed": true
+      },
+      "native_complete_candidate_archived_before_audits": true,
+      "all_original_nine_passed": true,
+      "independent_cumulative_passed": true,
+      "proposed_checkpoint": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\accepted_step_001",
+      "manifest_sha256": "196efe2f90c5755583124eac0cc02f722484f72afef1a7dd09f632099645987f",
+      "history_row": {
+        "time_s": 89.27638837654526,
+        "elapsed_from_seed_s": 88.93190004633998,
+        "length_m": 78.61831335506461,
+        "height_m": 24.30793322329597,
+        "top_depth_m": 1962.0383204529649,
+        "bottom_depth_m": 1986.3462536762609,
+        "area_m2": 1450.3285060077174,
+        "volume_m3": 3.475357241447051,
+        "leakoff_m3": 0.1344946880152514,
+        "pumped_since_seed_m3": 3.6000000000000023,
+        "expected_volume_m3": 3.4753572414471114,
+        "mass_relative_error": 1.6730916868549697e-14,
+        "max_aperture_mm": 6.751660268850187,
+        "source_net_pressure_mpa": 2.2306553588975144,
+        "n_crack_cells": 3049,
+        "n_closed_cells": 2,
+        "last_step_closed_leakoff_m3": 1.9216225988176253e-07,
+        "finite_fields": true,
+        "nonnegative_aperture": true,
+        "boundary_clear": true
+      }
+    }
+  ],
+  "latest_committed_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\accepted_step_001",
+  "latest_committed_manifest_sha256": "196efe2f90c5755583124eac0cc02f722484f72afef1a7dd09f632099645987f",
+  "terminal_reached": true,
+  "cleanup_errors": [],
+  "wall_s": 323.875,
+  "protected_sources_unchanged": true
+}

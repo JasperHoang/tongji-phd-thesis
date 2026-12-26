@@ -1,0 +1,340 @@
+{
+  "passed": true,
+  "run": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2061\\r2\\bal",
+  "local_initializations": 28,
+  "pressure_maps": 36,
+  "checked_full_states": 8,
+  "states": [
+    {
+      "sha256": "45e558c4f9ad8f7f1260128454ff97aa785198a539a1e59673cc9638526c9016",
+      "time_s": 109.80678675400037,
+      "limited_ids": [
+        9083,
+        9084
+      ],
+      "leakoff_m3": [
+        4.445155014630817e-09,
+        4.348314136133837e-08
+      ],
+      "fluid_pressure_pa": [
+        1.0,
+        0.9999999925494194
+      ],
+      "raw_ehl_certificate": {
+        "call": 5,
+        "iteration": 0,
+        "old_time_s": 108.83026256485579,
+        "dt_s": 0.976524189144588,
+        "limited_ids": [
+          9083,
+          9084
+        ],
+        "new_negative_ids": [],
+        "release_ids": [],
+        "infeasible_storage_ids": [],
+        "minimum_fluid_pressure_pa": 0.9999999925494194,
+        "arithmetic_volume_tolerance_m3": 5.684341886080802e-14,
+        "pressure_clipped": false,
+        "accepted_EHL_return": true,
+        "actual_leakoff_m3": 0.0016718037193189134,
+        "potential_leakoff_m3": 0.001671919972127438,
+        "minimum_constrained_leakoff_m3": 4.445155014630817e-09,
+        "constrained_mass_residual_max_abs_m3": 0.0
+      }
+    },
+    {
+      "sha256": "dac1bbf4ec4eb53c5e21e6091c3dafee8c9ef02afc0ab73e6f5d2f4a4abb2665",
+      "time_s": 110.78331094314495,
+      "limited_ids": [
+        9083,
+        9084
+      ],
+      "leakoff_m3": [
+        2.6171749316377914e-09,
+        6.008303885498436e-10
+      ],
+      "fluid_pressure_pa": [
+        1.0,
+        1.0
+      ],
+      "raw_ehl_certificate": {
+        "call": 9,
+        "iteration": 0,
+        "old_time_s": 109.80678675400037,
+        "dt_s": 0.976524189144588,
+        "limited_ids": [
+          9083,
+          9084
+        ],
+        "new_negative_ids": [],
+        "release_ids": [],
+        "infeasible_storage_ids": [],
+        "minimum_fluid_pressure_pa": 1.0,
+        "arithmetic_volume_tolerance_m3": 5.684341886080802e-14,
+        "pressure_clipped": false,
+        "accepted_EHL_return": true,
+        "actual_leakoff_m3": 0.0016851115517034047,
+        "potential_leakoff_m3": 0.0016852612843825969,
+        "minimum_constrained_leakoff_m3": 6.008303885498436e-10,
+        "constrained_mass_residual_max_abs_m3": 0.0
+      }
+    },
+    {
+      "sha256": "1ecf7e3092e774259668d01bba7b951500740f131a9a4d949f7b5f00fed143d7",
+      "time_s": 111.75983513228954,
+      "limited_ids": [
+        9083,
+        9084
+      ],
+      "leakoff_m3": [
+        1.4248535549196037e-09,
+        2.0280107321915293e-10
+      ],
+      "fluid_pressure_pa": [
+        1.0,
+        1.0
+      ],
+      "raw_ehl_certificate": {
+        "call": 13,
+        "iteration": 0,
+        "old_time_s": 110.78331094314495,
+        "dt_s": 0.976524189144588,
+        "limited_ids": [
+          9083,
+          9084
+        ],
+        "new_negative_ids": [],
+        "release_ids": [],
+        "infeasible_storage_ids": [],
+        "minimum_fluid_pressure_pa": 1.0,
+        "arithmetic_volume_tolerance_m3": 5.684341886080802e-14,
+        "pressure_clipped": false,
+        "accepted_EHL_return": true,
+        "actual_leakoff_m3": 0.001698998795696478,
+        "potential_leakoff_m3": 0.0016991409429661054,
+        "minimum_constrained_leakoff_m3": 2.0280107321915293e-10,
+        "constrained_mass_residual_max_abs_m3": 0.0
+      }
+    },
+    {
+      "sha256": "1584f71ac5f835fd2bf1114677fc2836ade761829bf6c33c9cba6ab12beec2c7",
+      "time_s": 112.73635932143412,
+      "limited_ids": [
+        9083,
+        9084
+      ],
+      "leakoff_m3": [
+        6.86936897179276e-10,
+        4.4021562912865865e-11
+      ],
+      "fluid_pressure_pa": [
+        1.0,
+        1.0
+      ],
+      "raw_ehl_certificate": {
+        "call": 18,
+        "iteration": 0,
+        "old_time_s": 111.75983513228954,
+        "dt_s": 0.976524189144588,
+        "limited_ids": [
+          9083,
+          9084
+        ],
+        "new_negative_ids": [],
+        "release_ids": [],
+        "infeasible_storage_ids": [],
+        "minimum_fluid_pressure_pa": 1.0,
+        "arithmetic_volume_tolerance_m3": 5.684341886080802e-14,
+        "pressure_clipped": false,
+        "accepted_EHL_return": true,
+        "actual_leakoff_m3": 0.0017063211987525465,
+        "potential_leakoff_m3": 0.0017064565571772697,
+        "minimum_constrained_leakoff_m3": 4.4021562912865865e-11,
+        "constrained_mass_residual_max_abs_m3": 0.0
+      }
+    },
+    {
+      "sha256": "3fe7e8e1588b50d4e2273890d6155c11a2f0017f3e770a7d876f9392b6759549",
+      "time_s": 113.7128835105787,
+      "limited_ids": [
+        9083,
+        9084
+      ],
+      "leakoff_m3": [
+        3.235417512530787e-10,
+        4.080359390494895e-12
+      ],
+      "fluid_pressure_pa": [
+        1.0,
+        1.0
+      ],
+      "raw_ehl_certificate": {
+        "call": 23,
+        "iteration": 0,
+        "old_time_s": 112.73635932143412,
+        "dt_s": 0.976524189144588,
+        "limited_ids": [
+          9083,
+          9084
+        ],
+        "new_negative_ids": [],
+        "release_ids": [],
+        "infeasible_storage_ids": [],
+        "minimum_fluid_pressure_pa": 1.0,
+        "arithmetic_volume_tolerance_m3": 5.684341886080802e-14,
+        "pressure_clipped": false,
+        "accepted_EHL_return": true,
+        "actual_leakoff_m3": 0.0017240782108339883,
+        "potential_leakoff_m3": 0.0017242074101272713,
+        "minimum_constrained_leakoff_m3": 4.080359390494895e-12,
+        "constrained_mass_residual_max_abs_m3": 0.0
+      }
+    },
+    {
+      "sha256": "baae03929cb2f854e5fb5fd89376ccaad1c1885a49314cc7556c39ef3d8e9eba",
+      "time_s": 114.68940769972329,
+      "limited_ids": [
+        9083,
+        9084,
+        9085
+      ],
+      "leakoff_m3": [
+        1.2145222905615852e-10,
+        3.5396092819778293e-13,
+        5.5966652515700355e-08
+      ],
+      "fluid_pressure_pa": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_ehl_certificate": {
+        "call": 28,
+        "iteration": 0,
+        "old_time_s": 113.7128835105787,
+        "dt_s": 0.976524189144588,
+        "limited_ids": [
+          9083,
+          9084,
+          9085
+        ],
+        "new_negative_ids": [],
+        "release_ids": [],
+        "infeasible_storage_ids": [],
+        "minimum_fluid_pressure_pa": 1.0,
+        "arithmetic_volume_tolerance_m3": 5.684341886080802e-14,
+        "pressure_clipped": false,
+        "accepted_EHL_return": true,
+        "actual_leakoff_m3": 0.0017438610374227428,
+        "potential_leakoff_m3": 0.0017440086664167174,
+        "minimum_constrained_leakoff_m3": 3.5396092819778293e-13,
+        "constrained_mass_residual_max_abs_m3": 0.0
+      }
+    },
+    {
+      "sha256": "623addac3ccaca409b40c1cd457796f3c1f338f04e9563886dd17d736f6023da",
+      "time_s": 115.1776697942956,
+      "limited_ids": [
+        9083,
+        9084,
+        9085,
+        9088,
+        9103
+      ],
+      "leakoff_m3": [
+        4.2889556630142387e-11,
+        2.2199141141745265e-12,
+        6.176766152128284e-10,
+        1.0483871537884713e-08,
+        2.9761988384649525e-09
+      ],
+      "fluid_pressure_pa": [
+        1.0,
+        1.0,
+        1.0,
+        1.0000000009313226,
+        1.0
+      ],
+      "raw_ehl_certificate": {
+        "call": 32,
+        "iteration": 0,
+        "old_time_s": 114.68940769972329,
+        "dt_s": 0.4882620945723062,
+        "limited_ids": [
+          9083,
+          9084,
+          9085,
+          9088,
+          9103
+        ],
+        "new_negative_ids": [],
+        "release_ids": [],
+        "infeasible_storage_ids": [],
+        "minimum_fluid_pressure_pa": 1.0,
+        "arithmetic_volume_tolerance_m3": 5.684341886080802e-14,
+        "pressure_clipped": false,
+        "accepted_EHL_return": true,
+        "actual_leakoff_m3": 0.0008746056751159696,
+        "potential_leakoff_m3": 0.0008747422816912443,
+        "minimum_constrained_leakoff_m3": 2.2199141141745265e-12,
+        "constrained_mass_residual_max_abs_m3": 0.0
+      }
+    },
+    {
+      "sha256": "1ef61c7a85130fd85b62ec6440f5d0312bf5ae28f8241378531046b9cd22e0e4",
+      "time_s": 115.6659318888679,
+      "limited_ids": [
+        9083,
+        9084,
+        9085,
+        9088,
+        9103
+      ],
+      "leakoff_m3": [
+        7.816583289148179e-11,
+        2.0251433085703945e-11,
+        4.1203850065553324e-10,
+        1.6192827287408932e-08,
+        1.0250217866032818e-09
+      ],
+      "fluid_pressure_pa": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "raw_ehl_certificate": {
+        "call": 36,
+        "iteration": 0,
+        "old_time_s": 115.1776697942956,
+        "dt_s": 0.4882620945723062,
+        "limited_ids": [
+          9083,
+          9084,
+          9085,
+          9088,
+          9103
+        ],
+        "new_negative_ids": [],
+        "release_ids": [],
+        "infeasible_storage_ids": [],
+        "minimum_fluid_pressure_pa": 1.0,
+        "arithmetic_volume_tolerance_m3": 5.684341886080802e-14,
+        "pressure_clipped": false,
+        "accepted_EHL_return": true,
+        "actual_leakoff_m3": 0.000877197267938582,
+        "potential_leakoff_m3": 0.0008773459355266252,
+        "minimum_constrained_leakoff_m3": 2.0251433085703945e-11,
+        "constrained_mass_residual_max_abs_m3": 0.0
+      }
+    }
+  ],
+  "hashes": {
+    "warm_supply.py": "6a9ba01a30b68dcb80858bc5ab96caaf606e0f3478af74652c0547562ce0b307",
+    "direct_front.py": "3058f76a13d1257a258d34accfdc76dc894ce38394d8850fee8db196d0ffcbe8",
+    "warm_continue.py": "594376a8abaa0e0dd5c0587f49a54c07526937b2d023bf3fc16c6ee1812e0562",
+    "pressure_history.py": "1968bb3c7cd23edbd36e9d6dd309167a7438ad804de200e96541d2831d1a70b0"
+  },
+  "pressure_solver_sha256": "94ed04237ac5a1ed1bcfa552035f83149a0d938d72c7864f9b86315000d8c2f6"
+}

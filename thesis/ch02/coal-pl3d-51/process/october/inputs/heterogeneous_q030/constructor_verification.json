@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "PDE_run": false,
+  "real_constructor_probe_passed": true,
+  "actual_seed_time_s": 0.344488330205279,
+  "analytical_seed_time_s": 0.344488330205279,
+  "difference_s": 0.0,
+  "solver_target_s": 180.34448833020528,
+  "actual_post_seed_duration_s": 180.0,
+  "source_at_requested_coordinates": true,
+  "seed_elastic_traction_relative_l2": 1.9517123961794325e-16,
+  "implicit_setup_checks": {
+    "implicit": true,
+    "continuous_front": true,
+    "prefactor": true,
+    "target": true,
+    "guard": true,
+    "scheduler": true,
+    "active_index": true,
+    "strict_final": true,
+    "remeshing_disabled": true,
+    "elastic_kernel_r0": true,
+    "default_adaptive_refinement": true
+  },
+  "sources_unchanged": true,
+  "field_figure_visual_check": "Three-panel absolute-depth baseline/total/residual image inspected; layer baseline is sharp, lateral and vertical residuals visible, scales and synthetic-source note present."
+}

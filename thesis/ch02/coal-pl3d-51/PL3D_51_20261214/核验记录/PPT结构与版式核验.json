@@ -1,0 +1,205 @@
+{
+  "schemaVersion": "presentation-finalization.v1",
+  "finalSha256": "83a8f936407a9aebaf8a4d5138446cbb5e8a83e45c85d91cf91681f0e5fd3c1a",
+  "byteCount": 4152494,
+  "packageIntegrity": {
+    "chart_count": 0,
+    "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+    "finding_count": 0,
+    "findings": [],
+    "notes_parts_skipped": 1,
+    "relationship_part_count": 21,
+    "slide_count": 1,
+    "status": "pass",
+    "exitCode": 0,
+    "findingCount": 0,
+    "warnings": []
+  },
+  "presentationLayout": {
+    "finding_count": 0,
+    "findings": [],
+    "font_policy": {
+      "chart_workbook_text_uses": {},
+      "checked_text_script_count": 43,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "observed_font_use_counts": {
+        "Arial": 41,
+        "Times New Roman": 2
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    },
+    "semantic_headings_checked_by_slide": {
+      "1": 3
+    },
+    "slide_count": 1,
+    "slide_size_in": [
+      13.3333,
+      7.5
+    ],
+    "speaker_notes_slides_checked": 1,
+    "subtitle_rules": {
+      "checked_slides": 1,
+      "matched_rules": [],
+      "passed": true,
+      "performed": true,
+      "template_sha256": null
+    },
+    "warning_count": 1,
+    "warnings": [
+      {
+        "kind": "object_outside_slide_boundary",
+        "object_id": "11",
+        "object_kind": "sp",
+        "slide": 1
+      }
+    ],
+    "exitCode": 0,
+    "findingCount": 0,
+    "fontPolicy": {
+      "chart_workbook_text_uses": {},
+      "checked_text_script_count": 43,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "observed_font_use_counts": {
+        "Arial": 41,
+        "Times New Roman": 2
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    }
+  },
+  "fontSelection": {
+    "basis": "reference",
+    "approvedFamilies": [
+      "Arial",
+      "Times New Roman"
+    ],
+    "scriptFonts": {},
+    "userRequestQuoteSha256": null,
+    "referenceSha256": "3e47b206f2379e304ee0518e0ef205a77bf01c98b9a5cda12574952db7704438",
+    "referenceFontsVerifiedInEncodedText": true,
+    "chart_workbook_text_uses": {},
+    "checked_text_script_count": 43,
+    "native_font_rendering_verified": false,
+    "observed_font_families": [
+      "Arial",
+      "Times New Roman"
+    ],
+    "observed_font_use_counts": {
+      "Arial": 41,
+      "Times New Roman": 2
+    },
+    "passed": true,
+    "performed": true,
+    "primary_font_families": [
+      "Arial",
+      "Times New Roman"
+    ],
+    "size_grid": {
+      "increment_pt": 0.5,
+      "nonconforming_uses": 0,
+      "passed": true,
+      "preserved_source_uses": 0
+    }
+  },
+  "firstPartyImport": {
+    "performed": true,
+    "passed": true,
+    "slideCount": 1,
+    "sha256": "83a8f936407a9aebaf8a4d5138446cbb5e8a83e45c85d91cf91681f0e5fd3c1a",
+    "runtimeNodeModules": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\node\\node_modules",
+    "nodeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe"
+  },
+  "nativeTableArithmetic": {
+    "performed": true,
+    "checked_column_count": 0,
+    "checks": [],
+    "claim_boundary": "Displayed-value arithmetic with rounding tolerance; not source-data verification.",
+    "eligible_table_count": 0,
+    "finding_count": 0,
+    "findings": [],
+    "native_table_count": 1,
+    "passed": true,
+    "schema_version": "presentation-native-table-arithmetic.v1",
+    "skipped_tables": [
+      {
+        "reason": "no_unambiguous_bottom_total",
+        "slide": 1,
+        "table": 1
+      }
+    ],
+    "slide_count": 1,
+    "warning_count": 0,
+    "warnings": []
+  },
+  "nativeChartTitles": {
+    "performed": true,
+    "checks": [],
+    "finding_count": 0,
+    "findings": [],
+    "native_chart_count": 0,
+    "native_powerpoint_verified": false,
+    "passed": true,
+    "presentation_sha256": "83a8f936407a9aebaf8a4d5138446cbb5e8a83e45c85d91cf91681f0e5fd3c1a",
+    "review_items": [],
+    "schema_version": "presentation-native-chart-titles.v1",
+    "slide_count": 1,
+    "source_text_emitted": false,
+    "unresolved_linked_title_count": 0
+  },
+  "sourceDerivedPolicyFlags": [
+    "--expected-slide-size-emu",
+    "12192000,6858000",
+    "--validate-bullet-geometry",
+    "--require-native-table-slide",
+    "1",
+    "--cover-role",
+    "none",
+    "--expected-slide-count",
+    "1",
+    "--require-semantic-heading-punctuation",
+    "--approved-font-family",
+    "Arial",
+    "--approved-font-family",
+    "Times New Roman",
+    "--check-subtitle-rules",
+    "--subtitle-rule-template",
+    "C:\\Users\\CJHoang\\Documents\\Codex\\2026-12-13\\qin\\outputs\\Buoyant_Proppant_Placement_EN.pptx"
+  ],
+  "nativeChartValidation": {
+    "detectedOwnerSlides": [],
+    "detectedChartCount": 0,
+    "targetApplication": "portable",
+    "sourceChartOwnersExplicitlyDeclared": true,
+    "validatorRan": false,
+    "passed": true
+  }
+}

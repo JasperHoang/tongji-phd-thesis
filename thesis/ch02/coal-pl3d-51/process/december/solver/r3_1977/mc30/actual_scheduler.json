@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "hook": "pyfrac.controller.attempt_time_step",
+  "targets_s": [
+    3.3444883302052792,
+    30.34448833020528,
+    60.34448833020528,
+    89.27638837654526
+  ],
+  "final_time_s": 89.27638837654526,
+  "counts": {
+    "attempt_calls": 1,
+    "capped_attempt_calls": 0,
+    "uncapped_attempt_calls": 1,
+    "wrapped_call_exceptions": 0
+  },
+  "wrapped_return_status_counts": {
+    "1": 1
+  },
+  "cap_events": [],
+  "scope": "Only the actual one-step dt argument is capped. Smaller adaptive dt, original return identity/status, state.time and arrays are unchanged. Targets are recomputed from old.time after rollback. No completion or target success is fabricated.",
+  "limits": "Stock final-time early return and retry/failure policy are unchanged. A larger retry crossing a scheduled target is unavailable and the run can fail. Controller logs/attmptedTimeStep may show the proposed rather than actual dt; this attribute is never read by the pinned solver."
+}

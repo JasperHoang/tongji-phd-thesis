@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "actual_state": "G:\\thesis_code\\\u53ef\u538b\u6027\u6307\u6570\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\accepted_step_001",
+  "native_evidence": "G:\\thesis_code\\\u53ef\u538b\u6027\u6307\u6570\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\step_001\\native_outer\\map_005\\native_transition_evidence.json",
+  "transitions": [
+    {
+      "passed_transition_U1_identity": true,
+      "physical_step_committed": true,
+      "source": "G:\\thesis_code\\\u53ef\u538b\u6027\u6307\u6570\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\step_001\\native_outer\\map_005",
+      "archived_input_sha256": "7164215d8f6281f5f8694fbafa8e4e15c737b95244e2d4b519d928ddc6bf2c24",
+      "parent": 10061,
+      "extension_parent": 9900,
+      "native_volume_m3": 0.0002160857488958442,
+      "imposed_width_m": 0.0004321714977916884,
+      "potential_Carter_m3": 8.58189024158859e-07,
+      "old_component": 11,
+      "new_component": 16,
+      "original_partial_area_m2": 0.4292037924123431,
+      "new_exact_area_m2": "1/2",
+      "earlier_shards_unchanged": 5,
+      "complete_shards": 6,
+      "physical_time_s": 89.27638837654526,
+      "original_EltsTipNew": true,
+      "no_split_merge": true,
+      "complete_disjoint_coverage": true,
+      "actual_leakoff_m3": 8.58189024158859e-07,
+      "per_slab_Carter_m3": [
+        4.701081194734307e-10,
+        1.0175111125580198e-07,
+        1.124418425386916e-07,
+        1.5785249673741098e-07,
+        2.5869069865819536e-07,
+        2.2698276684928567e-07
+      ],
+      "fluid_pressure_pa": 38359668.646319486,
+      "parent_channel_clock_s": 88.99808489759774
+    },
+    {
+      "passed_transition_U1_identity": true,
+      "physical_step_committed": true,
+      "source": "G:\\thesis_code\\\u53ef\u538b\u6027\u6307\u6570\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\step_001\\native_outer\\map_005",
+      "archived_input_sha256": "7164215d8f6281f5f8694fbafa8e4e15c737b95244e2d4b519d928ddc6bf2c24",
+      "parent": 10062,
+      "extension_parent": 9901,
+      "native_volume_m3": 0.00022535016354312352,
+      "imposed_width_m": 0.00045070032708624704,
+      "potential_Carter_m3": 8.093602309482862e-07,
+      "old_component": 12,
+      "new_component": 17,
+      "original_partial_area_m2": 0.45274931986492284,
+      "new_exact_area_m2": "1/2",
+      "earlier_shards_unchanged": 5,
+      "complete_shards": 6,
+      "physical_time_s": 89.27638837654526,
+      "original_EltsTipNew": true,
+      "no_split_merge": true,
+      "complete_disjoint_coverage": true,
+      "actual_leakoff_m3": 8.093602309482862e-07,
+      "per_slab_Carter_m3": [
+        1.465782916921781e-09,
+        1.3347785489193975e-07,
+        1.0858447437392743e-07,
+        1.503183057647195e-07,
+        2.489410211294167e-07,
+        1.6657279187136095e-07
+      ],
+      "fluid_pressure_pa": 38388655.11361408,
+      "parent_channel_clock_s": 88.97044321217888
+    }
+  ]
+}

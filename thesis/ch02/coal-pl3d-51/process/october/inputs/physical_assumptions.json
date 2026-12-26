@@ -1,0 +1,43 @@
+{
+  "title": "煤层150m二维非均质应力PL3D逐深度扫描",
+  "depth_start_m": 1950.0,
+  "depth_end_m": 2100.0,
+  "scan_step_m": 3.0,
+  "case_count": 51,
+  "target_time_s": 180.0,
+  "target_injection_duration_s": 180.0,
+  "injection_rate_m3_s": 0.03,
+  "nominal_injected_volume_m3": 5.4,
+  "time_display_mode": "elapsed_from_seed",
+  "seed_time_s": 0.344488330205279,
+  "solver_target_time_s": 180.34448833020528,
+  "initial_radius_m": 2.0,
+  "viscosity_pa_s": 0.03,
+  "young_modulus_pa": 11383333333.333332,
+  "poisson_ratio": 0.2849666666666666,
+  "solver_adapter": "code/solve_heterogeneous_case.py",
+  "numerical_method": "Existing pinned v11 implicit_incremental_contact; prefactor0.5",
+  "source_model": "inputs/regional_context_layers_150m.csv",
+  "source_sha256": "59257b4288afce81c43d6a6dbed4e546e7bdc0df88afc85a44ed945fcb79ca84",
+  "stress_field": "inputs/heterogeneous_q030/stress_field.npz",
+  "stress_field_sha256": "02a18b9d966028a3a119c47feefd41b2f021d669a5c4101db5f95d152b3af38f",
+  "stress_field_metadata": "inputs/heterogeneous_q030/field_metadata.json",
+  "stress_field_figure": "inputs/heterogeneous_q030/stress_field_overview.png",
+  "stress_correlation_x_depth_m": [
+    8.0,
+    1.5
+  ],
+  "stress_residual_population_sd_mpa": 0.8,
+  "random_seed": 20260804,
+  "field_is_shared_across_cases": true,
+  "assumptions": [
+    "57层原区域综合合成地质，非实井解释；保留原is_target_coal。",
+    "按原B106算法加入同一冻结二维非均质应力场：相关尺度8m/1.5m、标称标准差0.8MPa、种子20260804。",
+    "分层应力基线保持锐利，不跨层平滑；只对连续残差双线性插值，不逐射孔窗重抽或标准化。",
+    "新增细尺度是合成非均质情景，不代表新增煤层实测分辨率。",
+    "全域统一E/nu取150m厚度平均，KIC统一0.6MPa√m为参考假设；Carter按原层表。",
+    "上、下基线保持外延至1890/2160m；连续残差仍由全局同一母场生成。",
+    "预置2m半径M开度种子后注液180s，新增5.4m³；原NPZ时间不改，图显示种子后时长。",
+    "51例为独立起裂位置比较，未做现场物理校准；失败和提前停止保留真实状态。"
+  ]
+}

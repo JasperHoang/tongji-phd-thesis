@@ -1,0 +1,285 @@
+{
+  "passed": true,
+  "depth_m": 2064,
+  "checked_utc": "2026-12-13T13:52:42.436954+00:00",
+  "solver": "1d405d09cf41c59bb652df7f35ec2f5d276bc9c5",
+  "scipy_runtime": "1.16.3",
+  "scipy_metadata": "1.16.1",
+  "numpy": "2.3.5",
+  "python": "3.11.13 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:03:15) [MSC v.1929 64 bit (AMD64)]",
+  "source_state": {
+    "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a214\\runs\\z2064\\capture\\accepted_states\\output_000074.npz",
+    "sha256": "1725d7d39fcd96707d2ba2a2dc6cb9a861a85fc2c38baed44b93208ad85c468d",
+    "schema_sha256": "8eff0acb50c08959af3d6a41d5bf550e2a95576a236c373928c1152beff4e4eb"
+  },
+  "source_rows": 674,
+  "accepted_rows": 681,
+  "preserved_prefix": true,
+  "full_history_max_relative_balance_error": 3.827196531828404e-11,
+  "seed_time_s": 0.344488330205279,
+  "seed_volume_m3": 0.009851929462360718,
+  "postseed_time_s": 101.26322289764941,
+  "added_volume_m3": 3.5999999999999983,
+  "all_accepted_new_steps": [
+    {
+      "dt_s": 2.4999999993724487e-05,
+      "elapsed_s": 100.56001859496033,
+      "added_m3": 3.0374365578487286,
+      "time_s": 100.9045069251656,
+      "state": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2064\\baseline\\run\\capture\\accepted_states\\output_000001.npz",
+        "sha256": "de263360eb628ab58d2830cb480355c09bc2fe5b914612cb36e3d983720e5940",
+        "schema_sha256": "f335cbaa8d54b7df5dc15e5557b31e55388943b0b0ef6165dcbbc2a8dddfb919"
+      },
+      "R": 0.0638431764702713,
+      "step_balance": 4.568176305941587e-16,
+      "cumulative_balance": 7.1716459393102445e-12,
+      "receded_area_m2": 0.0
+    },
+    {
+      "dt_s": 0.1599999999999966,
+      "elapsed_s": 100.72001859496032,
+      "added_m3": 3.165436557848726,
+      "time_s": 101.0645069251656,
+      "state": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2064\\main\\run\\capture\\accepted_states\\output_000001.npz",
+        "sha256": "c22f6ce19f551a52d909c6ef36293c8d758cac04602fa0be22ab52c10ed6b8da",
+        "schema_sha256": "6171b25b7f9ad8de945ebaaab8224a12aad59be8c7630d1fe253e7a785fbeb30"
+      },
+      "R": 0.5115299688662498,
+      "step_balance": 9.0447365101658e-15,
+      "cumulative_balance": 6.873876393323866e-12,
+      "receded_area_m2": 0.0
+    },
+    {
+      "dt_s": 0.1902593498699332,
+      "elapsed_s": 100.91027794483026,
+      "added_m3": 3.3176440377446723,
+      "time_s": 101.25476627503554,
+      "state": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2064\\main\\run\\capture\\accepted_states\\output_000002.npz",
+        "sha256": "01dbb0081795589fb9c680e4f4ec1d38894c01de49f5c340512531de1adc331d",
+        "schema_sha256": "89141dc896021507ddfea9dd9402bbf0ad55f64c1ec3f4ec08b7e7152287d16a"
+      },
+      "R": 0.6859803984327567,
+      "step_balance": 9.726474795342405e-15,
+      "cumulative_balance": 6.568791377967213e-12,
+      "receded_area_m2": 0.0
+    },
+    {
+      "dt_s": 0.028499999999993975,
+      "elapsed_s": 100.93877794483025,
+      "added_m3": 3.3404440377446676,
+      "time_s": 101.28326627503553,
+      "state": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2064\\wet_entry\\run\\capture\\accepted_states\\output_000001.npz",
+        "sha256": "bb6eeebf24538589264775f688cfe4272d3b77ca04a2479ee05d5b5586e12bb7",
+        "schema_sha256": "67a51779f11526c072806e7f8e3de33240d3bd23d326edcc59a4e5e07f73c825"
+      },
+      "R": 0.4702661007839064,
+      "step_balance": 6.898371638876816e-16,
+      "cumulative_balance": 6.523425568213522e-12,
+      "receded_area_m2": 0.0
+    },
+    {
+      "dt_s": 4.999999987376214e-07,
+      "elapsed_s": 100.93877844483025,
+      "added_m3": 3.3404444377446665,
+      "time_s": 101.28326677503553,
+      "state": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2064\\wet_fine\\run\\capture\\accepted_states\\output_000001.npz",
+        "sha256": "47cd8e1d4843194b68a80cee77321f52aedce56c2f2dc77b5acb9026761594ec",
+        "schema_sha256": "c3cd3174aeb5b992f68a41146e9fa12b46729fca0fa27a8327381d92a3d614c4"
+      },
+      "R": 6.592201416082988e-09,
+      "step_balance": 4.1390224699616536e-16,
+      "cumulative_balance": 6.523027132716043e-12,
+      "receded_area_m2": 0.0
+    },
+    {
+      "dt_s": 0.20000000000000284,
+      "elapsed_s": 101.13877844483025,
+      "added_m3": 3.500444437744669,
+      "time_s": 101.48326677503553,
+      "state": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2064\\endpoint\\run\\capture\\accepted_states\\output_000001.npz",
+        "sha256": "d516fa68970d5f5cb46efde810ad1d19d9f8bde0f379e39b91109589483f4ba2",
+        "schema_sha256": "9d20c2e78feb0b7a441127bdefa55e7043530f4e5c3faa14a12e4267cdfc71f7"
+      },
+      "R": 0.7182550598652465,
+      "step_balance": 1.97170798997132e-15,
+      "cumulative_balance": 6.2238086139623e-12,
+      "receded_area_m2": 0.0
+    },
+    {
+      "dt_s": 0.12444445281916217,
+      "elapsed_s": 101.26322289764941,
+      "added_m3": 3.5999999999999983,
+      "time_s": 101.6077112278547,
+      "state": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2064\\endpoint\\run\\capture\\accepted_states\\output_000002.npz",
+        "sha256": "53b9465727c2e488db618a7f035e5a8a73a244b49e560939eed7a8d3f3e12f25",
+        "schema_sha256": "65f3bd73a246b6f20fd69a59b88d4b20f3c426c8640d4b7dc46e86cdd95783a3"
+      },
+      "R": 0.756188294392779,
+      "step_balance": 6.384623210971889e-16,
+      "cumulative_balance": 6.051548027064919e-12,
+      "receded_area_m2": 0.0
+    }
+  ],
+  "native_validation_checks": 159,
+  "external_terminal_checks": 43,
+  "native_validation": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2064\\endpoint\\run\\results\\validation.json",
+  "independent_terminal_audit": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2064\\endpoint\\run\\independent_continuation_audit.json",
+  "actual_rate_history_m3_s": [
+    {
+      "start_time_s": 0.344488330205279,
+      "rate_m3_s": 0.03
+    },
+    {
+      "start_time_s": 100.87770692516571,
+      "rate_m3_s": 0.8
+    },
+    {
+      "start_time_s": 100.90100692516648,
+      "rate_m3_s": 0.8
+    },
+    {
+      "start_time_s": 100.90263192516608,
+      "rate_m3_s": 0.8
+    },
+    {
+      "start_time_s": 100.90448192516561,
+      "rate_m3_s": 0.8
+    },
+    {
+      "start_time_s": 100.9045069251656,
+      "rate_m3_s": 0.8
+    },
+    {
+      "start_time_s": 101.25476627503554,
+      "rate_m3_s": 0.8
+    },
+    {
+      "start_time_s": 101.28326627503553,
+      "rate_m3_s": 0.8
+    },
+    {
+      "start_time_s": 101.28326677503553,
+      "rate_m3_s": 0.8
+    }
+  ],
+  "physical_time_comparable_to_constant_rate": false,
+  "max_unrelaxed_R": 0.756188294392779,
+  "minimum_pressure_Pa": 1.0,
+  "branches": [
+    "baseline",
+    "main",
+    "wet_entry",
+    "wet_fine",
+    "endpoint"
+  ],
+  "branch_commands": [
+    [
+      "launch.py",
+      "baseline",
+      "--profile"
+    ],
+    [
+      "launch.py",
+      "main",
+      "--source",
+      "first_source",
+      "--dt",
+      "0.16",
+      "--steps",
+      "4000",
+      "--experiment",
+      "anderson.py"
+    ],
+    [
+      "launch.py",
+      "wet_entry",
+      "--source",
+      "second_source",
+      "--dt",
+      "0.0285",
+      "--steps",
+      "1",
+      "--experiment",
+      "anderson.py"
+    ],
+    [
+      "launch.py",
+      "wet_fine",
+      "--source",
+      "wet_source",
+      "--dt",
+      "0.0000005",
+      "--steps",
+      "1",
+      "--experiment",
+      "anderson.py"
+    ],
+    [
+      "launch.py",
+      "endpoint",
+      "--source",
+      "closed_source",
+      "--dt",
+      "0.20",
+      "--steps",
+      "4000",
+      "--experiment",
+      "unbalanced.py"
+    ]
+  ],
+  "branch_methods": [
+    null,
+    "anderson.py",
+    "anderson.py",
+    "anderson.py",
+    "unbalanced.py"
+  ],
+  "max_new_step_relative_error": 9.726474795342405e-15,
+  "max_new_cumulative_relative_error": 7.1716459393102445e-12,
+  "final_history": {
+    "time_s": "101.6077112278547",
+    "elapsed_from_seed_s": "101.26322289764941",
+    "length_m": "80.6572217534609",
+    "height_m": "25.698456227852265",
+    "top_depth_m": "2047.0624673835482",
+    "bottom_depth_m": "2072.7609236114004",
+    "area_m2": "1492.0622382818476",
+    "volume_m3": "3.4778028019484504",
+    "leakoff_m3": "0.13204912749206343",
+    "pumped_since_seed_m3": "3.5999999999999983",
+    "expected_volume_m3": "3.4778028019702956",
+    "mass_relative_error": "6.051548027064919e-12",
+    "max_aperture_mm": "5.788850669348776",
+    "source_net_pressure_mpa": "2.6822102261655703",
+    "n_crack_cells": "3128",
+    "n_closed_cells": "13",
+    "last_step_closed_leakoff_m3": "1.152041305175974e-06",
+    "finite_fields": "True",
+    "nonnegative_aperture": "True",
+    "boundary_clear": "True"
+  },
+  "state": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2064\\endpoint\\run\\results\\state_00101.608s.npz",
+  "state_sha256": "0bdb2bafab331c20af085ade82c81da3f26274b6e64b1dbbef6ed9acb8851b94",
+  "full_state": {
+    "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2064\\endpoint\\run\\capture\\accepted_states\\output_000002.npz",
+    "sha256": "53b9465727c2e488db618a7f035e5a8a73a244b49e560939eed7a8d3f3e12f25",
+    "schema_sha256": "65f3bd73a246b6f20fd69a59b88d4b20f3c426c8640d4b7dc46e86cdd95783a3"
+  },
+  "method": "One historical continuation step, then Anderson acceleration of trial widths only, direct linear solves, original tolerances",
+  "terminal_audit_command": [
+    "H:\\miniconda3\\envs\\sr311\\python.exe",
+    "-B",
+    "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a214\\code\\audit_full_continuation.py",
+    "--run",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2064\\endpoint\\run",
+    "--require-terminal"
+  ],
+  "case_label": "equal added volume after a historical rate switch"
+}

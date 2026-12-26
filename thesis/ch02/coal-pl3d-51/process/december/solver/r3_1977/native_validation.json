@@ -1,0 +1,147 @@
+{
+  "passed": true,
+  "depth_m": 1977,
+  "history_rows": 579,
+  "terminal_qualified": true,
+  "original_nine_per_step": true,
+  "provenance": "Index of original a221 revision05 component nine_checks.json files and independent replays. No scalar pressure assigned to split parents.",
+  "source_sha256_index": {
+    "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\source\\source_sha256.json",
+    "sha256": "33d4db36a6a25fc3b2266039dea7e43a83a116d24a0545af8a042078ae0eaf91"
+  },
+  "checks_by_step": [
+    {
+      "native": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc3\\accepted_step_001\\nine_checks.json",
+        "sha256": "dbb712f610c52a5ebd4bb310a18208870979363ec6e83b51483e86ee0724b00e"
+      },
+      "cumulative": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc3\\accepted_step_001\\independent_cumulative_check.json",
+        "sha256": "c385dee5f6c3207627e3189530f54f032c9d36ab3b9e11ff50bc9172f0656958"
+      },
+      "independent": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc3\\audit_001.json",
+        "sha256": "ecc5174bab79a9cf1c2e60f4653ca57d740106e7d6a3700ef8007002e1fb11cf"
+      },
+      "committed": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc3\\accepted_step_001\\COMMITTED.json",
+        "sha256": "9100a506bfbe290b9e748109bb82ad9a3528de5c98c3f0d01555b2ed2dbe452d"
+      },
+      "passed": true
+    },
+    {
+      "native": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc6\\accepted_step_001\\nine_checks.json",
+        "sha256": "6cba510e7b330c2d32bfb87cf105f7e8922abe5db2231c46fc2a1f688e738448"
+      },
+      "cumulative": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc6\\accepted_step_001\\independent_cumulative_check.json",
+        "sha256": "dd094ed21a2a1e985adf06d2a6bde12c8114dc58899e4dae57f79ba5eed3b7f9"
+      },
+      "independent": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc6\\audit_001.json",
+        "sha256": "453dd275d5e89845be34d385c27067d8274bfcec0b7c5adda0314bb566433a63"
+      },
+      "committed": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc6\\accepted_step_001\\COMMITTED.json",
+        "sha256": "0360e599bf29a2d378293e7591d0bd5a2e4472ac715f17a3a81d6fc99f8c9540"
+      },
+      "passed": true
+    },
+    {
+      "native": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc6\\accepted_step_002\\nine_checks.json",
+        "sha256": "43e6ff1909816d8f6b6d82435ebe2111921819fecb5229aa5cb4c1301b7067a3"
+      },
+      "cumulative": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc6\\accepted_step_002\\independent_cumulative_check.json",
+        "sha256": "c9ae8090061edb2bc2ad7b7b5a8e43967c26edf28faf5db145b2ff713fc848c1"
+      },
+      "independent": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc6\\audit_002.json",
+        "sha256": "7927c3a26be36b21e16e0f3ddfbc0d28762dcfd45602c213fd82ba6ed0372986"
+      },
+      "committed": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc6\\accepted_step_002\\COMMITTED.json",
+        "sha256": "01b13efd3a884d1fb758a762924d0b74b224413bb59a6c9fa4317a00b089d43e"
+      },
+      "passed": true
+    },
+    {
+      "native": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\earlyD\\accepted_step_001\\nine_checks.json",
+        "sha256": "c382601a25a8a584b8b356e59e9e212d40e88d17b6ae285451f13bdc1e12b0ca"
+      },
+      "cumulative": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\earlyD\\accepted_step_001\\independent_cumulative_check.json",
+        "sha256": "45af6875107d6760701ba05c6be5344690f8b5027a862756b00b20616c01dd6c"
+      },
+      "independent": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\earlyD\\audit_001.json",
+        "sha256": "eedcc0275f47973fe4d0cb161b3453da061978cdb8efc5a3ea995597123a480d"
+      },
+      "committed": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\earlyD\\accepted_step_001\\COMMITTED.json",
+        "sha256": "d6a05450572d25332c5d63336ce4a838d985b8c3a232ce70a05760f01cfab9f7"
+      },
+      "passed": true
+    },
+    {
+      "native": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\earlyD\\accepted_step_002\\nine_checks.json",
+        "sha256": "12bbdbf59c8a739a6eb7f613ddf9ded462624636ce69134ea0b082a833d5939a"
+      },
+      "cumulative": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\earlyD\\accepted_step_002\\independent_cumulative_check.json",
+        "sha256": "8513540f94ef4fa716ca0f5a730de56f7e125d145e4b7df8d30ceccb0329ee3f"
+      },
+      "independent": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\earlyD\\audit_002.json",
+        "sha256": "e755c7caa5961d27703c5b400dd93ccb7d23bbbd70876ff40b9c562d411903a8"
+      },
+      "committed": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\earlyD\\accepted_step_002\\COMMITTED.json",
+        "sha256": "93404ed6fdfa218bd5f4945729cdfd40a7d36fc2001e24baffd204b5bcde1ee0"
+      },
+      "passed": true
+    },
+    {
+      "native": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\earlyD\\accepted_step_003\\nine_checks.json",
+        "sha256": "b7b8302512592debb05f9e0ae9bc178433a93cf0df902af250f39f55f9996692"
+      },
+      "cumulative": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\earlyD\\accepted_step_003\\independent_cumulative_check.json",
+        "sha256": "0df9f40e5d51633ffb20d741bf993ac91aeaf84e7e295e61acc913c903ff4de0"
+      },
+      "independent": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\earlyD\\audit_003.json",
+        "sha256": "12770123af2b40bff8ed2a1dfbba5d363608820698947194f4acfcdd7f3e7e18"
+      },
+      "committed": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\earlyD\\accepted_step_003\\COMMITTED.json",
+        "sha256": "d6c41dff57c3894cd8d251bc2770cb05536950e03a9f3d8b207c9202a2203e61"
+      },
+      "passed": true
+    },
+    {
+      "native": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\accepted_step_001\\nine_checks.json",
+        "sha256": "28cc403915000e250056de479445f5f4f0ac910917ce426cb8e4d0a4ba7dc12d"
+      },
+      "cumulative": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\accepted_step_001\\independent_cumulative_check.json",
+        "sha256": "e6abe65553662df6454e47cace2e0667f1231f532e7fc4b947a6ab1686632348"
+      },
+      "independent": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\audit_001_terminal.json",
+        "sha256": "825f438f4a5b45f8771af59f4fb1033c5ff8d66dcd3c33b89d3dd5559bfdab9b"
+      },
+      "committed": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\accepted_step_001\\COMMITTED.json",
+        "sha256": "293c32126e1f35648411c0d593458a53ab5d4d011e627b3e1f97c2b3a946f061"
+      },
+      "passed": true
+    }
+  ]
+}

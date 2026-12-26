@@ -1,0 +1,355 @@
+{
+  "passed": true,
+  "branch": "strict",
+  "depth_m": 2073,
+  "mode": "accelerated_volume_v67_current_mobility",
+  "input_files_verified_against_a121": 30,
+  "accepted_states_checked": 3,
+  "trial_maps_observed": 29,
+  "other_branches_accepted_as_input": false,
+  "accepted_attempts": [
+    1,
+    3,
+    4
+  ],
+  "reference_initial_ribbon_only": [
+    {
+      "dt": 0.074,
+      "reference": "sweep/probe_007.npz",
+      "timing_factor": 1.0,
+      "exponent": 1.0,
+      "only_initial_trial": true
+    }
+  ],
+  "initial_guess_matches_unaccepted_probe": true,
+  "numerical_search": {
+    "initial_dt_s": 0.074,
+    "initial_relaxation": 1.0,
+    "anderson": {
+      "relaxation": 0.58,
+      "depth": 6,
+      "rank_cutoff": 1e-05,
+      "initial_guess_factor": 1.0,
+      "history_coefficient_limit": 8.0,
+      "trial_inputs_only": true
+    },
+    "allow_nonmonotone_trials": true,
+    "backtracks": 3,
+    "final_residual_limit": 1.0,
+    "width_atol_m": 1e-10,
+    "width_rtol": 0.001
+  },
+  "exact_geometry_only_replaces_node_id": true,
+  "legacy_initial_rejection_reproduced": true,
+  "legacy_candidates_passed": 3,
+  "endpoint_checks": [
+    {
+      "time_s": 42.84929458124461,
+      "segments": 274,
+      "binary64_distinct_nodes": 274,
+      "every_endpoint_degree_two": true,
+      "shortest_segment_m": 2.8720016672208438e-08,
+      "shortest_segment_endpoints": [
+        -8.5,
+        -4.249999978941095,
+        -8.499999980471511,
+        -4.25
+      ],
+      "legacy_merge_tolerance_m": 4.3886497805793755e-08,
+      "exact_graph": {
+        "method": "Independent endpoint graph + Shapely/GEOS even-odd polygon and rectangular intersections",
+        "component_count": 1,
+        "candidate_cells_checked": 3204,
+        "max_all_cell_fraction_error": 2.220446049250313e-16,
+        "max_partial_fraction_error": 2.220446049250313e-16,
+        "polygon_area_m2": 1031.9790307006026,
+        "fill_area_m2": 1031.9790307006015,
+        "area_error_m2": 1.1368683772161603e-12,
+        "passed": true,
+        "production_geometry_imported": false
+      },
+      "legacy_graph": {
+        "passed": false,
+        "error": "Degenerate front edge"
+      },
+      "front_sha256": "2c4f781836b9280a9c80d3cf53e7f027213ffea9f914b4965c8fab938d5fe469"
+    },
+    {
+      "time_s": 42.923294581244605,
+      "segments": 270,
+      "binary64_distinct_nodes": 270,
+      "every_endpoint_degree_two": true,
+      "shortest_segment_m": 0.004666931351845811,
+      "shortest_segment_endpoints": [
+        10.503449897044712,
+        -10.75,
+        10.5,
+        -10.746856998469022
+      ],
+      "legacy_merge_tolerance_m": 4.3899933809013e-08,
+      "exact_graph": {
+        "method": "Independent endpoint graph + Shapely/GEOS even-odd polygon and rectangular intersections",
+        "component_count": 1,
+        "candidate_cells_checked": 3204,
+        "max_all_cell_fraction_error": 3.3306690738754696e-16,
+        "max_partial_fraction_error": 3.3306690738754696e-16,
+        "polygon_area_m2": 1036.2295212431547,
+        "fill_area_m2": 1036.2295212431547,
+        "area_error_m2": 0.0,
+        "passed": true,
+        "production_geometry_imported": false
+      },
+      "legacy_graph": {
+        "method": "Independent endpoint graph + Shapely/GEOS even-odd polygon and rectangular intersections",
+        "component_count": 1,
+        "candidate_cells_checked": 3204,
+        "max_all_cell_fraction_error": 3.3306690738754696e-16,
+        "max_partial_fraction_error": 3.3306690738754696e-16,
+        "polygon_area_m2": 1036.2295212431547,
+        "fill_area_m2": 1036.2295212431547,
+        "area_error_m2": 0.0,
+        "passed": true,
+        "production_geometry_imported": false
+      },
+      "front_sha256": "7ffaef2a97591ebf1083a592562f5f5d9e7922b42a931f5cfaf92df3abdb4a54"
+    },
+    {
+      "time_s": 42.960294581244604,
+      "segments": 268,
+      "binary64_distinct_nodes": 268,
+      "every_endpoint_degree_two": true,
+      "shortest_segment_m": 0.000194259954289445,
+      "shortest_segment_endpoints": [
+        -15.49989055712179,
+        7.75,
+        -15.5,
+        7.749839503313899
+      ],
+      "legacy_merge_tolerance_m": 4.3906590257123157e-08,
+      "exact_graph": {
+        "method": "Independent endpoint graph + Shapely/GEOS even-odd polygon and rectangular intersections",
+        "component_count": 1,
+        "candidate_cells_checked": 3204,
+        "max_all_cell_fraction_error": 2.220446049250313e-16,
+        "max_partial_fraction_error": 2.220446049250313e-16,
+        "polygon_area_m2": 1038.7916495048312,
+        "fill_area_m2": 1038.7916495048294,
+        "area_error_m2": 1.8189894035458565e-12,
+        "passed": true,
+        "production_geometry_imported": false
+      },
+      "legacy_graph": {
+        "method": "Independent endpoint graph + Shapely/GEOS even-odd polygon and rectangular intersections",
+        "component_count": 1,
+        "candidate_cells_checked": 3204,
+        "max_all_cell_fraction_error": 2.220446049250313e-16,
+        "max_partial_fraction_error": 2.220446049250313e-16,
+        "polygon_area_m2": 1038.7916495048312,
+        "fill_area_m2": 1038.7916495048294,
+        "area_error_m2": 1.8189894035458565e-12,
+        "passed": true,
+        "production_geometry_imported": false
+      },
+      "front_sha256": "c0cc9f9ba8aa771809f29fcba8c18fe5db96c3b590e5b20b9435bf24d83bee09"
+    },
+    {
+      "time_s": 43.0073297095126,
+      "segments": 266,
+      "binary64_distinct_nodes": 266,
+      "every_endpoint_degree_two": true,
+      "shortest_segment_m": 0.0025891696343969214,
+      "shortest_segment_endpoints": [
+        13.5,
+        18.24758929440207,
+        13.499055384778979,
+        18.25
+      ],
+      "legacy_merge_tolerance_m": 4.39148246212025e-08,
+      "exact_graph": {
+        "method": "Independent endpoint graph + Shapely/GEOS even-odd polygon and rectangular intersections",
+        "component_count": 1,
+        "candidate_cells_checked": 3204,
+        "max_all_cell_fraction_error": 3.3306690738754696e-16,
+        "max_partial_fraction_error": 3.3306690738754696e-16,
+        "polygon_area_m2": 1044.9961517249208,
+        "fill_area_m2": 1044.99615172492,
+        "area_error_m2": 6.821210263296962e-13,
+        "passed": true,
+        "production_geometry_imported": false
+      },
+      "legacy_graph": {
+        "method": "Independent endpoint graph + Shapely/GEOS even-odd polygon and rectangular intersections",
+        "component_count": 1,
+        "candidate_cells_checked": 3204,
+        "max_all_cell_fraction_error": 3.3306690738754696e-16,
+        "max_partial_fraction_error": 3.3306690738754696e-16,
+        "polygon_area_m2": 1044.9961517249208,
+        "fill_area_m2": 1044.99615172492,
+        "area_error_m2": 6.821210263296962e-13,
+        "passed": true,
+        "production_geometry_imported": false
+      },
+      "front_sha256": "882320fc31b4a80da009bbaee58b434f8387b7079d02513497233331d7efd25d"
+    }
+  ],
+  "expanded_trial_map_count": 2,
+  "accepted_steps_with_expanded_support": 1,
+  "extra_edge_clearance_method": "Distance of whole edge to prior polygon boundary minus max absolute increment across both endpoints and midpoint. The native interpolant is linear on each half-edge.",
+  "maximum_absolute_old_sample_change_m": 0.0,
+  "minimum_new_edge_root_exclusion_margin_m": 1.2634077293146742,
+  "fmm_band_replay": [
+    {
+      "map_index": 1,
+      "old_time_s": 42.84929458124461,
+      "dt_s": 0.074,
+      "support_rings": 1,
+      "prior_finite_cells": 2267,
+      "extra_cells": 378,
+      "prior_delta_sha256": "acf11f572c2c89430f46092ea5602c80f85071cdef861a1795a771cd19b32667",
+      "retained_delta_sha256": "acf11f572c2c89430f46092ea5602c80f85071cdef861a1795a771cd19b32667",
+      "old_samples_identical": true,
+      "old_samples_max_change_m": 0.0,
+      "old_max_abs_increment_m": 1.3364749388706572,
+      "extra_edges": 4,
+      "minimum_proven_crossing_clearance_m": 1.2634077293146742,
+      "check_bound_m": 9.15179043659009e-12,
+      "newly_evaluated_edges_strictly_root_free": true,
+      "all_native_geometry_guards_active": true,
+      "support_path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\strict\\support_001.npz",
+      "support_sha256": "40edd8d511fefd039349d3e50f2889044b78b0358f08104b3749e512c9d6d3de",
+      "legacy_detection_reproduced": "FMM increment not finite on possible-front edge",
+      "original_eligible_edges": 1811,
+      "finite_edge_samples": 5425,
+      "finite_edge_samples_sha256": "b87fddb4ad341db43ea95d150571d816d00e2e46409e772905bd1eff844aa53b",
+      "original_and_expanded_eligible_edge_sets_identical": true,
+      "old_delta_bytes_identical": true,
+      "extra_edge_ids": [
+        40941,
+        41584,
+        41899,
+        41905
+      ],
+      "proven_clearance_by_extra_edge_m": [
+        1.2732083165277075,
+        1.284199869197271,
+        1.2634077293146742,
+        1.311549285098805
+      ],
+      "new_cell_max_delta_m": -0.00032862013080947605,
+      "original_edge_solver_recomputed": true,
+      "original_crossed_edges": 270
+    },
+    {
+      "map_index": 2,
+      "old_time_s": 42.84929458124461,
+      "dt_s": 0.074,
+      "support_rings": 1,
+      "prior_finite_cells": 2267,
+      "extra_cells": 378,
+      "prior_delta_sha256": "c8a55e6288e63ae4627cf71648a43f3f58ef8ae66442f569d4407db5caf2492b",
+      "retained_delta_sha256": "c8a55e6288e63ae4627cf71648a43f3f58ef8ae66442f569d4407db5caf2492b",
+      "old_samples_identical": true,
+      "old_samples_max_change_m": 0.0,
+      "old_max_abs_increment_m": 1.336472924855093,
+      "extra_edges": 4,
+      "minimum_proven_crossing_clearance_m": 1.263407729921116,
+      "check_bound_m": 9.15179043659009e-12,
+      "newly_evaluated_edges_strictly_root_free": true,
+      "all_native_geometry_guards_active": true,
+      "support_path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\strict\\support_002.npz",
+      "support_sha256": "ed71290696bf6a22d70fabc24000d6cd546d079b26450e668e8a88e2866e71d7",
+      "legacy_detection_reproduced": "FMM increment not finite on possible-front edge",
+      "original_eligible_edges": 1811,
+      "finite_edge_samples": 5425,
+      "finite_edge_samples_sha256": "51d83c90e46a6a11709d3a283bc5cbaac2dbe1d9a596e6efe9ccfb224e14fba5",
+      "original_and_expanded_eligible_edge_sets_identical": true,
+      "old_delta_bytes_identical": true,
+      "extra_edge_ids": [
+        40941,
+        41584,
+        41899,
+        41905
+      ],
+      "proven_clearance_by_extra_edge_m": [
+        1.2732083168458574,
+        1.2841998697290804,
+        1.263407729921116,
+        1.3115492853543702
+      ],
+      "new_cell_max_delta_m": -0.00032862016252188653,
+      "original_edge_solver_recomputed": true,
+      "original_crossed_edges": 270
+    }
+  ],
+  "accepted_front_reconstruction": [
+    {
+      "map_index": 2,
+      "state_sha256": "5613658604326362a994090dfee45e00878558fbdcc816b8e79a55ba8afe1dff",
+      "old_time_s": 42.84929458124461,
+      "time_s": 42.923294581244605,
+      "original_delta_file": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\strict\\delta_002.npy",
+      "original_delta_sha256": "8dc0ee1b83c8a3b114e85be1fd514cd9fdd17c7dd77d5260a82bbc7f7f04fba4",
+      "used_extra_support": true,
+      "original_edge_solver_replayed": true,
+      "all_unordered_unoriented_segments_identical_binary64": true,
+      "segment_count": 270,
+      "candidate_edges": 1811,
+      "crossed_edges": 270,
+      "no_multiple_edge_roots": true,
+      "no_multiple_segments_in_cell": true,
+      "original_candidate_geometry_passed": true
+    },
+    {
+      "map_index": 20,
+      "state_sha256": "93ff3b0aa9930f7d1cfaf43d3893101999311b703ad05bea5c8c4df8dc93db1d",
+      "old_time_s": 42.923294581244605,
+      "time_s": 42.960294581244604,
+      "original_delta_file": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\strict\\delta_020.npy",
+      "original_delta_sha256": "14a5bb21f70c232cbd47dc03efe15a28e6c2e4d121cb8fd28a4d955880599625",
+      "used_extra_support": false,
+      "original_edge_solver_replayed": true,
+      "all_unordered_unoriented_segments_identical_binary64": true,
+      "segment_count": 268,
+      "candidate_edges": 768,
+      "crossed_edges": 268,
+      "no_multiple_edge_roots": true,
+      "no_multiple_segments_in_cell": true,
+      "original_candidate_geometry_passed": true
+    },
+    {
+      "map_index": 29,
+      "state_sha256": "5cd5714af41bd6ec46a59c9639a240d8a2a0b220ac4bbd96dd4e43ff2785da4b",
+      "old_time_s": 42.960294581244604,
+      "time_s": 43.0073297095126,
+      "original_delta_file": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\strict\\delta_029.npy",
+      "original_delta_sha256": "925c4ee7e685eb7f044b10c087992ca26320526c4a2a8be1ad4e9e264043f9ae",
+      "used_extra_support": false,
+      "original_edge_solver_replayed": true,
+      "all_unordered_unoriented_segments_identical_binary64": true,
+      "segment_count": 266,
+      "candidate_edges": 984,
+      "crossed_edges": 266,
+      "no_multiple_edge_roots": true,
+      "no_multiple_segments_in_cell": true,
+      "original_candidate_geometry_passed": true
+    }
+  ],
+  "bound_files": {
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\evidence73.py": "760ec1047f2ca3633e60e889ebf08a6e496912b736d3838dc0811a7f0cc3fb02",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\audit73.py": "12d4a1417b4ee3162989c81d478e369a5b00df52454b97cd84f8467cc0da893e",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\chain73.py": "31d769f4418e82c1d1a53aeb80403c4411458867bc84b5b351e26e66bd6767d7",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\accepted_steps.csv": "76840cfbc41e8ab50b751a4a0520ec58313349c5f9ee98f40d4ec59a541ee2f4",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\trial_diagnostics.csv": "c5b00c423f9f73a951c8be2cef4c6a78da8c21e6378d65254b2d3712fe70df8d",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\strict_verified.json": "3878b6f7e8a8cce6a3e01fb9f028afdebb2a254b915f534eeb0dd7cbb8eb3dc7",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\strict\\fmm_band.jsonl": "b95b986045417bb1919109fbb57be7e2d157376b71624e4120fca3161400a979",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\strict\\continuation_manifest.json": "6568eae8716496338e7a0bba8360f4c11b51b254c428e78054427ae6093dcba5",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\strict\\coupled_acceptance.jsonl": "92ef1fcd8830d23ac40e56ad8692d5356fede54b9fa4bb409a2e0a6e643a132a",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\strict\\results\\history.csv": "be304d3fc408f771fc1c39623e2d9a0c403766b5b22ebabc17757dd99fdd093f",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\strict\\results\\validation.json": "aed577d92aecbd92cf49d6c3ee11f28ac8768aedc0e4e04e89c48b88e3c6976e",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\strict\\independent_continuation_audit.json": "86025f6bc5846af4d9bf990497ed29a1863cdc64ac6ac7da55dd1ed0d8e5c8b4",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\initial\\source_sha256.json": "f4ab7ea321d339fcf2f3dd22f0db6121040354513349822ecd3c0de50fa91d0e",
+    "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\ssd_v15\\upstream_v11\\incremental_edge_front.py": "e29b7e605581a51c494f5792fb432514db84d01761422dbca4e112495fe30dfc",
+    "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\accelerated_volume_v121\\exact_geometry.py": "8ec16b3380de17fabd082cd3e8d82af88165fdf391ee4fbdfbdf0da68409ee75",
+    "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\code\\accelerated_volume_v121\\geometry_check.py": "87f7b27a448c5d4d121bd23a198694171232c8845ea8a38bc2e29a6cad369229"
+  }
+}

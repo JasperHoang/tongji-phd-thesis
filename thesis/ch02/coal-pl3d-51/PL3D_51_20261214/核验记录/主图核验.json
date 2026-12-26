@@ -1,0 +1,988 @@
+{
+  "generated_utc": "2026-12-14T03:39:04.310038+00:00",
+  "language": "en",
+  "violin_quantity": "width",
+  "width_definition": "w(z)=max_x(saved whole-cell-average aperture), mm",
+  "all_aperture_colorbars_removed": false,
+  "colorbar_axes_count": 1,
+  "non_English_CJK_text_count": 0,
+  "text_clipped_by_canvas": [],
+  "plotted_width_vs_raw_row_max_error_mm": 2.0672352718520415e-12,
+  "plotted_depth_rows_checked": 3711,
+  "width_limits_mm": [
+    0,
+    12.0
+  ],
+  "horizontal_violin_scale_per_mm": 0.22,
+  "maximum_violin_span_as_fraction_of_depth_spacing": 0.7639910126128294,
+  "shown_count": 51,
+  "terminal_qualified_count": 51,
+  "displayed_case_count": 51,
+  "all_displayed_sources_verified": true,
+  "reference_source_hashes": {
+    "G:\\thesis_code\\Fortran转Python_sr311\\research\\b106_length_height_violin_20261022\\plot_length_height.py": "62c962c7d64122bbc108b7091132efcd1a9e23d06656a36288615ed507d97b7d",
+    "G:\\thesis_code\\Fortran转Python_sr311\\research\\b106_length_height_violin_20261022\\inset_layout.py": "da847fbcad6fba80748c67a41f349318847a09fcf3a8d49c52127d27c4cd23bb"
+  },
+  "raw_sources_unchanged": true,
+  "source_states": [
+    {
+      "case_id": "z1950",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z1950.npz",
+      "sha256_before": "598dad82b2289909aa4a6fdba79e48587e85ca537b3d5b6dea8e6bb79efab0c8",
+      "sha256_after": "598dad82b2289909aa4a6fdba79e48587e85ca537b3d5b6dea8e6bb79efab0c8",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\diagnostics\\recovery_20261028\\pilots_b\\z1950\\results\\state_00120.344s.npz",
+      "original_source_sha256": "0d718bb710b52f2c7068e6aa487d8548cfe2cf8834d0142272b1b51887e8a3eb"
+    },
+    {
+      "case_id": "z1953",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z1953.npz",
+      "sha256_before": "2e504035f9cc88f37ed234f00ed369e572732a3820d978bf241f2ac9b02f93e9",
+      "sha256_after": "2e504035f9cc88f37ed234f00ed369e572732a3820d978bf241f2ac9b02f93e9",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_recovery_v12\\z1953_2d067c1d\\results\\state_00120.344s.npz",
+      "original_source_sha256": "389eaa493ef15876dd70d66703bdcd867ba54140d82e4b1197a0a2006b33326e"
+    },
+    {
+      "case_id": "z1956",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z1956.npz",
+      "sha256_before": "f936111dabe3f33a8e39b57ea528539db5d61703e01493dd64c9d4ed33906952",
+      "sha256_after": "f936111dabe3f33a8e39b57ea528539db5d61703e01493dd64c9d4ed33906952",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_heterogeneous_q030_t120_retry2\\z1956_efa7effc8c\\results\\state_00120.344s.npz",
+      "original_source_sha256": "801e004ea9e4151c27a81a3b386d8512145ad7efd6579b4f6b3eca4b852d8462"
+    },
+    {
+      "case_id": "z1959",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z1959.npz",
+      "sha256_before": "d30322a3c6270c61d506b70e49305010262ada28578d3f7c95329ab728f293fa",
+      "sha256_after": "d30322a3c6270c61d506b70e49305010262ada28578d3f7c95329ab728f293fa",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_heterogeneous_q030_t120_retry2\\z1959_1a313f877c\\results\\state_00120.344s.npz",
+      "original_source_sha256": "09fadd665d86a92ac69c7e13ae07974264e8b39b913c38ef9140683ed683d6cc"
+    },
+    {
+      "case_id": "z1962",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z1962.npz",
+      "sha256_before": "20bbcde5b1b7458c6c2ee13d7201906ecd4161d6ce686ed74f35690e520e6881",
+      "sha256_after": "20bbcde5b1b7458c6c2ee13d7201906ecd4161d6ce686ed74f35690e520e6881",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\equal_volume_20261030\\runs\\z1962\\capture\\accepted_states\\output_000025.npz",
+      "original_source_sha256": "0f904fc94904ce608e9e69c568450a61b397d0b005aebcfb03260d88459f4250"
+    },
+    {
+      "case_id": "z1965",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english\\fields\\z1965.npz",
+      "sha256_before": "30ef54d1dee1e77f054581a39a042363454bfce456668b1eedc97892b0f3211b",
+      "sha256_after": "30ef54d1dee1e77f054581a39a042363454bfce456668b1eedc97892b0f3211b",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z1965\\r4\\accepted_step_003\\actual_native_candidate.npz",
+      "original_source_sha256": "079493fd4d6247d97f388d9493ac5a897634063d3c7e01554f21775d5d471f5b"
+    },
+    {
+      "case_id": "z1968",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z1968.npz",
+      "sha256_before": "7b95c0a117ba854c5c880dd4a5616f9e59d8b5496927a0489e86f2654f26aabc",
+      "sha256_after": "7b95c0a117ba854c5c880dd4a5616f9e59d8b5496927a0489e86f2654f26aabc",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a40\\runs\\z1968\\capture\\accepted_states\\output_000044.npz",
+      "original_source_sha256": "1b1249be7eb2afaf5a4d522a442099a179c57dbc635dbaeed10d2f62197c2eef"
+    },
+    {
+      "case_id": "z1971",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z1971.npz",
+      "sha256_before": "e1b01d8ca5192f3c6eb3fc0c90ca1552e461551b4cde221798ceaa76a9381129",
+      "sha256_after": "e1b01d8ca5192f3c6eb3fc0c90ca1552e461551b4cde221798ceaa76a9381129",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_recovery_v12\\z1971_d2678581\\results\\state_00120.344s.npz",
+      "original_source_sha256": "c282eab69fdf0dc91f713aaf034abf5496f6babb2920f099bbb4898c9b50d698"
+    },
+    {
+      "case_id": "z1974",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z1974.npz",
+      "sha256_before": "ea3eec6b048f74788aa56b3c60745a651563ba76fa3d8c9f3ed3492bfb822f4c",
+      "sha256_after": "ea3eec6b048f74788aa56b3c60745a651563ba76fa3d8c9f3ed3492bfb822f4c",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_wet_v24\\z1974_to120\\results\\last_accepted_state.npz",
+      "original_source_sha256": "f0b7346be6ce9c3e6eff9d6c33732653e6bda05e33e1b00fd248c27100ece42a"
+    },
+    {
+      "case_id": "z1977",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english51\\fields\\z1977.npz",
+      "sha256_before": "391dcf67ba60b190525753620cf9cc71b0dfaa95939dfb64f8a2870ca540ca96",
+      "sha256_after": "391dcf67ba60b190525753620cf9cc71b0dfaa95939dfb64f8a2870ca540ca96",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1977\\mc30\\accepted_step_001\\actual_native_candidate.npz",
+      "original_source_sha256": "a66d38051f51f62aee7f7162cf80f025406b6a653603cf70379481bc92d8104e"
+    },
+    {
+      "case_id": "z1980",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z1980.npz",
+      "sha256_before": "811efdfe0f15365f6c5ba8e485d2ddce11511bf04d3b727dd9248498eab851b1",
+      "sha256_after": "811efdfe0f15365f6c5ba8e485d2ddce11511bf04d3b727dd9248498eab851b1",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z1980_f17f7770\\results\\state_00120.344s.npz",
+      "original_source_sha256": "b26e830af397c28e20bf5f89884182abf584b1c86a6902f07b720d7d2cd710df"
+    },
+    {
+      "case_id": "z1983",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z1983.npz",
+      "sha256_before": "eb9b7a41e22484b9f59690b013ec2b0d79ca2455f51d59bfd6216e7a56592012",
+      "sha256_after": "eb9b7a41e22484b9f59690b013ec2b0d79ca2455f51d59bfd6216e7a56592012",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_recovery_v12\\z1983_dc30cf35\\results\\state_00120.344s.npz",
+      "original_source_sha256": "9a5bf9878ed949cf7a30592c80aa3463076f125aa8b1657e2a9ba15776e29151"
+    },
+    {
+      "case_id": "z1986",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z1986.npz",
+      "sha256_before": "009bb0998ff6590c3d5a3b2cf5c58c369e15009db91b6241f9b8970f69d3cb89",
+      "sha256_after": "009bb0998ff6590c3d5a3b2cf5c58c369e15009db91b6241f9b8970f69d3cb89",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_recovery_v12\\z1986_f7c66d58\\results\\state_00120.344s.npz",
+      "original_source_sha256": "e3c61ee0055ede495f8048355e323f741cd35646456f37921ce032090b76ab9a"
+    },
+    {
+      "case_id": "z1989",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z1989.npz",
+      "sha256_before": "28ce02c5b1e7a80fd507689649093fa15012da86fed0e5f09bb305b9d76a94ef",
+      "sha256_after": "28ce02c5b1e7a80fd507689649093fa15012da86fed0e5f09bb305b9d76a94ef",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a67\\runs\\z1989\\capture\\accepted_states\\output_000016.npz",
+      "original_source_sha256": "8b263fae28240f6d0cab924e9307d1bba68d64f20bcd7c88aa8b1ce52b326ec6"
+    },
+    {
+      "case_id": "z1992",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z1992.npz",
+      "sha256_before": "c490cb683a6b16b527f1c8d51ec83606c92bd73d0881d6e265f610af182889ef",
+      "sha256_after": "c490cb683a6b16b527f1c8d51ec83606c92bd73d0881d6e265f610af182889ef",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a36\\formal_z1992\\capture\\accepted_states\\output_000020.npz",
+      "original_source_sha256": "c392a69c1f07d4a27b6142382032a412149a60dfb92cd5b086afd98b4128d84f"
+    },
+    {
+      "case_id": "z1995",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z1995.npz",
+      "sha256_before": "4bfd8a3c1c935aaeb2bd2fb7d41c6cdb405f347be59a585d126572daddc0e4ba",
+      "sha256_after": "4bfd8a3c1c935aaeb2bd2fb7d41c6cdb405f347be59a585d126572daddc0e4ba",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\equal_volume_20261030\\runs\\z1995\\capture\\accepted_states\\output_000010.npz",
+      "original_source_sha256": "6b4e808170a8a1c1f852cad7592697fc667eb87c3926fb3eeeac2076ddcc9e3e"
+    },
+    {
+      "case_id": "z1998",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english51\\fields\\z1998.npz",
+      "sha256_before": "e95ea2dee264b36f97b99d87a5980ad28680ea7ef588f4188a83809ff80eba00",
+      "sha256_after": "e95ea2dee264b36f97b99d87a5980ad28680ea7ef588f4188a83809ff80eba00",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1998\\matched\\capture\\accepted_states\\output_000149.npz",
+      "original_source_sha256": "9c821e3f98bfe19d8804132d397d174b1654800a9fa0402041f038319d2b6c37"
+    },
+    {
+      "case_id": "z2001",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2001.npz",
+      "sha256_before": "cf350eff547e72b0951a305abe9ce6d6bfd6c621796889872952fb51820177c3",
+      "sha256_after": "cf350eff547e72b0951a305abe9ce6d6bfd6c621796889872952fb51820177c3",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\equal_volume_20261030\\runs\\z2001\\capture\\accepted_states\\output_000013.npz",
+      "original_source_sha256": "81a3be35cad383344afb95d630354fa2b0b3e23f90897267c10f54cdcaf2e6cb"
+    },
+    {
+      "case_id": "z2004",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2004.npz",
+      "sha256_before": "c6bb9a933db2d043be99cf7996bef7e347a7a21c7a12cda7aa9d8a5cd83363ca",
+      "sha256_after": "c6bb9a933db2d043be99cf7996bef7e347a7a21c7a12cda7aa9d8a5cd83363ca",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\equal_volume_20261030\\runs\\z2004\\capture\\accepted_states\\output_000012.npz",
+      "original_source_sha256": "8077f34e8b9be5577c770376f740a97eb2639c6f1d004a8ea21f4e10e6db55ef"
+    },
+    {
+      "case_id": "z2007",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2007.npz",
+      "sha256_before": "b24a2196f270ed9da40ef125c0f73e51ae33c18166335e63d080b97aeda6d13f",
+      "sha256_after": "b24a2196f270ed9da40ef125c0f73e51ae33c18166335e63d080b97aeda6d13f",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a32\\r\\z2007_q48\\capture\\accepted_states\\output_000013.npz",
+      "original_source_sha256": "a74385c4d168f59c95843f37f52521f45677852393307316a50e44b8b5a13e8e"
+    },
+    {
+      "case_id": "z2010",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2010.npz",
+      "sha256_before": "5b7347a6d95218aed9dac67efe286b0d9842a1cf9fb81e9a651a21a79ced10ac",
+      "sha256_after": "5b7347a6d95218aed9dac67efe286b0d9842a1cf9fb81e9a651a21a79ced10ac",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\equal_volume_20261030\\runs\\z2010\\capture\\accepted_states\\output_000015.npz",
+      "original_source_sha256": "092a178dcd6777417a65e25723990dfe64afac9bf4de89ea8b3d73f0fc5468aa"
+    },
+    {
+      "case_id": "z2013",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english51\\fields\\z2013.npz",
+      "sha256_before": "ea275d40e6b07449198ef3ffb4c11f6ff01eb73ced74577f12cdaf0b47899b00",
+      "sha256_after": "ea275d40e6b07449198ef3ffb4c11f6ff01eb73ced74577f12cdaf0b47899b00",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2013\\main\\capture\\accepted_states\\output_000005.npz",
+      "original_source_sha256": "1eb8a6f5e47f8cc8e5c4fdb32996beb90b0f4ff306b9c68d99b21bb1a64a248c"
+    },
+    {
+      "case_id": "z2016",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2016.npz",
+      "sha256_before": "fced8fc8f073d837181534345019f5fc7418b3d5cb4ea7c084dc471dbff6ff55",
+      "sha256_after": "fced8fc8f073d837181534345019f5fc7418b3d5cb4ea7c084dc471dbff6ff55",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a60\\runs\\z2016\\capture\\accepted_states\\output_000009.npz",
+      "original_source_sha256": "0ca822f7a4c65cb6a2feab657b04018460d1762cbfc2a486f1759f66db4928bf"
+    },
+    {
+      "case_id": "z2019",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english\\fields\\z2019.npz",
+      "sha256_before": "2a02aa066191491e01af2ced6ba51cf7be0574cf3d9a7b6d415b1c1088aa1283",
+      "sha256_after": "2a02aa066191491e01af2ced6ba51cf7be0574cf3d9a7b6d415b1c1088aa1283",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2019\\large\\capture\\accepted_states\\output_000004.npz",
+      "original_source_sha256": "c1754161f0fee76edfc7d5b835204a28e15e0ec2ee5532f4c1e749bb984ec314"
+    },
+    {
+      "case_id": "z2022",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2022.npz",
+      "sha256_before": "80c046e193db1d756307bc28b27c315af248ef7ad2ef1d733978344c9763bf0d",
+      "sha256_after": "80c046e193db1d756307bc28b27c315af248ef7ad2ef1d733978344c9763bf0d",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_cycle_v26\\z2022_to120\\results\\last_accepted_state.npz",
+      "original_source_sha256": "370b9ded2f43f691501e773d26302a90c31e1773c7a4818aa05a0fb7eecf6c90"
+    },
+    {
+      "case_id": "z2025",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english51\\fields\\z2025.npz",
+      "sha256_before": "aa37f00da6eef95cf02d9c9744bd6f59b32d719bfb51b0e168a0b035406b8a1e",
+      "sha256_after": "aa37f00da6eef95cf02d9c9744bd6f59b32d719bfb51b0e168a0b035406b8a1e",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2025\\main\\capture\\accepted_states\\output_000003.npz",
+      "original_source_sha256": "0ccb88b6789e5aa237ae65841ba3ffa990dcf172e4540f4148253baa5baacfcb"
+    },
+    {
+      "case_id": "z2028",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2028.npz",
+      "sha256_before": "73c44105e58b029ed52aec67597eab4e108cf4c696565ef2f42ad0be26a97ddf",
+      "sha256_after": "73c44105e58b029ed52aec67597eab4e108cf4c696565ef2f42ad0be26a97ddf",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a35\\r\\z2028_prefix145_q96\\capture\\accepted_states\\output_000003.npz",
+      "original_source_sha256": "3c97282743c87e25eaf13921acd044492b36c0fdaadd56093da1e2d84dbf854b"
+    },
+    {
+      "case_id": "z2031",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english51\\fields\\z2031.npz",
+      "sha256_before": "58b52e75dedbe387cf7469af332722bfa686cf7da78cda8323cc05f1cd5f51f8",
+      "sha256_after": "58b52e75dedbe387cf7469af332722bfa686cf7da78cda8323cc05f1cd5f51f8",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2031\\bridge\\capture\\accepted_states\\output_000004.npz",
+      "original_source_sha256": "1be4c58cddf33914c149500c7cba8c3a3a37f56aa8db08afe0dca8d247041446"
+    },
+    {
+      "case_id": "z2034",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english\\fields\\z2034.npz",
+      "sha256_before": "5c38f7739c5481bf23e05b35f47f7084cf7457775eb21e79b6b3d28371a5b771",
+      "sha256_after": "5c38f7739c5481bf23e05b35f47f7084cf7457775eb21e79b6b3d28371a5b771",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2034\\finish\\capture\\accepted_states\\output_000001.npz",
+      "original_source_sha256": "310cf6e0b8d1102d06fbed34f8003f611189d4034c47d104aa82db6abd4e3734"
+    },
+    {
+      "case_id": "z2037",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2037.npz",
+      "sha256_before": "3445839cbc581e5ac356ec76bac91a3910b1dea54458c476b816f1fb10547ea4",
+      "sha256_after": "3445839cbc581e5ac356ec76bac91a3910b1dea54458c476b816f1fb10547ea4",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\equal_volume_20261030\\runs\\z2037\\capture\\accepted_states\\output_000039.npz",
+      "original_source_sha256": "d72a4aa9e88953f31790489bfab58e3a4fc3dfc8778522b375529c656481213c"
+    },
+    {
+      "case_id": "z2040",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english\\fields\\z2040.npz",
+      "sha256_before": "25dec6cb30b91bb49b6fbc3d8bf1f8b7bebd6e5787831c9ac9756dc7a5951afc",
+      "sha256_after": "25dec6cb30b91bb49b6fbc3d8bf1f8b7bebd6e5787831c9ac9756dc7a5951afc",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2040\\mix1\\capture\\accepted_states\\output_000002.npz",
+      "original_source_sha256": "9f466af90c94b8f9642f3521a34a0e3d779ebec2337c1ebb1056024d00768480"
+    },
+    {
+      "case_id": "z2043",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english\\fields\\z2043.npz",
+      "sha256_before": "9d339a10283f5836867e8d1fe68db0b798b59df1b36fae72556fc2572594cde7",
+      "sha256_after": "9d339a10283f5836867e8d1fe68db0b798b59df1b36fae72556fc2572594cde7",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2043\\bracket\\capture\\accepted_states\\output_000008.npz",
+      "original_source_sha256": "e0d29270b66ec72bec55624f41cd887e5c18e88855077f8b518ce01550c30886"
+    },
+    {
+      "case_id": "z2046",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english51\\fields\\z2046.npz",
+      "sha256_before": "28c39ac734c6488b4f419add0198bc57522cdc8c2fee9fbc2f9ce12b5818c853",
+      "sha256_after": "28c39ac734c6488b4f419add0198bc57522cdc8c2fee9fbc2f9ce12b5818c853",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2046\\half\\capture\\accepted_states\\output_000004.npz",
+      "original_source_sha256": "b694b1e5313afc7e440384192c4fada816cb966f6dda3212435ab72febbb8496"
+    },
+    {
+      "case_id": "z2049",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2049.npz",
+      "sha256_before": "e0920dd2161c22b474660d3663af6202895bdb01e6f19dcc75ebdec35ad58582",
+      "sha256_after": "e0920dd2161c22b474660d3663af6202895bdb01e6f19dcc75ebdec35ad58582",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a218\\run_z2049_stable_affine_endpoint\\accepted_step_001\\actual_native_candidate.npz",
+      "original_source_sha256": "e2afe009406bfef504a81fb88b2e3762ba0deb68d16cadafcca671ab9d933ff6"
+    },
+    {
+      "case_id": "z2052",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2052.npz",
+      "sha256_before": "b69f7e6233e19a80c7e567c89db9cf324b262b78659ea28e51f38d2f18aa309b",
+      "sha256_after": "b69f7e6233e19a80c7e567c89db9cf324b262b78659ea28e51f38d2f18aa309b",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a203\\source_z2052_terminal_713\\capture\\checkpoint.npz",
+      "original_source_sha256": "cfb8ad91618211bbe0984b19c535a7c8bb3eda2c4de81c749608a91cf101ce62"
+    },
+    {
+      "case_id": "z2055",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2055.npz",
+      "sha256_before": "356c80adbf788d0cf7ee3875da81b50f2b7c45e1bc63ad8c58b877e45361ea54",
+      "sha256_after": "356c80adbf788d0cf7ee3875da81b50f2b7c45e1bc63ad8c58b877e45361ea54",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a174\\source_z2055_terminal_414\\capture\\checkpoint.npz",
+      "original_source_sha256": "e929530ef76ce83030d7c6dfc17f7ac43d7bca8a02406fe8bb3475af5dbad0d4"
+    },
+    {
+      "case_id": "z2058",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2058.npz",
+      "sha256_before": "28738dbe86841c9dd87cb7e3ef8dae38eae82c1244f12877e7b56173f3b3a01d",
+      "sha256_after": "28738dbe86841c9dd87cb7e3ef8dae38eae82c1244f12877e7b56173f3b3a01d",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a207\\run_z2058_q192_remaining_endpoint\\capture\\accepted_states\\output_000001.npz",
+      "original_source_sha256": "e3a398f7b510add2c3a10e556bf6db7b54a897cc8c55f6d5a9d1f1348b1699f3"
+    },
+    {
+      "case_id": "z2061",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english\\fields\\z2061.npz",
+      "sha256_before": "002be004546516bd0c4b792733178ab4d876bac7c746b18dc488001a00c61faa",
+      "sha256_after": "002be004546516bd0c4b792733178ab4d876bac7c746b18dc488001a00c61faa",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2061\\r2\\bal\\capture\\accepted_states\\output_000008.npz",
+      "original_source_sha256": "1ef61c7a85130fd85b62ec6440f5d0312bf5ae28f8241378531046b9cd22e0e4"
+    },
+    {
+      "case_id": "z2064",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english\\fields\\z2064.npz",
+      "sha256_before": "9c770920b303eab83bc3af9535aa723fe7e781e45a2b657e3a2d120d7aaa39be",
+      "sha256_after": "9c770920b303eab83bc3af9535aa723fe7e781e45a2b657e3a2d120d7aaa39be",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2064\\endpoint\\run\\capture\\accepted_states\\output_000002.npz",
+      "original_source_sha256": "53b9465727c2e488db618a7f035e5a8a73a244b49e560939eed7a8d3f3e12f25"
+    },
+    {
+      "case_id": "z2067",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english\\fields\\z2067.npz",
+      "sha256_before": "40db9292cef4f76f57e3c735560adf83666103d06a44b91ba7ee4c15b5d62a41",
+      "sha256_after": "40db9292cef4f76f57e3c735560adf83666103d06a44b91ba7ee4c15b5d62a41",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2067\\direct\\capture\\accepted_states\\output_000002.npz",
+      "original_source_sha256": "5bb8f4d4d06534c5928020b78adcd51cefa9b2d43949c2a03f1ad9cdb6a206fa"
+    },
+    {
+      "case_id": "z2070",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english\\fields\\z2070.npz",
+      "sha256_before": "662d2abeb2976b1591360d8b7c05e3a1902ac17c12eed1f75ef1302dcb0eec12",
+      "sha256_after": "662d2abeb2976b1591360d8b7c05e3a1902ac17c12eed1f75ef1302dcb0eec12",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2070\\trial\\capture\\accepted_states\\output_000008.npz",
+      "original_source_sha256": "0fae17d4a939defd1a5dd3ee46a629997c7515bcf7a36bb658c98dde667dbac1"
+    },
+    {
+      "case_id": "z2073",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\work\\english51\\fields\\z2073.npz",
+      "sha256_before": "bb8cb9947527e5d5d7f34c99c2fafa3a6858cc3f31a0646b4e22b4b08c83f3c2",
+      "sha256_after": "bb8cb9947527e5d5d7f34c99c2fafa3a6858cc3f31a0646b4e22b4b08c83f3c2",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_2073alt\\strict\\capture\\accepted_states\\output_000003.npz",
+      "original_source_sha256": "5cd5714af41bd6ec46a59c9639a240d8a2a0b220ac4bbd96dd4e43ff2785da4b"
+    },
+    {
+      "case_id": "z2076",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2076.npz",
+      "sha256_before": "0f61fde88209f46460434a95cdff1d8ada39c5249f65c4c7b47d6eb6fa8d78f1",
+      "sha256_after": "0f61fde88209f46460434a95cdff1d8ada39c5249f65c4c7b47d6eb6fa8d78f1",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_accelerated_v15\\z2076_6f3a8597\\results\\state_00120.344s.npz",
+      "original_source_sha256": "d53845651b477e9c43ff893bd13555e9350d2a2385bb092787e64f824419fc54"
+    },
+    {
+      "case_id": "z2079",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2079.npz",
+      "sha256_before": "c76a7e21b073ecb6b3ae21e52d8ce8279de420bdb3c1d65967cef29a0870306f",
+      "sha256_after": "c76a7e21b073ecb6b3ae21e52d8ce8279de420bdb3c1d65967cef29a0870306f",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_cycle_v26\\z2079_to120\\results\\last_accepted_state.npz",
+      "original_source_sha256": "934cb729b16daf0080c0904de7cc9ed3305c5bdf9fd3d5c43ec9e9caa57a4a41"
+    },
+    {
+      "case_id": "z2082",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2082.npz",
+      "sha256_before": "c55fc37510ce80bdf1193c789edbce990c01e0380aa28004af15a3fe177d87ad",
+      "sha256_after": "c55fc37510ce80bdf1193c789edbce990c01e0380aa28004af15a3fe177d87ad",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_wet_v24\\z2082_to120\\results\\last_accepted_state.npz",
+      "original_source_sha256": "1e79528a706c32c912250b6359ac355a642e08ff4cedbc6a94ee07e8b7247daa"
+    },
+    {
+      "case_id": "z2085",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2085.npz",
+      "sha256_before": "97535799e84c5e3e02b6f4a237538f4ea02f8cde3414306e025cd7b6a0b51265",
+      "sha256_after": "97535799e84c5e3e02b6f4a237538f4ea02f8cde3414306e025cd7b6a0b51265",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_heterogeneous_q030_t120\\z2085\\results\\state_00120.344s.npz",
+      "original_source_sha256": "09574cacbde55b8ec02c042f271f812f89ef25f033f60231dd6b5cbfe398045e"
+    },
+    {
+      "case_id": "z2088",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2088.npz",
+      "sha256_before": "a1a2269fad21d8fc5551c58e69e76bae24610bc9857c8aadeaf5c50f06771f24",
+      "sha256_after": "a1a2269fad21d8fc5551c58e69e76bae24610bc9857c8aadeaf5c50f06771f24",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_heterogeneous_q030_t120\\z2088\\results\\state_00120.344s.npz",
+      "original_source_sha256": "0fb46c9beeeb85695c9e2ce331773ebeae0fe91bc37bc9601c0bd4264ce3f588"
+    },
+    {
+      "case_id": "z2091",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2091.npz",
+      "sha256_before": "83172aa43c0ad4f68feab4841bf706f617573394059cd185edc12b9962a2b3c0",
+      "sha256_after": "83172aa43c0ad4f68feab4841bf706f617573394059cd185edc12b9962a2b3c0",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_heterogeneous_q030_t120\\z2091\\results\\state_00120.344s.npz",
+      "original_source_sha256": "ef9b1dbfa2bef260505ad988cd38f65e9c40b66b7c79c705e91999025d6e166c"
+    },
+    {
+      "case_id": "z2094",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2094.npz",
+      "sha256_before": "bcbb359a17eaab344fcb0b9b0beee7032c5104b133e9c04eeb33c209eeca3e9a",
+      "sha256_after": "bcbb359a17eaab344fcb0b9b0beee7032c5104b133e9c04eeb33c209eeca3e9a",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_heterogeneous_q030_t120\\z2094\\results\\state_00120.344s.npz",
+      "original_source_sha256": "9956864b3e45eaf0384e5d7bbc33992640c586c9cfe83074e658e443a1f4cbfb"
+    },
+    {
+      "case_id": "z2097",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2097.npz",
+      "sha256_before": "d6bfd689a8f53c45c258f3ec048f4cb733d07841f656709fb1c679e5003b8813",
+      "sha256_after": "d6bfd689a8f53c45c258f3ec048f4cb733d07841f656709fb1c679e5003b8813",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_heterogeneous_q030_t120\\z2097\\results\\state_00120.344s.npz",
+      "original_source_sha256": "ca60c1c21c0222b84ec2204b3e73c6274a58c3e8ab72586ce815903053340565"
+    },
+    {
+      "case_id": "z2100",
+      "path": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\27_PL3D停算后图件更新_20261101\\snapshot\\states\\z2100.npz",
+      "sha256_before": "a275315dd03047cba4acff6ebd6a79c1e611a16b9663296d46f366cc20df40ad",
+      "sha256_after": "a275315dd03047cba4acff6ebd6a79c1e611a16b9663296d46f366cc20df40ad",
+      "unchanged": true,
+      "original_source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\runs_heterogeneous_q030\\z2100\\results\\state_00120.344s.npz",
+      "original_source_sha256": "52353c696e4b34008c8e9586570e5700c5b8a6d65690d8f5d4abb718fbf0f0ba"
+    }
+  ],
+  "field_provenance": {
+    "provider": "tabulated_layered",
+    "actual_heterogeneous_field_sampled": true,
+    "field_file": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\inputs\\heterogeneous_q030\\stress_field.npz",
+    "field_sha256": "02a18b9d966028a3a119c47feefd41b2f021d669a5c4101db5f95d152b3af38f",
+    "rule": "layer.stress_pa + bilinear(background) - layer.reference"
+  },
+  "insets": [
+    {
+      "case_id": "z1950",
+      "shape": "Sandy mudstone",
+      "side": "below",
+      "target_MD_m": 1950.0,
+      "center_MD": [
+        1956.0,
+        2027.0
+      ],
+      "line_offset_MD_m": 71.0,
+      "spacing_MD_m": 25.677083855627842,
+      "arrow_length_in": 1.3328366120998059,
+      "card_figure_fraction": [
+        0.1975430719120585,
+        0.5796891190832746,
+        0.06475454245039275,
+        0.06309517508185869
+      ],
+      "card_inches": [
+        1.0360726792062844,
+        0.5331542294417059
+      ],
+      "display_in_per_m_x": 0.014,
+      "display_in_per_m_y": 0.014,
+      "front_bounds_m": [
+        -32.7238130998588,
+        40.28137827201865,
+        1928.2044033056707,
+        1965.2868482657925
+      ],
+      "active_cells": 3836,
+      "clip_components": 1
+    },
+    {
+      "case_id": "z1971",
+      "shape": "Mudstone",
+      "side": "above",
+      "target_MD_m": 1971.0,
+      "center_MD": [
+        1985.0,
+        1935.5
+      ],
+      "line_offset_MD_m": -49.5,
+      "spacing_MD_m": 35.62360322976285,
+      "arrow_length_in": 1.1765788580869303,
+      "card_figure_fraction": [
+        0.33182224482125955,
+        0.8256235962525234,
+        0.08074685022676192,
+        0.04420957147258453
+      ],
+      "card_inches": [
+        1.2919496036281908,
+        0.37357087894333973
+      ],
+      "display_in_per_m_x": 0.014,
+      "display_in_per_m_y": 0.014,
+      "front_bounds_m": [
+        -51.25518917527681,
+        40.026925369593954,
+        1961.12884228823,
+        1986.8124764984686
+      ],
+      "active_cells": 3652,
+      "clip_components": 1
+    },
+    {
+      "case_id": "z1992",
+      "shape": "Fine sandstone",
+      "side": "below",
+      "target_MD_m": 1992.0,
+      "center_MD": [
+        1981.6770838556279,
+        2052.6770838556276
+      ],
+      "line_offset_MD_m": 71.0,
+      "spacing_MD_m": 25.677083855627842,
+      "arrow_length_in": 1.0784890320779803,
+      "card_figure_fraction": [
+        0.3342380656791002,
+        0.4921820028553552,
+        0.04331045124481492,
+        0.10537899049955535
+      ],
+      "card_inches": [
+        0.6929672199170382,
+        0.8904524697212424
+      ],
+      "display_in_per_m_x": 0.014,
+      "display_in_per_m_y": 0.014,
+      "front_bounds_m": [
+        -22.230741916325346,
+        26.266916649177382,
+        1968.853003987548,
+        2031.4567518247795
+      ],
+      "active_cells": 3752,
+      "clip_components": 1
+    },
+    {
+      "case_id": "z2016",
+      "shape": "Mudstone",
+      "side": "above",
+      "target_MD_m": 2016.0,
+      "center_MD": [
+        2020.623603229763,
+        1971.123603229763
+      ],
+      "line_offset_MD_m": -49.5,
+      "spacing_MD_m": 35.62360322976285,
+      "arrow_length_in": 0.7359121165562058,
+      "card_figure_fraction": [
+        0.5058779185774336,
+        0.7353407357744265,
+        0.08217755728096021,
+        0.04062915886963481
+      ],
+      "card_inches": [
+        1.314840916495363,
+        0.34331639244841383
+      ],
+      "display_in_per_m_x": 0.014,
+      "display_in_per_m_y": 0.014,
+      "front_bounds_m": [
+        -47.71318085645613,
+        45.204027464641214,
+        2009.7816572205174,
+        2033.3042566811184
+      ],
+      "active_cells": 3456,
+      "clip_components": 1
+    },
+    {
+      "case_id": "z2022",
+      "shape": "Mudstone parting",
+      "side": "below",
+      "target_MD_m": 2022.0,
+      "center_MD": [
+        2007.3541677112557,
+        2078.3541677112557
+      ],
+      "line_offset_MD_m": 71.0,
+      "spacing_MD_m": 25.677083855627842,
+      "arrow_length_in": 1.4578194452495565,
+      "card_figure_fraction": [
+        0.43637582806621367,
+        0.4588475411537023,
+        0.09098082279909347,
+        0.03931749686471658
+      ],
+      "card_inches": [
+        1.4556931647854952,
+        0.33223284850685514
+      ],
+      "display_in_per_m_x": 0.013999999999999999,
+      "display_in_per_m_y": 0.014,
+      "front_bounds_m": [
+        -51.14301372524562,
+        51.83506947371832,
+        2011.0309010311064,
+        2033.761818781596
+      ],
+      "active_cells": 3697,
+      "clip_components": 1
+    },
+    {
+      "case_id": "z2049",
+      "shape": "Fine sandstone",
+      "side": "above",
+      "target_MD_m": 2049.0,
+      "center_MD": [
+        2056.247206459526,
+        2006.7472064595258
+      ],
+      "line_offset_MD_m": -49.5,
+      "spacing_MD_m": 35.62360322976285,
+      "arrow_length_in": 0.6890548146161878,
+      "card_figure_fraction": [
+        0.6918198939126561,
+        0.6202990577754376,
+        0.059835661177061406,
+        0.08656638130846861
+      ],
+      "card_inches": [
+        0.9573705788329832,
+        0.7314859220565599
+      ],
+      "display_in_per_m_x": 0.014,
+      "display_in_per_m_y": 0.014,
+      "front_bounds_m": [
+        -38.5959047026239,
+        28.787708071160615,
+        2021.216808656737,
+        2072.4658030893484
+      ],
+      "active_cells": 4350,
+      "clip_components": 1
+    },
+    {
+      "case_id": "z2082",
+      "shape": "Fine sandstone",
+      "side": "below",
+      "target_MD_m": 2082.0,
+      "center_MD": [
+        2033.0312515668836,
+        2104.031251566884
+      ],
+      "line_offset_MD_m": 71.0,
+      "spacing_MD_m": 25.677083855627842,
+      "arrow_length_in": 3.843942029850079,
+      "card_figure_fraction": [
+        0.5779168497959188,
+        0.37755040672108175,
+        0.05984467566818863,
+        0.0691813486918132
+      ],
+      "card_inches": [
+        0.9575148106910182,
+        0.5845823964458213
+      ],
+      "display_in_per_m_x": 0.014,
+      "display_in_per_m_y": 0.013999999999999999,
+      "front_bounds_m": [
+        -24.327860355128557,
+        43.06605469422989,
+        2072.079804991265,
+        2112.835690451681
+      ],
+      "active_cells": 3798,
+      "clip_components": 1
+    },
+    {
+      "case_id": "z2100",
+      "shape": "Bauxitic mudstone",
+      "side": "above",
+      "target_MD_m": 2100.0,
+      "center_MD": [
+        2091.8708096892888,
+        2042.3708096892888
+      ],
+      "line_offset_MD_m": -49.5,
+      "spacing_MD_m": 35.62360322976285,
+      "arrow_length_in": 1.0141258115370164,
+      "card_figure_fraction": [
+        0.8685843240088249,
+        0.5357497369821207,
+        0.05584885555127017,
+        0.07151888933595862
+      ],
+      "card_inches": [
+        0.893581688820322,
+        0.6043346148888504
+      ],
+      "display_in_per_m_x": 0.014,
+      "display_in_per_m_y": 0.014,
+      "front_bounds_m": [
+        -24.059212322390405,
+        38.76805116477544,
+        2072.6352350069565,
+        2114.801993213303
+      ],
+      "active_cells": 3817,
+      "clip_components": 1
+    }
+  ],
+  "inset_collisions": [],
+  "layout_attempts": [
+    {
+      "count": 8,
+      "scale_in_per_m": 0.014,
+      "collisions": []
+    }
+  ],
+  "panel_c_series": {
+    "L_max_fill_mean_m": [
+      72.91146530136747,
+      73.67701540078772,
+      74.34227189500326,
+      74.34721310486964,
+      71.69346715321502,
+      76.02369318113767,
+      76.6192108572128,
+      91.10481300567301,
+      91.74014193813862,
+      78.4406280972194,
+      88.18415985715917,
+      85.30570801335762,
+      78.63271824928206,
+      63.8911844640492,
+      46.83468934487588,
+      78.40280317176904,
+      76.22694261330774,
+      82.90484197256255,
+      83.90798084589804,
+      68.59316755427545,
+      88.62250633658128,
+      57.21797803895744,
+      92.80350121443644,
+      69.19735645388472,
+      102.74419320358317,
+      64.58853813968156,
+      102.25104155342325,
+      62.391158035111644,
+      74.74450905943141,
+      90.79390359006968,
+      61.51286653263843,
+      51.08254066087099,
+      48.03621532270398,
+      66.54128321086253,
+      79.81379991943959,
+      81.45205091145779,
+      81.42978437386942,
+      89.13190432531498,
+      80.42986962836758,
+      79.23962529765566,
+      55.409545891350106,
+      32.36034212736593,
+      65.65982607726363,
+      65.75474476529854,
+      66.30197560182478,
+      66.47236251761572,
+      66.3768312445329,
+      65.9944176553938,
+      65.00904253519795,
+      63.44772452118775,
+      61.7462913452822
+    ],
+    "H_max_fill_mean_m": [
+      35.40454965921616,
+      35.7942173807593,
+      36.54541021491828,
+      37.518279722460804,
+      47.27179580039282,
+      39.92398839744204,
+      24.624239891756062,
+      25.129367445622584,
+      25.14471099432414,
+      23.438694654139663,
+      26.471482968976506,
+      32.116349770870066,
+      52.3884048214697,
+      65.9347613349563,
+      58.908254339053535,
+      47.33512319988764,
+      40.15155011071176,
+      38.81407270482645,
+      38.65684195453661,
+      38.30252295197185,
+      36.715393399874344,
+      27.744096528845212,
+      22.675233605885104,
+      21.137325341951083,
+      20.69969423691113,
+      19.12247193471112,
+      20.918551305552405,
+      22.226084198453137,
+      28.93846865412357,
+      31.070696711416346,
+      31.89099685849845,
+      34.012245362327,
+      45.045106549998486,
+      51.08486365792474,
+      26.400176486642376,
+      25.65336411035666,
+      25.406191157941485,
+      25.708527165272763,
+      25.47507819100121,
+      25.81333947392626,
+      26.85675649176258,
+      43.08956236758415,
+      44.761845580215805,
+      39.61936620069442,
+      39.59942938542993,
+      39.6087829273573,
+      39.65583401517591,
+      39.70025092690005,
+      39.755688119699215,
+      39.89128593630429,
+      40.085755639152474
+    ],
+    "L_left_fill_mean_m": [
+      32.66522105702245,
+      33.4622454249173,
+      34.218940983106066,
+      34.27486544943504,
+      32.874272361966476,
+      43.37897654945286,
+      43.69169242481923,
+      51.15549220361583,
+      51.62311326607835,
+      45.54361838360802,
+      51.341773607216126,
+      49.80120541737287,
+      46.4089250414459,
+      37.736203090721844,
+      22.094313043591168,
+      35.30680814447638,
+      34.583330626606376,
+      38.10651357122477,
+      38.782464620693816,
+      31.291092110916757,
+      43.22076236245372,
+      32.16031713652317,
+      47.703385978444445,
+      38.74599138477355,
+      51.089550338883384,
+      33.60753391306508,
+      48.34770238844814,
+      31.833755832132304,
+      37.28907190935991,
+      45.37085267309149,
+      33.185287217302644,
+      26.399804114569225,
+      23.68744996868812,
+      38.56382390426998,
+      43.843740864322406,
+      44.376126680023425,
+      43.714271312950075,
+      46.427785150123356,
+      42.56512072685371,
+      41.89713366322134,
+      29.297746995109733,
+      17.850902830730224,
+      23.270269056346493,
+      23.750225898122274,
+      24.149646606494112,
+      24.23874763094904,
+      24.300756381233057,
+      24.384672882626663,
+      24.415885638734686,
+      24.21597130071954,
+      23.879217632837648
+    ],
+    "L_right_fill_mean_m": [
+      40.24624424434502,
+      40.214769975870425,
+      40.1233309118972,
+      40.0723476554346,
+      38.81919479124855,
+      32.644716631684815,
+      32.927518432393576,
+      39.94932080205718,
+      40.11702867206027,
+      32.89700971361138,
+      36.84238624994305,
+      35.50450259598475,
+      32.22379320783617,
+      26.15498137332736,
+      24.740376301284716,
+      43.09599502729266,
+      41.643611986701366,
+      44.798328401337784,
+      45.12551622520422,
+      37.302075443358696,
+      45.40174397412756,
+      25.05766090243427,
+      45.10011523599199,
+      30.45136506911117,
+      51.65464286469978,
+      30.981004226616477,
+      53.90333916497511,
+      30.55740220297934,
+      37.455437150071496,
+      45.423050916978184,
+      28.327579315335782,
+      24.682736546301765,
+      24.34876535401586,
+      27.97745930659255,
+      35.97005905511718,
+      37.075924231434364,
+      37.71551306091935,
+      42.70411917519162,
+      37.86474890151387,
+      37.342491634434325,
+      26.111798896240373,
+      14.509439296635708,
+      42.38955702091714,
+      42.004518867176266,
+      42.15232899533066,
+      42.233614886666686,
+      42.07607486329984,
+      41.609744772767144,
+      40.59315689646326,
+      39.23175322046821,
+      37.86707371244455
+    ]
+  },
+  "PDE_results_interpolated": 0,
+  "passed": true,
+  "figure_files": {
+    "Coal_Retained_MaxWidth_Violins_EN.png": "f4596fc1497a25c78365c4277d13adbdb94588bf9afd994ed109f519229e2ee1"
+  }
+}

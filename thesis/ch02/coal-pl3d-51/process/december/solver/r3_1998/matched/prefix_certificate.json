@@ -1,0 +1,52 @@
+{
+  "source_run": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1998\\source",
+  "checkpoint_time_s": 107.63221497841711,
+  "history_rows": 655,
+  "original_seed_time_s": 0.344488330205279,
+  "original_seed_volume_m3": 0.009851929462360718,
+  "source_history_sha256": "35975b609e12bed2cc8f30990594fdc0115b3aad5e9d403e91904f97df6d0809",
+  "source_supply_journal_sha256": "5421647bef2b752aa3d3700d6a8c8ab462ceb678bb08f1fa0d19b0b2018052fe",
+  "copied_source_files": {
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1998\\source\\results\\seed_state.npz": "8c8e5ff991a1f2b19bdf5acb03fe32c8b6e12829ccff8327be301e12d3c3332f",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1998\\source\\results\\seed_state_front.csv": "52459295ef82a203008612e00a204a3c36410fa0a71b6b8f85f0711ccd3c3ab3",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1998\\source\\results\\seed_checks.json": "3e7d4a1f008b1414e11450c7a51d15658b8c3e88a7c3f07b016b2896ee15922f",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1998\\source\\results\\coordinate_metadata.json": "10dbceea56de4b2ea661017a784c01160032e2412fa04a22582bfbcba1f4bd04",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1998\\source\\results\\geology_metadata.json": "92f493eb26994ecbecda70790985ef5ce0779a30c474ca72c860956ccc04440c",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1998\\source\\results\\state_00003.344s.npz": "d7e67dff863625a4a66e78e3d424e59156d24a9e7417db220a63935104810271",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1998\\source\\results\\state_00030.344s.npz": "b8a279e15552e94ca57a3aaf66450859494924eb3c890f2d61aefb018e2d68f7",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1998\\source\\results\\state_00060.344s.npz": "6b20eec23ddca079e9aa0448822c3fb300db8b87f5783d8feb306e3c4aca761f",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1998\\source\\results\\state_00090.344s.npz": "a8dfe195c869fcf0293ed710a770323b7f1f4da15f03b56b703fe73dc62ee30a",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1998\\source\\results\\state_00003.344s_front.csv": "76ae493fae708fd9bedf97e5afd785a2a13935f2dba8b536dd54c684af59f5f9",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1998\\source\\results\\state_00030.344s_front.csv": "f1a36e70eba0104b7ff1277d3eb5d643cd8b0c6a8308d5da568cb501cc8eec1f",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1998\\source\\results\\state_00060.344s_front.csv": "32028e61edb036470b9af048b23b8620c350c91e534420e9a65fe4298bb9e1e8",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r3_1998\\source\\results\\state_00090.344s_front.csv": "999b5fdf4340f651972f273fc0dad4164937f9ba28b95b61b05d83003c67bd2a"
+  },
+  "exact_checkpoint_supply_certificate": {
+    "time_s": 107.63221497841711,
+    "old_time_s": 107.63217591591712,
+    "dt_s": 3.90625e-05,
+    "limited_ids": [
+      14234,
+      14235,
+      14236,
+      14237
+    ],
+    "actual_leakoff_m3": 1.6883250768290358e-07,
+    "potential_Carter_volume_m3": 1.6885023620477664e-07,
+    "actual_leakoff_sha256": "50c59f4adbae77d3682d8ba21b61aecc1de9c1eee53426f886ae315bc0537c4f",
+    "potential_Carter_sha256": "6047fa47b4fd5fdb963dd9156bd3f78b3fca0658edb85029a6e00e846d1198f6",
+    "maximum_leakoff_bound_excess_m3": -0.0,
+    "maximum_limited_pressure_error_pa": 0.0,
+    "expected_volume_m3": 3.2179837145896926,
+    "source": "actual native EHL result; no pressure or aperture edited",
+    "seed": false,
+    "passed": true,
+    "actual_volume_m3": 3.2179837145896926,
+    "independently_recomputed_mass_relative_error": 0.0,
+    "minimum_fluid_pressure_pa": 1.0,
+    "front_sha256": "3bc5d7aef3a4751e5e06c9b1406f0d2014aab3717da777f425298f1ebb7f12b5",
+    "width_sha256": "6a9680a73fc17cedc2aaf891e8e8f899a455ea6a38ec2f8396605edd1e636236",
+    "fluid_pressure_sha256": "6f155183c344c0af747d68556a4d400c43d3a771737561f348baa499a480a09f"
+  },
+  "all_prefix_rows_pressure_and_global_mass_checked": true
+}

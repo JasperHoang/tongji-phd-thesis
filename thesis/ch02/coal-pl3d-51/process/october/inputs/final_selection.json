@@ -1,0 +1,13 @@
+{
+  "selection_mode": "explicit_user_instruction",
+  "injection_rate_m3_s": 0.03,
+  "injection_rate_m3_min": 1.8,
+  "injection_duration_s": 180.0,
+  "new_injected_volume_m3": 5.4,
+  "time_display_mode": "elapsed_from_seed",
+  "seed_time_s": 0.344488330205279,
+  "solver_target_time_s": 180.34448833020528,
+  "stress_field_sha256": "02a18b9d966028a3a119c47feefd41b2f021d669a5c4101db5f95d152b3af38f",
+  "two_dimensional_heterogeneity": true,
+  "source_campaign": "campaign_heterogeneous_q030.json"
+}

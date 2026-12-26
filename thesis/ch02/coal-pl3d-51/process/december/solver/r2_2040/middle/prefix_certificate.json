@@ -1,0 +1,47 @@
+{
+  "source_run": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2040\\initial",
+  "checkpoint_time_s": 73.42133916076622,
+  "history_rows": 911,
+  "original_seed_time_s": 0.344488330205279,
+  "original_seed_volume_m3": 0.009851929462360718,
+  "source_history_sha256": "91a2f60e8148eec652d08e4d1834be0235c38131c80a8d902e6107615d612ab5",
+  "source_supply_journal_sha256": "abfc1c886e58db7e70024de7b0f55ebc31af29409164b2175e5c718d628f4034",
+  "copied_source_files": {
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2040\\initial\\results\\seed_state.npz": "db237d42816804960d9fa8dc2ba2fadcfd67753885bad946f653508efaefadcf",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2040\\initial\\results\\seed_state_front.csv": "2265c0b2d28c0b2280c3691b08d2134efbe7733a76260aba99d3d99a7c39231d",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2040\\initial\\results\\seed_checks.json": "3e7d4a1f008b1414e11450c7a51d15658b8c3e88a7c3f07b016b2896ee15922f",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2040\\initial\\results\\coordinate_metadata.json": "ad05205a1e182f394c18571d79558e516b9daf331147ec76334af16fd811435d",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2040\\initial\\results\\geology_metadata.json": "ab54bf8eeb58647e8cfe068d86b07f5d07d5e774e05d1952892965e09f4d5f83",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2040\\initial\\results\\state_00003.344s.npz": "939d522d6d56adfb1d05a97006cef33700b966df29adf1a1af0634c89980f22a",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2040\\initial\\results\\state_00030.344s.npz": "d13fd5bb3fdf4afab03afdd557bd47212f09ddb97627f2cb044ec53351330180",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2040\\initial\\results\\state_00060.344s.npz": "15039ac41c231599d06e16516d59ccd78ac8f8cd176db0cfdb2e722c406b4542",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2040\\initial\\results\\state_00003.344s_front.csv": "df9128347a2d85b1f5814aa44624486bf27a07204a59118ed1b97b2aa001b14c",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2040\\initial\\results\\state_00030.344s_front.csv": "950c753f49346b7d3823a3dac288e217473b7dfc325cd069ae9b749463c4fbdd",
+    "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\r2_2040\\initial\\results\\state_00060.344s_front.csv": "145f56263063105f3ad7649dc8b4e18de59a5f6f5b0353576d6e6d1f12305511"
+  },
+  "exact_checkpoint_supply_certificate": {
+    "actual_leakoff_m3": 0.00032861755311182263,
+    "actual_leakoff_sha256": "19940ccd53cf1ccccf7e58a2893c29bb23d5cff1e9bb62890f399f8640416e95",
+    "actual_volume_m3": 2.3352250199799283,
+    "dt_s": 0.08,
+    "expected_volume_m3": 2.3352250199799154,
+    "fluid_pressure_sha256": "42b4ac3966d4f6b056f214429450ed77c4a5465b697a7df809b102b72207b104",
+    "front_sha256": "07e2d45655c51351cf30f986683614fa6cd6bb16fd17b5f42b3955ea389d42ed",
+    "independently_recomputed_mass_relative_error": 5.5149233908784434e-15,
+    "limited_ids": [
+      11180
+    ],
+    "maximum_leakoff_bound_excess_m3": -0.0,
+    "maximum_limited_pressure_error_pa": 0.0,
+    "minimum_fluid_pressure_pa": 1.0,
+    "old_time_s": 73.34133916076622,
+    "passed": true,
+    "potential_Carter_sha256": "4dc6a653c0a1bdb7e44ce36eeb1b30f6d09d6708f7c56380c557ea2e20e54274",
+    "potential_Carter_volume_m3": 0.000328621362794099,
+    "seed": false,
+    "source": "actual native EHL result; no pressure or aperture edited",
+    "time_s": 73.42133916076622,
+    "width_sha256": "f6e4dafcdf7db222ac5a845084fcd286beeb04f2457a2e4a0813f456ed75035c"
+  },
+  "all_prefix_rows_pressure_and_global_mass_checked": true
+}

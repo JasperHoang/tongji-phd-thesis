@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "full_state": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2061\\r2\\bal\\capture\\accepted_states\\output_000008.npz",
+  "sha256": "1ef61c7a85130fd85b62ec6440f5d0312bf5ae28f8241378531046b9cd22e0e4",
+  "terminal_field": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2061\\r2\\bal\\results\\state_00115.666s.npz",
+  "terminal_field_sha256": "b518a2b56a57d44f083be26932dd73256329f782c3c745125830ae95d065c7a0",
+  "terminal_clock_s": 115.6659318888679,
+  "seed_time_s": 0.344488330205279,
+  "elapsed_s": 115.32144355866262,
+  "seed_volume_m3": 0.009851929462360718,
+  "end_pumped_m3": 3.5999999999999996,
+  "grid_fields_bitwise_equal": [
+    "time_s",
+    "nx",
+    "ny",
+    "hx_m",
+    "hy_m",
+    "depth_m",
+    "x_m",
+    "fill_fraction",
+    "aperture_m",
+    "net_pressure_pa",
+    "fluid_pressure_pa",
+    "front_segments_m",
+    "source_actual_x_m",
+    "source_actual_depth_m",
+    "active",
+    "closed",
+    "channel",
+    "fully_traversed"
+  ],
+  "metrics": {
+    "length_m": 89.56601764832887,
+    "height_m": 26.148923021291466,
+    "top_depth_m": 2046.6845193887148,
+    "bottom_depth_m": 2072.8334424100062,
+    "area_m2": 1673.9782523112876,
+    "volume_m3": 3.4534882929109036,
+    "max_aperture_mm": 4.605768574306849,
+    "leakoff_m3": 0.15636363655527907
+  },
+  "verified_history_rows": 384,
+  "history_sha256": "d2f4a9cb4c68a0997bd11909a6a9afcbc031f2a71f18f1077aa0e0d62cba05ff",
+  "maximum_mass_relative_error": 1.4007251388743944e-12,
+  "maximum_history_pumping_discrepancy_m3": 4.440892098500626e-16,
+  "max_tail_R": 0.8778144655858178,
+  "min_tail_pressure_pa": 0.9999999925494194,
+  "maximum_step_relative_error": 8.923219067291224e-14,
+  "renewed_pressure_audits": {
+    "bal": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z2061\\r2\\bal\\pressure_history_audit.json"
+  },
+  "checksums": {
+    "checked_tail.json": "d87075621855ddc2f4114db355b9a69ea17fbcdf619a6b7785efb550cafcc340",
+    "segment_audit.json": "021d794c274730541cea8582eee0873a29b8367ea0062f721b5c230f0553368b",
+    "verify_terminal.py": "6fc13fdc080f1a9c2dd6fce79df840f56b3aad50e529759085a0a8677cb83f1d",
+    "seal2061.py": "4411eec03e63159c80a5e91574b717b67409fb9b35509275092696e05d5e6efd"
+  }
+}

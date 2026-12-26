@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": {
+    "finite_nonnegative_totals": true,
+    "independent_seed_schedule_balance": true,
+    "original_total_injection_not_exceeded": true,
+    "independent_component_and_parent_storage_agree": true,
+    "returned_original_endpoint": true
+  },
+  "volume_m3": 3.2950572999048835,
+  "leakoff_m3": 0.1340202698355405,
+  "added_from_original_schedule_m3": 3.4192256402779457,
+  "seed_volume_m3": 0.009851929462360718,
+  "expected_total_m3": 3.4290775697403064,
+  "independent_cumulative_relative_error": 3.431932880397894e-14,
+  "threshold": 1e-06,
+  "original_nine_unchanged": true,
+  "accepted_steps": 0
+}

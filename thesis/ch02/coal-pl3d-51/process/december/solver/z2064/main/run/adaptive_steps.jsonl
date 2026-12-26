@@ -1,0 +1,7 @@
+{"event": "start", "old_time_s": 100.9045069251656, "native_proposed_dt_s": 0.18227564189802836, "forwarded_dt_s": 0.16}
+{"event": "cooldown_decision", "time_s": 101.0645069251656, "current_failed_larger_count": 0, "current_attempt_receipts": [{"old_time_s": 100.9045069251656, "native_proposed_dt_s": 0.16, "forwarded_dt_s": 0.16, "returned_status": 1, "actual_returned_duration_s": 0.1599999999999966}], "uncertain_inner_schedule_failures_skipped": 0, "original_next_target_s": 101.6077112278547, "next_cap_s": 0.25, "one_success_cooldown": false}
+{"event": "successful_return", "time_s": 101.0645069251656, "dt_s": 0.1599999999999966, "next_cap_s": 0.25}
+{"event": "start", "old_time_s": 101.0645069251656, "native_proposed_dt_s": 0.19025934986993512, "forwarded_dt_s": 0.19025934986993512}
+{"event": "cooldown_decision", "time_s": 101.25476627503554, "current_failed_larger_count": 0, "current_attempt_receipts": [{"old_time_s": 101.0645069251656, "native_proposed_dt_s": 0.19025934986993512, "forwarded_dt_s": 0.19025934986993512, "returned_status": 1, "actual_returned_duration_s": 0.1902593498699332}], "uncertain_inner_schedule_failures_skipped": 0, "original_next_target_s": 101.6077112278547, "next_cap_s": 0.25, "one_success_cooldown": false}
+{"event": "successful_return", "time_s": 101.25476627503554, "dt_s": 0.1902593498699332, "next_cap_s": 0.25}
+{"event": "start", "old_time_s": 101.25476627503554, "native_proposed_dt_s": 0.19975277106813372, "forwarded_dt_s": 0.19975277106813372}

@@ -1,0 +1,3 @@
+{"event": "start", "old_time_s": 101.25476627503554, "native_proposed_dt_s": 0.19975277106813372, "forwarded_dt_s": 0.0285}
+{"event": "cooldown_decision", "time_s": 101.28326627503553, "current_failed_larger_count": 0, "current_attempt_receipts": [{"old_time_s": 101.25476627503554, "native_proposed_dt_s": 0.0285, "forwarded_dt_s": 0.0285, "returned_status": 1, "actual_returned_duration_s": 0.028499999999993975}], "uncertain_inner_schedule_failures_skipped": 0, "original_next_target_s": 101.6077112278547, "next_cap_s": 0.05699999999998795, "one_success_cooldown": false}
+{"event": "successful_return", "time_s": 101.28326627503553, "dt_s": 0.028499999999993975, "next_cap_s": 0.05699999999998795}

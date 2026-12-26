@@ -1,0 +1,113 @@
+{
+  "case_id": "z1965",
+  "status": "bounded_original_continuation_finished",
+  "native_attempts": 1,
+  "actual_extended_maps": 2,
+  "accepted_steps": 1,
+  "checkpoint_commits": 1,
+  "automatic_formal_launch": false,
+  "source_time_s": 91.11095943005876,
+  "rate_m3_s": 0.8,
+  "steps": [
+    {
+      "step": 1,
+      "status": "original_checks_passed_atomic_committed",
+      "source": "G:\\thesis_code\\可压性指数\\deliverables\\薄煤层工程响应型可压裂性综合交付包_2026-08-14\\16_煤层PL3D_150m_3m_180s_20261027\\a221\\revision05\\run_z1965_component267_to_target\\accepted_step_001",
+      "source_manifest_sha256": "13f036243002b82b90cda9923919aa85e9546896cdcf56e478cfac6412f2248a",
+      "source_time_s": 91.11095943005876,
+      "step_contract": {
+        "maximum_requested_dt_s": 0.1,
+        "source_manifest_sha256": "13f036243002b82b90cda9923919aa85e9546896cdcf56e478cfac6412f2248a",
+        "previous_accepted_dt_s": 0.1,
+        "previous_accepted_dt_hex": "0x1.999999999999ap-4",
+        "requested_dt_s": 0.1,
+        "requested_dt_hex": "0x1.999999999999ap-4",
+        "requested_factor": 1.0,
+        "expected_scheduled_dt_s": 0.1,
+        "expected_scheduled_dt_hex": "0x1.999999999999ap-4",
+        "old_time_s": 91.11095943005876,
+        "expected_end_time_s": 91.21095943005875,
+        "next_original_target_s": 91.46948833020528,
+        "expected_original_scheduler_cap": false,
+        "original_rate_m3_s": 0.8,
+        "seed_time_s": 0.344488330205279,
+        "seed_volume_m3": 0.009851929462360718,
+        "source_history_rows": 268,
+        "maximum_source_history_cumulative_relative_error": 1.3791199745123566e-13,
+        "maximum_recorded_schedule_error_m3": 0.0,
+        "original_added_m3": 3.3131768798827803,
+        "prospective_added_m3": 3.393176879882776,
+        "original_added_target_m3": 3.6,
+        "prospective_remaining_m3": 0.20682312011722415,
+        "old_volume_m3": 3.169087617264456,
+        "old_cumulative_leakoff_m3": 0.1539411920806418,
+        "no_frozen_F_width_pressure_or_velocity_scaling": true
+      },
+      "actual_dt_s": 0.1,
+      "actual_map_dt_s": [
+        0.1,
+        0.1
+      ],
+      "actual_extended_maps": 2,
+      "committed": true,
+      "native_status": 1,
+      "native_outer_complete": true,
+      "exploratory_input_events": [
+        {
+          "action": "actual_fresh_candidate_to_original_outer",
+          "R": 0.08400799467880359,
+          "actual_map": 1,
+          "accepted_steps": 0,
+          "checkpoint_commits": 0
+        },
+        {
+          "action": "actual_fresh_candidate_to_original_outer",
+          "R": 0.04160100797752177,
+          "actual_map": 2,
+          "accepted_steps": 0,
+          "checkpoint_commits": 0
+        }
+      ],
+      "unaccepted_candidate": {
+        "path": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z1965\\r2\\step_001\\complete_unaccepted_candidate.npz",
+        "sha256": "6fbc3669e6a4755dcbc37a5bd8040e59022369057238d983e4f78a1c60e7bf8a",
+        "array_count": 3664,
+        "schema_sha256": "ae76eb4dd5f0cfeecf9ca68d748525ea0c270dc239f3a2f139cce1a0591d5c92",
+        "roundtrip_passed": true
+      },
+      "native_complete_candidate_archived_before_audits": true,
+      "all_original_nine_passed": true,
+      "independent_cumulative_passed": true,
+      "proposed_checkpoint": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z1965\\r2\\accepted_step_001",
+      "manifest_sha256": "6eab880477d3782ee14fa817bbe258d4970a9c615ad45dbd89d2d8d0ac541576",
+      "history_row": {
+        "time_s": 91.21095943005875,
+        "elapsed_from_seed_s": 90.86647109985347,
+        "length_m": 76.13544588954866,
+        "height_m": 39.901437263745365,
+        "top_depth_m": 1945.4388989712359,
+        "bottom_depth_m": 1985.3403362349814,
+        "area_m2": 1698.7655227688792,
+        "volume_m3": 3.2488602605854027,
+        "leakoff_m3": 0.15416854875976152,
+        "pumped_since_seed_m3": 3.393176879882776,
+        "expected_volume_m3": 3.248860260585375,
+        "mass_relative_error": 8.090889778862116e-15,
+        "max_aperture_mm": 5.594711553053558,
+        "source_net_pressure_mpa": 2.373260369335368,
+        "n_crack_cells": 3583,
+        "n_closed_cells": 0,
+        "last_step_closed_leakoff_m3": 0.0,
+        "finite_fields": true,
+        "nonnegative_aperture": true,
+        "boundary_clear": true
+      }
+    }
+  ],
+  "latest_committed_source": "G:\\thesis_code\\可压性指数\\deliverables\\PL3D_p11_20261213\\solver\\z1965\\r2\\accepted_step_001",
+  "latest_committed_manifest_sha256": "6eab880477d3782ee14fa817bbe258d4970a9c615ad45dbd89d2d8d0ac541576",
+  "terminal_reached": false,
+  "cleanup_errors": [],
+  "wall_s": 206.26600000000326,
+  "protected_sources_unchanged": true
+}
