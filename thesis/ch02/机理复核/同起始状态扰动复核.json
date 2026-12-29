@@ -1,0 +1,47 @@
+{
+  "parent_archive_size": 2721,
+  "usable_states": 2716,
+  "cases": 36,
+  "ties_method": "midrank",
+  "comparison": "同一起始状态其余旧尖端；以一次失效尖端集合的百分位中位数给每个状态一票",
+  "state_level": {
+    "lower": 86,
+    "higher": 2629,
+    "tie": 1,
+    "n": 2716,
+    "median": 0.8922151394422311,
+    "p_two_sided": null,
+    "p_scientific": "2.22861518E-653"
+  },
+  "case_level": {
+    "lower": 2,
+    "higher": 34,
+    "tie": 0,
+    "n": 36,
+    "median": 0.8624694886772498,
+    "p_two_sided": 1.941225491464138e-08
+  },
+  "case_level_mean_check": {
+    "lower": 1,
+    "higher": 35,
+    "tie": 0,
+    "n": 36,
+    "median": 0.8410551686710466,
+    "p_two_sided": 1.076841726899147e-09
+  },
+  "states_are_repeated": "同井位相邻时间的起始状态共享几何历史；推断另按注入位置汇总，均共享固定地质场。",
+  "side_exact": {
+    "states": 2713,
+    "n_positions": 36,
+    "T_observed": 0.7387935857381808,
+    "T_expected_exact": 0.33744500613091566,
+    "difference": {
+      "lower": 8,
+      "higher": 28,
+      "tie": 0,
+      "n": 36,
+      "median": 0.4895553070795531,
+      "p_two_sided": 0.0011932429624721408
+    }
+  }
+}
