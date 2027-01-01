@@ -1,0 +1,718 @@
+% !TeX root = ../graduate.tex
+% !TeX encoding = UTF-8
+
+\chapter[层状非均质储层 PL3D 数值失效机理与稳定性研究]{层状非均质储层 PL3D \\数值失效机理与稳定性研究}\label{sec:2}
+\markboth{第2章\quad 层状非均质储层 PL3D 数值失效机理与稳定性研究}{第2章\quad 层状非均质储层 PL3D 数值失效机理与稳定性研究}
+
+\section{引言}\label{sec:2.1}
+
+沿井比较射孔层位时，首先要确定裂缝是否跨过层界，以及跨层后各层与裂缝接触的面积。层界附近的尖端开度较小，计算中出现的前缘停滞既可能反映层间应力差的约束，也可能源于离散求解失效。区分这两种情形，是第三章比较不同射孔位置改造效果的前提。
+
+水力裂缝从储层向邻层扩展时，层间最小水平主应力差影响裂缝能否穿层以及穿层后的缝高。Simonson 等从断裂力学角度分析了地应力、弹性性质和压力梯度对缝高的影响\cite{simonsonContainmentMassiveHydraulic1978}。Warpinski 等的现场开挖试验表明，储层与围岩之间的应力差是限制缝高的重要因素\cite{warpinskiInSituStressesPredominant1982}。薄互层中有多个应力跃变界面，裂缝抵达界面时，近尖端开度与流体流动条件随之改变。
+
+平面三维（planar three-dimensional，PL3D）模型在固定裂缝平面内计算流体流动，以三维弹性响应联系缝内压力和裂缝开度。流动、弹性变形与断裂扩展共同决定前缘的位置\cite{adachiComputerSimulationHydraulic2007b}。数值计算必须在同一时间步内求得相容的压力、开度和前缘，近尖端狭窄通道是这一耦合求解的薄弱环节。
+
+Peirce 和 Detournay 提出的隐式水平集算法（implicit level set algorithm，ILSA）利用前缘内侧单元的开度反演前缘位置，并对部分充液的尖端单元积分\cite{peirceImplicitLevelSet2008}。多尺度尖端渐近解进一步考虑了岩石韧性、流体黏性和滤失的共同作用\cite{dontsovMultiscaleImplicitLevel2017,dontsovNonsingularIntegralEquation2015}。
+
+上述渐近关系通常假定尖端附近的地应力均匀。Valov 和 Dontsov 给出了应力跃变对渐近解适用距离的影响，Valov 等据此将分层应力引入前缘跟踪\cite{valovLayerCrossingProblem2023,valovImplicitLevelSet2023}。对于离散求解，还需确定应力跃变通过哪一侧的流动连接影响尖端，以及候选前缘推进所需的液量能否由已张开的缝段及时补给。
+
+裂缝计算所用的应力场须有明确的地质来源，本章据此安排研究流程（图\ref{fig:2.1}）。第\ref{sec:2.2}节由地质剖面和测井资料建立 B106 井二维层状非均质地质模型，在井点、剖面网格和 35~Hz 地震波长三个尺度上检验，并以条件化扰动场考察扰动取值对裂缝计算的影响。第\ref{sec:2.3}节至第\ref{sec:2.5}节给出平面三维控制方程与前缘推进方法，在诊断剖面上改变注入位置，利用单元间通量诊断尖端的入流不足，分析隔层应力对近尖端开度和传导率的作用。
+
+在明确失效机理的基础上，第\ref{sec:2.6}节以均质径向裂缝解析解验证离散精度，第\ref{sec:2.7}节引入单向滤失约束和前缘暂缓续算，将 B106 井 134 个注入位置计算至 120秒。第\ref{sec:2.8}节比较网格、时间步长和计算域变化对裂缝形态、分层接触和产能指标的影响，确定计算结果的适用条件，为第\ref{sec:3}章的产能评价提供时变裂缝几何形态。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=1.000\linewidth,height=0.820\textheight,keepaspectratio]{figures/ch02/fig2-01.png}
+  \caption[图2.1]{层状非均质储层二维建模与 PL3D 稳定性研究流程}\label{fig:2.1}
+\end{figure}
+
+\section{二维层状非均质地质模型的构建与计算条件}\label{sec:2.2}
+
+\subsection{地质剖面与测井资料的结合及建模流程}\label{sec:2.2.1}
+
+平面三维计算以垂直于裂缝面的最小水平主应力作为闭合应力，层间应力跃变的位置和幅度直接影响近尖端的开度与流体流动。二维地质模型既要保留层界处的应力跃变，又要给出层内横向变化的合理幅度。B106 井长 7 段的二维模型以过井地质剖面和沿井测井解释为基础。地质剖面沿裂缝平面截自三维地质模型，该模型由多口井的测井解释建立，给出层位起伏和约 20~m 以上的横向变化。测井解释给出井点处约 1~m 分辨率的岩性、弹性参数和应力。
+
+裂缝计算采用 1.0~m×0.5~m 的网格，横向上细于地质剖面的网格。建模时先由地质剖面和测井确定地层格架、弹性参数和分层地应力，再叠加剖面网格未能表达的层内横向变化，其幅度由同组相邻层的应力统计核对（图\ref{fig:2.2}）。所得模型在井点、剖面网格和 35~Hz 地震波长三个尺度上，分别与测井解释、地质剖面及其合成地震记录对比。另以井点和剖面网格的已知应力为约束建立条件化应力场，评价层内扰动的不同取值对裂缝计算的影响。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-02.png}
+  \caption[图2.2]{二维层状非均质地质模型的资料来源、建模步骤与检验}\label{fig:2.2}
+\end{figure}
+
+\subsection{地层格架的剖面提取与井点统计}\label{sec:2.2.2}
+
+地质剖面沿三维角点网格的 I 方向通过 B106 井点，方位约为 NE\(45^{\circ}\)。平面内以水平距离 \(x\) 和自长 7 顶界向下的深度 \(u\) 为坐标，井点位于 \(x=0\)，剖面横向范围为 \(\pm\)120~m。长 7 段对应 K41～K135 共 95 层，总厚约 143~m。其中 K41～K132 的单层厚度为 1.02～1.32~m，底部 K133～K135 各厚 12.6~m，孔隙度缺测，单列为底部赋值段。
+
+各层顶、底面由网格角点双线性插值得到，属性在层内取常数，层界两侧不作平滑。沿剖面方向的层面倾角平均为 \(0.27^{\circ}\)，同层厚度的变异系数中位数为 0.3\%。在 \(\pm\)60~m 的裂缝计算范围内，层界接近水平，横向非均质主要来自层内的属性变化。
+
+以孔隙度 6\% 为界，将 K41～K132 划分为砂质组和泥质组，统计见表\ref{tab:2.1}。表中数据取自井点所在网格列，分组与第\ref{sec:3}章一致，\(\pm\)后为厚度加权标准差。砂质组由 7 套砂体组成，单套厚 1.3～19.8~m，其孔隙度、杨氏模量和最小水平主应力均高于泥质组，两组的应力均值相差 4.75~MPa（图\ref{fig:2.3}）。图中波阻抗 \(Z_{P}\) 由式（\ref{eq:ch02-1}）和式（\ref{eq:ch02-2}）换算，单位为 10\({}^{6}\) kg·m\({}^{-2}\)·s\({}^{-1}\)，剖面上的竖直虚线为井点位置。垂向相邻层应力差的均方根为 1.63~MPa，最大为 5.15~MPa。同一层沿剖面间隔 20~m 的应力半方差为 0.05~MPa\({}^{2}\)，横向变化明显弱于垂向变化。应力的分层差异与弹性参数有关，以下先换算各层的波速和各向异性参数，再据此分析分层应力。
+
+\begin{table}[!htbp]
+\centering
+\caption{B106 井长 7 段分层参数的厚度加权统计}\label{tab:2.1}
+\setlength{\tabcolsep}{4.4pt}\renewcommand{\arraystretch}{1.16}
+\fontsize{10.1bp}{13.1bp}\selectfont
+\begin{tabular}{>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.32394\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.22435\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.22435\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.22435\linewidth-2\tabcolsep\relax}}
+\toprule
+参数 & 砂质组 & 泥质组 & 底部赋值段 \\
+\midrule
+层数 & 55 & 37 & 3 \\
+累计厚度 / m & 64.09 & 41.50 & 37.80 \\
+孔隙度 / \% & 11.13\(\pm\)1.24 & 2.60\(\pm\)0.47 & 缺测 \\
+泥质含量 / \% & 19.0\(\pm\)11.7 & 70.0\(\pm\)20.0 & 81.1\(\pm\)17.1 \\
+总有机碳 / \% & 1.77\(\pm\)1.00 & 2.85\(\pm\)1.86 & 6.73\(\pm\)4.76 \\
+静态杨氏模量 / GPa & 35.66\(\pm\)2.95 & 31.04\(\pm\)5.04 & 26.53\(\pm\)6.46 \\
+泊松比 & 0.240\(\pm\)0.007 & 0.234\(\pm\)0.008 & 0.261\(\pm\)0.019 \\
+最小水平主应力 / MPa & 27.24\(\pm\)1.18 & 22.49\(\pm\)1.57 & 24.43\(\pm\)0.36 \\
+最大水平主应力 / MPa & 36.18\(\pm\)1.62 & 30.27\(\pm\)2.66 & 30.85\(\pm\)2.32 \\
+上覆应力 / MPa & 44.72\(\pm\)0.70 & 44.15\(\pm\)0.76 & 46.11\(\pm\)0.48 \\
+孔隙压力 / MPa & 14.90\(\pm\)0.22 & 14.73\(\pm\)0.24 & 15.31\(\pm\)0.09 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{砂泥岩弹性参数换算与页岩各向异性估计}\label{sec:2.2.3}
+
+测井解释给出静态杨氏模量 \(E_{s}\) 和泊松比 \(\nu\)，波速则取决于动态模量 \(E_{d}\)。将岩石近似为各向同性时，垂直层理方向的纵、横波速度见式（\ref{eq:ch02-1}）。\(\rho_{b}\) 为体积密度，资料中未含密度属性，取常数 2550~kg/m\({}^{3}\)。
+
+\ThesisEquation{eq:ch02-1}{%
+  \begin{gathered}
+    V_{P0}=\sqrt{\frac{E_{d}\left(1-\nu\right)}{\rho_{b}\left(1+\nu\right)\left(1-2\nu\right)}} \\[2pt]
+    V_{S0}=\sqrt{\frac{E_{d}}{2\rho_{b}\left(1+\nu\right)}}
+  \end{gathered}
+}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-03.png}
+  \caption[图2.3]{B106 井长 7 段的地层格架、弹性参数与最小水平主应力：（a）砂、泥质分组；（b）静态杨氏模量；（c）波阻抗；（d）沿井应力基值；（e）地质剖面应力基值}\label{fig:2.3}
+\end{figure}
+
+已发表的长 7 段动静态模量关系差别较大。Hou 等给出的陕北地区长 7 段储层岩石拟合关系见式（\ref{eq:ch02-2}）\cite{houRegionalEvaluationMethod2023}，Ju 等在盆地长 7 段采用的关系为 \(E_{s}=0.1316E_{d}+19.57\)，模量单位均为 GPa\cite{juPredictingPresentdaySitu2020}。Hou 等对两个下标的动、静态说明与惯例相反，本文按静态模量低于动态模量的一般规律取用。
+
+\ThesisEquation{eq:ch02-2}{%
+  E_{s}=0.76E_{d}-4.34
+}
+
+由砂质组的平均静态模量反算，式（\ref{eq:ch02-2}）给出的动态模量为 52.6~GPa，纵波速度为 4.93~km/s。Ju 等的关系给出 122.3~GPa 和 7.52~km/s，明显高于致密砂岩的一般波速，原因是该关系斜率较小，由静态模量反算动态模量时误差被放大。以下采用式（\ref{eq:ch02-2}）。
+
+换算后，砂质组和泥质组的平均波阻抗分别为 12.57×10\({}^{6}\) 和 11.74×10\({}^{6}\) kg·m\({}^{-2}\)·s\({}^{-1}\)，纵横波速度比分别为 1.71 和 1.70。两组的区分度以均值差与组内标准差之比表示，波阻抗为 1.28，纵横波速度比为 0.75（图\ref{fig:2.4}（a），图中为井点所在网格列的分层换算值，不含底部赋值段）。波阻抗对砂泥岩的区分能力较强，第\ref{sec:2.2.6}节的合成地震记录即以波阻抗差形成反射。两组波阻抗仍有重叠，砂、泥质分组仍以测井解释的孔隙度为准。
+
+长 7 段泥页岩层理发育，弹性性质接近对称轴垂直于层理的垂直横向各向同性（vertical transverse isotropy，VTI）介质。其各向异性程度用 Thomsen 参数表示，见式（\ref{eq:ch02-3}）\cite{thomsenWeakElasticAnisotropy1986}。\(C_{ij}\) 为刚度系数，下标 3 表示垂直层理方向。
+
+\ThesisEquation{eq:ch02-3}{%
+  \varepsilon =\frac{C_{11}-C_{33}}{2C_{33}},\quad \gamma =\frac{C_{66}-C_{44}}{2C_{44}}
+}
+
+蔡振家对 29 块长 7 段井下页岩开展了超声测试，样品近于干燥，围压为 51.71~MPa，得到的淡水—微咸水湖相页岩关系见式（\ref{eq:ch02-4}），式中速度单位为 km/s\cite{CaiBuTongChengShouDuYouJiZhiNiYeYanDeDanXingTeZhengHeXiangYingJiLi2024}。
+
+\ThesisEquation{eq:ch02-4}{%
+  \begin{gathered}
+    V_{S0}=0.5077V_{P0}+0.3722 \\[2pt]
+    \varepsilon =8.7591e^{-0.8825V_{P0}},\quad \gamma =28.3816e^{-2.0173V_{S0}}
+  \end{gathered}
+}
+
+该组样品的 \(\varepsilon\) 为 0.09～0.61。式（\ref{eq:ch02-4}）估算 \(\varepsilon\) 的均方根误差为 0.050。由全球自生自储页岩得到的关系误差为 0.081，且对强各向异性样品平均偏低 0.13\cite{zhaoEmpiricalElasticAnisotropy2023}（图\ref{fig:2.4}（b）、（c），散点为样品，实线为式（\ref{eq:ch02-4}），虚线为全球页岩关系）。式（\ref{eq:ch02-4}）拟合时已包含这批样品，上述误差反映拟合程度，不属于独立检验。两类页岩的横波关系接近，全球 164 块样品的拟合结果为 \(V_{S0}=0.5070V_{P0}+0.3809\)\cite{qinCompressionalShearWave2022}。B106 井泥质组由泊松比换算的 \(V_{S0}\) 平均为 2.70~km/s，按式（\ref{eq:ch02-4}）由 \(V_{P0}\) 估算的平均值与此相同，测井换算结果与长 7 段页岩的实测规律相符。
+
+据此，B106 井泥质组的 \(\varepsilon\) 中位数为 0.15，5\%～95\% 分位为 0.11～0.27。式（\ref{eq:ch02-4}）由页岩样品建立，不用于砂质组。砂质组分别按各向同性和弱各向异性（\(\varepsilon =0.10\)，\(\gamma =0.06\)）处理，后者取自蔡振家所测石英和长石含量合计约 77\% 的 C-18 样品\cite{CaiBuTongChengShouDuYouJiZhiNiYeYanDeDanXingTeZhengHeXiangYingJiLi2024}。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-04.png}
+  \caption[图2.4]{B106 井砂泥岩的波速特征与长 7 段页岩的速度、各向异性关系}\label{fig:2.4}
+\end{figure}
+
+\subsection{分层最小水平主应力的确定与砂泥岩应力差分析}\label{sec:2.2.4}
+
+层间刚度差异使相同构造应变在各层产生不同的水平应力。长 7 段水平应力常用组合弹簧模型估算，由上覆应力产生的侧向应力和构造应变产生的附加应力组成\cite{houRegionalEvaluationMethod2023,juPredictingPresentdaySitu2020}。对 VTI 地层，最小水平主应力见式（\ref{eq:ch02-5}）\cite{thiercelinCoreBasedPredictionLithologic1994}，将 \(e_{h}\) 与 \(e_{H}\) 互换即得最大水平主应力。
+
+\ThesisEquation{eq:ch02-5}{%
+  \sigma_{h,0}=\frac{C_{13}}{C_{33}}\left(\sigma_{v}-\alpha p_{p}\right)+\alpha p_{p}+\left(C_{11}-\frac{C_{13}^{2}}{C_{33}}\right)e_{h}+\left(C_{12}-\frac{C_{13}^{2}}{C_{33}}\right)e_{H}
+}
+
+式中，\(\sigma_{v}\) 为上覆应力，\(p_{p}\) 为孔隙压力，\(\alpha\) 为 Biot 系数，\(e_{h}\) 和 \(e_{H}\) 为最小、最大水平主应力方向的构造应变，\(C_{12}=C_{11}-2C_{66}\)。各向同性时，\(C_{13}/C_{33}\) 退化为 \(\nu /\left(1-\nu\right)\)，两个应变项的系数分别退化为 \(E_{s}/\left(1-\nu^{2}\right)\) 和 \(\nu E_{s}/\left(1-\nu^{2}\right)\)。缺少斜交层理方向的速度时，按 ANNIE 近似取 \(C_{13}=C_{33}-2C_{44}\)\cite{schoenbergIntroducingANNIESimple1996}。此时上覆应力项与各向同性情形相同，各向异性只通过构造应变项影响应力。
+
+计算采用的应力基值取自地质剖面和测井解释中的最小水平主应力，其构造应变和 Biot 系数未随资料给出。长 7 段三向应力满足 \(\sigma_{v}>\sigma_{H}>\sigma_{h}\)，属正断层型应力状态。盆地同层位 Zu115 井在 1817～1867~m 的扩展漏失试验（extended leak-off test，XLOT）得到 \(\sigma_{h}\) 为 28.1～31.4~MPa，\(\sigma_{H}\) 为 34.1～39.2~MPa\cite{juPredictingPresentdaySitu2020}。B106 井砂质组的 \(\sigma_{H}\) 平均为 36.2~MPa，位于该范围内，\(\sigma_{h}\) 平均为 27.2~MPa，比试验下限低约 0.9~MPa。以式（\ref{eq:ch02-5}）的各项对 K41～K132 的剖面应力作线性回归，仅含上覆应力和孔隙压力项时决定系数为 0.35，加入构造应变项后为 0.80，表明剖面上的层间应力差主要与刚度差异有关。
+
+为判断砂泥岩应力差对各向异性的敏感程度，先以砂质组的 \(\sigma_{h}\) 和 \(\sigma_{H}\) 标定构造应变，再用相同应变估算泥质组的应力。VTI 与各向同性的刚度比由式（\ref{eq:ch02-3}）和式（\ref{eq:ch02-4}）的动态参数求得，再乘以静态刚度。\(\alpha\) 取 0.5～1.0 时，标定的 \(e_{h}\) 为 0～0.11×10\({}^{-3}\)，\(e_{H}\) 为 0.32×10\({}^{-3}\)～0.42×10\({}^{-3}\)。Ju 等由实测应力标定的两项应变折合为 0.28×10\({}^{-3}\) 和 0.57×10\({}^{-3}\)，量级与此相当\cite{juPredictingPresentdaySitu2020}。三种弹性假设下的砂泥岩应力差见表\ref{tab:2.2}。
+
+\begin{table}[!htbp]
+\centering
+\caption{不同弹性假设下砂质组与泥质组的最小水平主应力差}\label{tab:2.2}
+\setlength{\tabcolsep}{4.4pt}\renewcommand{\arraystretch}{1.16}
+\fontsize{10.1bp}{13.1bp}\selectfont
+\begin{tabular}{>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.17996\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.27235\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.27235\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.27235\linewidth-2\tabcolsep\relax}}
+\toprule
+Biot 系数 \(\alpha\) & 砂、泥质组均各向同性\,\slash{}MPa & 泥质组 VTI，砂质组各向同性\,\slash{}MPa & 泥质组 VTI，砂质组弱各向异性\,\slash{}MPa \\
+\midrule
+0.5 & 1.8 & \(-1.5\) & 1.3 \\
+0.8 & 1.3 & \(-0.9\) & 1.1 \\
+1.0 & 1.1 & \(-0.5\) & 1.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+以砂质组减泥质组的厚度加权均值表示应力差，地质剖面的对应值为 4.75~MPa。砂、泥质组均按各向同性计算时，应力差为 1.1～1.8~MPa（表\ref{tab:2.2}、图\ref{fig:2.5}）。计入泥质组的各向异性后，泥质组应力升高 1.5～3.3~MPa，略高于砂质组。砂质组同时具有弱各向异性时，应力差回到 1.0～1.3~MPa。忽略页岩各向异性会低估最小水平主应力，这一趋势与岩心测试和页岩声波各向异性研究的认识一致\cite{zhaoEmpiricalElasticAnisotropy2023,melendez-martinezComparativeStudyAnisotropic2016}。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-05.png}
+  \caption[图2.5]{页岩各向异性对沿井最小水平主应力及砂泥岩应力差的影响：（a）、（b）\(\alpha =0.8\) 且砂质组各向同性时的沿井应力，底色为砂、泥质分组；（c）砂泥岩应力差，虚线为剖面取值}\label{fig:2.5}
+\end{figure}
+
+对砂泥岩应力高低的认识尚不统一。陕北长 7 段的分析给出砂岩应力高于页岩和泥岩\cite{cuiInsituStressAnalysis2024}。Midland 盆地的测试则显示，富黏土和有机质的层段最小主应力较高，并以黏塑性应力松弛解释\cite{kohliStratigraphicallyControlledStress2021}。本节估算对各层取同一构造应变，未计入黏塑性松弛。地质剖面的 4.75~MPa 高于表\ref{tab:2.2}的全部估算值，后续计算将其作为砂体高应力、泥层低应力的强应力差情形。裂缝优先进入泥质层的结论须以分层闭合应力测试核实。
+
+\subsection{层内横向变化的随机表征与条件化处理}\label{sec:2.2.5}
+
+地质剖面的横向网格约 20~m，网格内部的应力变化未能表达。裂缝计算的横向网格为 1~m，前缘在同一层内的推进受这一尺度变化的影响，因此在分层应力基值上叠加二维扰动。
+
+固定裂缝面上的闭合应力由分层最小水平主应力基值与二维扰动叠加得到，见式（\ref{eq:ch02-6}）和式（\ref{eq:ch02-7}）。\(\eta\) 为零均值、单位方差的高斯相关场，扰动的标称标准差为 0.8~MPa。水平和垂向相关长度分别为 8~m 和 1.5~m，均以相关系数降至 1/e 的距离定义。
+
+\ThesisEquation{eq:ch02-6}{%
+  \sigma_{h}\left(x,u\right)=\sigma_{h,0}\left(x,u\right)+\sigma_{\eta}\, \eta \left(x,u\right)
+}
+
+\ThesisEquation{eq:ch02-7}{%
+  \rho \left(\Delta x,\Delta u\right)=\exp \left[-{\left(\frac{\Delta x}{\ell_{x}}\right)}^{2}-{\left(\frac{\Delta u}{\ell_{u}}\right)}^{2}\right]
+}
+
+为保留层界上的应力跃变，分层基值按层段赋值，连续扰动则由白噪声经高斯滤波并按离散核范数归一化得到。全局随机场向外保留至少 4 倍相关长度的缓冲范围，同组各注入位置取自同一次实现。
+
+扰动的幅度由地质剖面的分层应力统计核对。沿剖面统计同一砂质或泥质层段内相邻 1～5 层的应力半方差，结果为 0.73～0.83~MPa\({}^{2}\)，折合标准差约 0.88~MPa，与所取的 0.8~MPa 接近。半方差在相邻层间已趋于稳定，说明应力的垂向相关距离不超过单层厚度的量级，所取的 1.5~m 与此相当。水平相关长度取 8~m，小于剖面网格宽度，只用于描述网格内部的变化。现有资料不能直接给出这一长度，其取值以不超过剖面网格宽度为限。
+
+该扰动场为非条件随机实现，只生成一次，134 个注入位置在同一应力场中计算。各位置之间的差别来自注入深度，不受扰动重新抽样的影响。叠加扰动后，\(\pm\)60~m 范围内 K41～K132 的应力与地质剖面应力的相关系数为 0.958，砂、泥质组的剖面应力均值差由 4.86~MPa（井点所在网格列为 4.75~MPa）变为 4.79~MPa，各层平均应力偏移的均方根为 0.25~MPa。应力跃变超过 1~MPa 的砂泥岩界面，两侧应力的高低次序均未改变。二维应力场的分层结构和砂泥岩应力差由地质剖面控制，扰动只补充层内变化。
+
+非条件实现不要求复现井点和各剖面网格的已知值。井点处各层平均应力与测井解释的均方根偏差为 0.75~MPa，单层最大为 2.08~MPa，剖面网格平均应力的均方根偏差为 0.57~MPa（图\ref{fig:2.6}）。其中井点偏差与第\ref{sec:2.2.4}节解释应力和扩展漏失试验下限之差（约 0.9~MPa）量级相当。为判断这类局部偏差对裂缝计算的影响，参照条件模拟的思路\cite{journelGeostatisticsConditionalSimulation1974}，以井点扰动为零、每个剖面网格内扰动的平均值为零作为条件，对扰动场作克里金校正，得到条件化扰动场，见式（\ref{eq:ch02-8}）。
+
+\ThesisEquation{eq:ch02-8}{%
+  \boldsymbol{\delta}_{c}=\boldsymbol{\delta}-\mathbf{B}\mathbf{A}^{T}{\left(\mathbf{A}\mathbf{B}\mathbf{A}^{T}\right)}^{-1}\mathbf{A}\boldsymbol{\delta},\quad B_{ij}=e^{-{\left(x_{i}-x_{j}\right)}^{2}/\ell_{x}^{2}}
+}
+
+式中，\(\boldsymbol{\delta}\) 为同一层内相对位置相同的一行原扰动 \(\sigma_{\eta}\eta\)，\(\boldsymbol{\delta}_{c}\) 为条件化后的扰动，\(\mathbf{B}\) 为水平相关矩阵，其元素即式（\ref{eq:ch02-7}）在 \(\Delta u=0\) 时的取值。\(\mathbf{A}\) 的第一行取出井点处的值，其余各行分别对一个剖面网格求平均。条件化后 \(\mathbf{A}\boldsymbol{\delta}_{c}=0\)，叠加扰动后的应力在井点等于分层应力基值，在每个剖面网格内的平均值等于地质剖面的取值。
+
+条件化后，井点偏差降至 0.10~MPa，余下部分来自井轨迹跨越相邻网格列，剖面网格平均应力的偏差为零，扰动的标准差由 0.77~MPa 减为 0.43~MPa。第\ref{sec:2.7}节和第\ref{sec:3}章的计算采用非条件扰动场，以下所称二维应力场即指这一应力场。条件化扰动场用于对比，评价扰动取值对裂缝形态和分层接触的影响，见第\ref{sec:2.2.7}节。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-06.png}
+  \caption[图2.6]{地质剖面、层内横向变化与二维应力场：（a）地质剖面的最小水平主应力；（b）非条件扰动；（c）两者叠加的二维应力场，竖直虚线为井点位置；（d）各层平均应力与沿井应力之差；（e）剖面网格内的平均应力}\label{fig:2.6}
+\end{figure}
+
+\subsection{二维模型的 35~Hz 合成地震记录检验}\label{sec:2.2.6}
+
+地震资料反映的是波长尺度上的地层响应，可用来检验二维模型是否保留了地质剖面的大尺度特征。庆城油田西 233 区块三维地震资料的主频为 35～40~Hz，频带为 10～52~Hz，垂向分辨率为 20～35~m\cite{LiuMingChengEErDuoSiPenDiQingChengYouTianYanChangZuYeYanCengXiCengXuDiCengYuChenJiXiangTeZheng2024}。B106 井同处庆城油田，以下取 35~Hz 作正演。
+
+地震波长远大于长 7 段的单层厚度，薄互层在这一尺度上表现为等效介质。各层为 VTI 时，长波等效刚度由 Backus 平均给出，见式（\ref{eq:ch02-9}）\cite{backusLongwaveElasticAnisotropy1962}，尖括号表示层厚加权平均。
+
+\ThesisEquation{eq:ch02-9}{%
+  \begin{gathered}
+    C_{33}^{\mathrm{eff}}=\langle C_{33}^{-1}\rangle^{-1},\quad C_{44}^{\mathrm{eff}}=\langle C_{44}^{-1}\rangle^{-1},\quad C_{66}^{\mathrm{eff}}=\langle C_{66}\rangle \\[2pt]
+    C_{11}^{\mathrm{eff}}=\left\langle C_{11}-\frac{C_{13}^{2}}{C_{33}}\right\rangle +\langle C_{33}^{-1}\rangle^{-1}{\left\langle \frac{C_{13}}{C_{33}}\right\rangle}^{2}
+  \end{gathered}
+}
+
+对 K41～K132 计算，各层均为各向同性时，等效 \(\varepsilon\) 仅为 0.007，计入泥质组自身的各向异性后为 0.062。薄互层叠置产生的各向异性很弱，地震尺度的各向异性主要由泥页岩自身贡献。
+
+合成记录采用垂直入射褶积模型和 Ricker 子波，见式（\ref{eq:ch02-10}）。\(s\left(t\right)\) 为合成记录，\(\psi \left(t\right)\) 为子波，\(f\) 为主频，反射系数 \(R\left(t\right)\) 由相邻波阻抗的对数差求得，横向按半个波长作高斯平滑，近似偏移后的横向分辨率，计算中未加噪声。
+
+\ThesisEquation{eq:ch02-10}{%
+  s\left(t\right)=R\left(t\right)*\psi \left(t\right),\quad \psi \left(t\right)=\left(1-2\pi^{2}f^{2}t^{2}\right)e^{-\pi^{2}f^{2}t^{2}}
+}
+
+剖面平均纵波速度为 4.77~km/s，35~Hz 对应的四分之一波长为 34~m，与实际资料的垂向分辨率相当。B106 井单套砂体最厚 19.8~m，低于这一调谐厚度\cite{widessHowThinThin1973}，单套砂体的顶、底反射不能分开。合成记录中，21.6 ms 的强正反射对应长 7\({}_{1}^{1}\) 小层泥质段之下的首套砂体，49.4 ms 的宽缓正反射对应长 7\({}_{2}^{2}\) 小层的砂泥互层，64.9 ms 的强负反射对应长 7\({}_{3}\) 小层的低阻抗泥页岩（图\ref{fig:2.7}）。35~Hz 剖面反映砂泥组合的总体变化，不能分辨单层。
+
+目前缺少过 B106 井的实际地震剖面，以下比较地质剖面与二维模型的正演记录。应力扰动按两种关系换算为刚度。一种取分组内层间应力与模量的回归斜率，另一种假定扰动全部由刚度变化引起，由式（\ref{eq:ch02-5}）得到 1~MPa 对应约 4.4~GPa。以均方根差与地质剖面记录均方根振幅之比衡量，35~Hz 时二维应力场与地质剖面的记录差异分别为 3.4\% 和 13.8\%，记录的相关系数为 0.999 和 0.991。三组强反射的时间偏移不超过 0.75 ms，极性不变，49.4 ms 处的宽缓反射受扰动影响较大，时间偏移最大为 2.75 ms。条件化扰动场的差异为 0.7\% 和 1.8\%。主频提高到 100~Hz 时，按后一关系换算的差异增至 47.3\%，条件化后为 9.5\%。
+
+图\ref{fig:2.7}（b）～（e）按刚度关系换算，振幅以地质剖面记录的最大值归一化，（f）中实线按刚度关系、虚线按层间回归关系换算。这一对比说明，叠加扰动后的二维模型在地震主频范围内保留了地质剖面的反射结构，增加的横向变化主要位于地震分辨率以下。相应地，35~Hz 资料也不能反过来确定 8~m 尺度变化的幅度。对于 VTI 介质，垂直入射的纵波记录只反映 \(C_{33}\) 和密度，不含决定构造应变项的 \(C_{11}\) 和 \(C_{66}\)，页岩各向异性引起的应力变化还需偶极横波、斯通利波测井或宽角度地震资料约束。取得过 B106 井的实际地震剖面后，可用同一流程完成井震标定，并以沿层振幅的横向变化进一步检验地质剖面。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.750\textheight,keepaspectratio]{figures/ch02/fig2-07.png}
+  \caption[图2.7]{地质剖面与二维模型的 35~Hz 合成地震记录对比：（a）井点波阻抗，单位为 10\({}^{6}\) kg·m\({}^{-2}\)·s\({}^{-1}\)，点线为小层顶界；（b）地质剖面；（c）二维应力场；（d）两者之差；（e）\(x=20\) m 处的记录；（f）记录差异随主频的变化，色带为 35～40~Hz}\label{fig:2.7}
+\end{figure}
+
+\subsection{扰动取值对裂缝形态与分层接触的影响}\label{sec:2.2.7}
+
+前述对比表明，二维层状非均质模型保留了地质剖面的地层格架、砂泥岩应力差和地震响应，偏差集中在井点和单个剖面网格。本节将非条件与条件化扰动场的计算结果对比，考察这类局部偏差对裂缝计算的影响。选取第\ref{sec:2.8}节所用的 1850、1860、1890 和 1893~m 四个代表位置，保持注入条件不变，常规推进受阻时按第\ref{sec:2.7.2}节的方法续算至 120秒。以两条裂缝轮廓所围面积的交集与并集之比作为重合度，1850~m 和 1860~m 处条件化扰动场与不加扰动的地质剖面应力所得轮廓的重合度为 0.97 和 0.95，条件化扰动场可以代表已知应力约束下的结果。
+
+两种扰动场下，四个位置的裂缝形态类别均不变（图\ref{fig:2.8}）。以开度积分最大的地层表示裂缝的主体层段，四处均为低应力泥质层，其中 1860~m 处由 K64 变为同一泥质层段内的 K69，其余三处不变。泥质层占接触面积的比例在 1850~m 和 1860~m 处约为 70\%，在 1890~m 和 1893~m 处约为 38\%，两种扰动场的差别不超过 2.4 个百分点。裂缝的形态类别、主体层段和砂、泥质层接触比例主要受地质剖面的地层格架与分层地应力控制，对层内扰动的取值不敏感。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-08.png}
+  \caption[图2.8]{两种扰动场下 120~s 的裂缝轮廓，注入深度分别为（a）1850~m、（b）1860~m、（c）1890~m 和（d）1893~m，底图为地质剖面的最小水平主应力}\label{fig:2.8}
+\end{figure}
+
+单个位置的几何尺寸和产能指标随扰动取值变化。两种扰动场的轮廓重合度为 0.73～0.86，条件化后裂缝面积变化 \(-9.2\)\%～20.1\%。1860~m 处差别最大，非条件扰动使注入点两侧 5~m 内 47.5～54.5~m 泥质层的平均应力升高 1.0~MPa，裂缝向该层的扩展受到抑制，\(u>46\) m 的接触面积为 244~m\({}^{2}\)，条件化后为 575~m\({}^{2}\)。用于表征产能的压降加权供液量 \(P_{C}\)（定义见第\ref{sec:2.8.1}节）变化 \(-29.3\)\%～14.2\%，超过第\ref{sec:2.8.3}节按离散误差划定的 10\% 分级阈值。将条件化结果逐一代入 134 个位置的原排序，1850~m 处仍在前 10\%，1860~m 处由前 10\% 降至前 25\% 以外，1890~m 处由前 25\% 升入前 10\%。
+
+据此，采用同一应力场计算的 134 个位置可用于分析裂缝形态、主体层段和分层接触的总体规律。单个位置的接触面积、\(P_{C}\) 及其分级取决于所用扰动场，具体测深的选点还需采用条件化应力场或多次随机实现复核。
+
+\subsection{诊断剖面与层界赋值}\label{sec:2.2.8}
+
+诊断模型在固定裂缝平面内取水平坐标 \(x\) 和向下为正的纵坐标 \(u\)。1950～2100~m 范围内有 57 条分层记录，51 个注入位置每隔 3~m 布置一个。该剖面根据煤系地层的区域资料构建，独立于 B106 井二维模型，用来改变裂缝接近层界的位置与方向。B106 井长 7 段另作应用算例。
+
+诊断剖面的静态杨氏模量为 6.1～20.0~GPa，泊松比为 0.22～0.38，分层最小水平主应力基值为 33.4～42.0~MPa，单面 Carter 滤失系数为 3.0×10\({}^{-6}\)～1.0×10\({}^{-5}\) m·s\({}^{-1/2}\)。按相邻层应力和滤失系数归并，可区分 25 个材料区段和 24 个内部层界（图\ref{fig:2.9}）。表\ref{tab:2.3}列出后文用于比较首次失效位置的层段。C15 为厚 2~m 的本溪组薄灰岩，其应力基值分别比上覆粉砂岩和下伏细砂岩高 2~MPa 和 1~MPa。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-09.png}
+  \caption[图2.9]{诊断剖面的材料分层、最小水平主应力基值、静态杨氏模量与 Carter 滤失系数（底色深浅表示应力基值的大小）}\label{fig:2.9}
+\end{figure}
+
+各位置均从半径 2~m 的径向裂缝起算。诊断算例的起算时刻为 0.344秒，随后按 0.03~m\({}^{3}\)/s 注入 120秒，新增液量为 3.6~m\({}^{3}\)。为容纳越过剖面端部的前缘，顶部和底部材料参数分别延拓至 1890~m 和 2160~m。
+
+矩形网格在单元中心取材料参数。层段包含层顶、不含层底，单元中心恰好落在层界上时，该行单元取下方地层的参数。裂缝在尖端单元内占据的面积则由重构前缘确定（图\ref{fig:2.10}）。材料赋值决定该单元承受的应力，面积占据比例决定该单元被裂缝占据的面积。
+
+\begin{table}[!htbp]
+\centering
+\caption{诊断模型中用于比较首次失效位置的层段}\label{tab:2.3}
+\setlength{\tabcolsep}{4.4pt}\renewcommand{\arraystretch}{1.16}
+\fontsize{10.1bp}{13.1bp}\selectfont
+\begin{tabular}{>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.17996\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.30834\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.25435\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.25435\linewidth-2\tabcolsep\relax}}
+\toprule
+层号 & 模型深度\,\slash{}m & 岩性 & 应力基值\,\slash{}MPa \\
+\midrule
+C06 & 1985～1995 & 细砂岩 & 39.0 \\
+C07 & 1995～2001 & 泥岩 & 37.5 \\
+C11 & 2044～2054 & 细砂岩 & 40.0 \\
+C12 & 2054～2062 & 泥岩 & 38.5 \\
+C14 & 2063～2072 & 粉砂岩 & 40.0 \\
+C15 & 2072～2074 & 薄层灰岩 & 42.0 \\
+C16 & 2074～2084 & 细砂岩 & 41.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-10.png}
+  \caption[图2.10]{层界处的材料取值规则与部分充液的尖端单元}\label{fig:2.10}
+\end{figure}
+
+在 0.5~m 的竖向网格上，24 个内部层界中有 23 个恰好通过单元中心行。保持物理层界深度不变而改取上覆层值，会使离散应力跃变的位置移动一个网格间距。第\ref{sec:2.9}节利用这一差异检验首次失效位置对层界赋值的敏感性。
+
+\subsection{弹性参数与注入工况}\label{sec:2.2.9}
+
+两组算例均使用均匀介质的三维弹性积分核，分层最小水平主应力以随空间位置变化的闭合应力形式进入弹性方程。诊断剖面的杨氏模量和泊松比取 150~m 层段的厚度加权均值，B106 井取长 7 模型网格的中位数。两组所用的排量、起算时刻与滤失条件见表\ref{tab:2.4}。B106 井的注入位置按测深取整标识，计算采用原坐标，滤失系数由沿井孔隙度、渗透率等属性估算，尚缺本井施工资料标定。
+
+\begin{table}[!htbp]
+\centering
+\caption{诊断算例与 B106 井应用算例的计算条件}\label{tab:2.4}
+\setlength{\tabcolsep}{4.4pt}\renewcommand{\arraystretch}{1.16}
+\fontsize{10.1bp}{13.1bp}\selectfont
+\begin{tabular}{>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.24925\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\raggedright\arraybackslash}m{\dimexpr 0.34895\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\raggedright\arraybackslash}m{\dimexpr 0.39880\linewidth-2\tabcolsep\relax}}
+\toprule
+条件 & 分层诊断模型 & B106 井长 7 段模型 \\
+\midrule
+注入位置 & 51 处，模型深度 1950～2100~m，间距 3~m & 134 处，测深约 1818～1951~m，间距约 1~m \\
+起算时刻 / s & 0.344 & 0.303 \\
+计算终点 & 起算后 120~s & 绝对时刻 120~s \\
+排量 / (m\({}^{3}\)/s) & 0.030 & 0.025 \\
+液量 / m\({}^{3}\) & 起算后注入 3.6 & 含初始缝内液量共 3.00 \\
+黏度 / (Pa·s) & 0.03 & 0.03 \\
+静态杨氏模量 \(E_{s}\) / GPa & 11.38 & 33.74 \\
+泊松比 \(\nu\) & 0.285 & 0.240 \\
+断裂韧度 / (MPa·m\({}^{1/2}\)) & 0.6 & 0.6（模型参考值） \\
+初始裂缝半径 / m & 2 & 2 \\
+网格尺寸 / (m×m) & 1.0×0.5 & 1.0×0.5（121×161 个单元） \\
+最小水平主应力 / MPa & 分层基值 33.4～42.0，叠加空间相关扰动 & 地质剖面分层基值叠加空间相关扰动 \\
+单面滤失系数 / (m·s\({}^{-1/2}\)) & 3.0×10\({}^{-6}\)～1.0×10\({}^{-5}\) & 砂质、泥质组中位数分别为 6.58×10\({}^{-5}\)、4.39×10\({}^{-6}\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{平面三维水力裂缝控制方程与前缘推进}\label{sec:2.3}
+
+\subsection{物理假设与控制方程}\label{sec:2.3.1}
+
+本文采用开源平面三维水力压裂求解器 PyFrac\cite{ziaPyFracPlanar3D2020}。围岩满足小变形线弹性条件，缝内为不可压缩牛顿流体，流动采用润滑近似。忽略流体滞后，即假设液体前缘与裂缝前缘重合，并忽略面内重力势梯度。裂缝面域、前缘、开度、流体压力及闭合应力分别记为 \(\Omega (t)\)、\(\Gamma (t)\)、\(w\)、\(p_{f}\) 和 \(\sigma_{h}\)。式（\ref{eq:ch02-11}）给出质量守恒方程和面内通量关系\cite{adachiComputerSimulationHydraulic2007b,detournayMechanicsHydraulicFractures2016b}。
+
+应力以压缩为正。作用于固定竖直裂缝面的总法向应力即闭合应力 \(\sigma_{h}\) 取初始最小水平主应力，式（\ref{eq:ch02-6}）的 \(\sigma_{h,0}\) 为叠加扰动前的分层基值。二者在注液期间保持恒定。净压力 \(p=p_{f}-\sigma_{h}\) 表示流体压力超过闭合应力的部分。滤失方向则由缝内流体压力与地层孔隙压力之差决定。
+
+\ThesisEquation{eq:ch02-11}{%
+  \begin{gathered}
+    \frac{\partial w}{\partial t}+\nabla_{\Omega}\cdot \mathbf{q}+q_{l}=Q(t)\delta (\mathbf{x}-\mathbf{x}_{s}) \\[2pt]
+    \mathbf{q}=-\frac{w^{3}}{\mu '}\nabla_{\Omega}p_{f},\quad \mu '=12\mu
+  \end{gathered}
+}
+
+式中，\(\mathbf{q}\) 为单位横向长度的体积通量（m\({}^{2}\)/s），\(\mathbf{x}_{s}\) 为注入点，二维 Dirac 函数在裂缝面内积分后使源项还原为注入排量 \(Q(t)\)（m\({}^{3}\)/s）。Carter 滤失关系见 Howard 和 Fast 论文附录\cite{howardOptimumFluidCharacteristics1957}。式（\ref{eq:ch02-12}）为两个缝面的潜在滤失通量之和\cite{ziaPyFracPlanar3D2020}，\(t_{a}(\mathbf{x})\) 为前缘首次到达该处的时刻。新充液区域按各点的暴露时长积分，零滤失时取 \(C_{L}=0\)。
+
+\ThesisEquation{eq:ch02-12}{%
+  q_{l}(\mathbf{x},t)=\frac{2C_{L}(\mathbf{x})}{\sqrt{t-t_{a}(\mathbf{x})}},\quad t>t_{a}(\mathbf{x})
+}
+
+缝内净压力与开度满足式（\ref{eq:ch02-13}）的三维超奇异弹性积分关系。\(E'\) 为平面应变模量，\(E_{s}\) 和 \(\nu\) 为静态杨氏模量和泊松比，f.p. 表示 Hadamard 有限部积分。积分遍及当前裂缝面，一处开度变化会影响其他单元的压力。
+
+\ThesisEquation{eq:ch02-13}{%
+  \begin{gathered}
+    p_{f}-\sigma_{h}=\mathcal{E}_{\Omega}[w]=-\frac{E'}{8\pi}\,\mathrm{f.p.}\,\int _{\Omega (t)} \frac{w(x',t)}{{\Vert x-x'\Vert}^{3}}dA' \\[2pt]
+    E'=\frac{E_{s}}{1-\nu^{2}}
+  \end{gathered}
+}
+
+Ⅰ型裂缝前缘满足式（\ref{eq:ch02-14}）的断裂扩展条件。尖端开度和法向通量均为零\cite{peirceImplicitLevelSet2008,detournayMovingBoundaryConditions2014}，\(v_{n}\) 为前缘外法向速度。停滞段有 \(K_{I}\le K_{\mathrm{Ic}}\)，传播段有 \(K_{I}=K_{\mathrm{Ic}}\)。缝面闭合时，通过接触有效集（active set）施加不可穿透条件。
+
+\ThesisEquation{eq:ch02-14}{%
+  \begin{gathered}
+    w|_{\Gamma}=0,\quad \mathbf{q}\cdot \mathbf{n}|_{\Gamma}=0 \\[2pt]
+    v_{n}\ge 0,\quad K_{I}\le K_{\mathrm{Ic}},\quad v_{n}(K_{\mathrm{Ic}}-K_{I})=0
+  \end{gathered}
+}
+
+\subsection{近尖端开度渐近解}\label{sec:2.3.2}
+
+从前缘沿法线指向缝内的距离记为 \(s\)。在零滤失条件下，韧性主导与黏性主导的近尖端开度分别与 \(s^{1/2}\) 和 \(s^{2/3}\) 成正比，见式（\ref{eq:ch02-15}）\cite{peirceImplicitLevelSet2008,dontsovNonsingularIntegralEquation2015}。
+
+\ThesisEquation{eq:ch02-15}{%
+  \begin{gathered}
+    w_{k}(s)=\frac{K'}{E'}\sqrt{s},\quad K'=\sqrt{\frac{32}{\pi}}K_{\mathrm{Ic}} \\[2pt]
+    w_{m}(s)=\beta_{m}(\frac{\mu 'v_{n}}{E'})^{1/3}s^{2/3},\quad \beta_{m}=(18\sqrt{3})^{1/3}
+  \end{gathered}
+}
+
+式中，\(\beta_{m}\approx 3.147\)。
+
+当韧性、黏性与滤失共同作用时，近尖端开度用普适渐近关系 \(w_{a}=\mathcal{W}(s;v_{n},E',K',\mu ',C')\) 描述，\(C'=2C_{L}\) 为双面滤失系数。该关系由稳态传播的半无限裂缝解给出\cite{dontsovMultiscaleImplicitLevel2017,dontsovNonsingularIntegralEquation2015}。式（\ref{eq:ch02-16}）给出沿法向距离的流动平衡。结合局部弹性方程与韧性边界条件，可求得渐近开度。
+
+\ThesisEquation{eq:ch02-16}{%
+  \frac{\mathrm{d}p}{\mathrm{d}s}=\frac{\mu 'v_{n}}{w_{a}^{2}}+\frac{2\mu 'C'\sqrt{v_{n}s}}{w_{a}^{3}},\quad \lim_{s\to 0}\, \frac{w_{a}}{\sqrt{s}}=\frac{K'}{E'}
+}
+
+在尖端附近应力均匀的条件下，净压力与流体压力沿局部法线的梯度相等。前缘靠近高应力隔层时，该假设的适用距离会缩短。应力层修正的渐近解给出了描述这一偏差的力学依据\cite{valovLayerCrossingProblem2023,valovImplicitLevelSet2023}。
+
+\subsection{尖端单元体积与前缘重构}\label{sec:2.3.3}
+
+网格划分为内部全充液单元（channel cell，通道单元）、近尖端过渡单元（ribbon cell，带状单元）和被前缘截切、部分充液的尖端单元（tip cell）。ILSA 以带状单元的开度反演其到前缘的距离，再由式（\ref{eq:ch02-17}）重构水平集的零等值线\cite{peirceImplicitLevelSet2008,peirceImplicitLevelSet2016,peirceModelingMultiscaleProcesses2015}。
+
+\ThesisEquation{eq:ch02-17}{%
+  \begin{gathered}
+    w_{R}=\mathcal{W}(s_{R};v_{n},E',K',\mu ',C') \\[2pt]
+    |\nabla \phi |=1,\quad \phi_{R}=-s_{R},\quad \Gamma =\{\phi =0\}
+  \end{gathered}
+}
+
+快速行进法将距离场从带状单元向外延拓\cite{sethianFastMarchingLevel1996}。如图\ref{fig:2.11}所示，前缘截切单元内的开度积分给出尖端单元体积。式（\ref{eq:ch02-18}）中，\(A_{e}\) 为完整单元面积，\(\overline{w}_{e}\) 为单元平均开度，\(f_{e}\) 为裂缝在单元内的面积占据比例。裂缝面积由各单元面积按该比例加权求和，单元内的裂缝体积等于单元平均开度与完整单元面积之积。
+
+\ThesisEquation{eq:ch02-18}{%
+  \begin{gathered}
+    V_{e}=\int _{A_{e}\cap \Omega}  w_{a}(s)\, \mathrm{d}A,\quad \overline{w}_{e}=\frac{V_{e}}{A_{e}} \\[2pt]
+    f_{e}=\frac{|A_{e}\cap \Omega |}{A_{e}},\quad A_{f}=\sum _{e}  f_{e}A_{e},\quad V_{f}=\sum _{e}  \overline{w}_{e}A_{e}
+  \end{gathered}
+}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-11.png}
+  \caption[图2.11]{裂缝前缘、尖端单元及压力与开度的隐式耦合：（a）固定竖直平面内的前缘演化；（b）前缘附近的网格与开度；（c）一步内的弹性、流动与前缘更新}\label{fig:2.11}
+\end{figure}
+
+\subsection{压力与开度迭代及前缘更新}\label{sec:2.3.4}
+
+每个试算步从上一收敛状态 \(\mathbf{Y}^{n}\) 出发，先估计前缘与新增裂缝面积，再求压力、开度与接触状态。用更新后的带状单元开度重新反演前缘，直至前缘变化与耦合残差均满足收敛判据。满足收敛判据并通过体积平衡、接触和几何检查的试算步，其终态作为新的收敛状态，否则退回 \(\mathbf{Y}^{n}\) 重新试算。图\ref{fig:2.12}给出试算步中可能出现局部失效的环节。
+
+显式前缘预测和隐式前缘迭代对时间步的要求不同\cite{ziaExplicitImplicitFront2019}。本文在同一物理时刻比较收敛解的几何与液量，区分迭代过程中出现的局部失效和经步长调整后仍无法推进的时间步失效。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-12.png}
+  \caption[图2.12]{隐式水平集算法的试算流程及主要失效环节}\label{fig:2.12}
+\end{figure}
+
+\subsection{时间步调整与液量平衡}\label{sec:2.3.5}
+
+未收敛的试算步从原收敛状态重新求解。常规缩步按式（\ref{eq:ch02-19}）进行，\(r\) 为重试序号，\(\gamma_{t}\) 为步长缩减系数。求解器也可在后续重试中增大步长，或从较早的收敛状态重新推进。
+
+\ThesisEquation{eq:ch02-19}{%
+  \Delta t_{r}=\gamma_{t}^{\, r}\, \Delta t_{0},\quad 0<\gamma_{t}<1
+}
+
+式（\ref{eq:ch02-20}）从实际离散初始裂缝的体积起算，逐时间步核对缝内液量、累计滤失体积 \(V_{l}\) 与后续注入量。相邻单元间的正负残差可能在全缝平衡中相互抵消，因而还需逐单元检查液量与开度约束。
+
+\ThesisEquation{eq:ch02-20}{%
+  \varepsilon_{V}=\frac{|V_{f}(t)+V_{l}(t)-V_{f}(t_{0})-\int _{t_{0}}^{t}  Q(\tau )\, \mathrm{d}\tau |}{V_{f}(t_{0})+\int _{t_{0}}^{t}  Q(\tau )\, \mathrm{d}\tau}
+}
+
+表\ref{tab:2.5}列出诊断模型 2019~m 注入位置的推进设置。该位置采用隐式前缘更新，减小时间步长缩放系数并增加重试次数。前缘、流固耦合和投影容差（依次为 10\({}^{-3}\)、10\({}^{-4}\) 和 10\({}^{-4}\)）、前缘与流固耦合的最大迭代次数（25 和 140）以及步长缩减系数 \(\gamma_{t}\)（0.8）均沿用求解器的默认设置。
+
+\begin{table}[!htbp]
+\centering
+\caption{2019~m 注入位置的时间推进与迭代设置}\label{tab:2.5}
+\setlength{\tabcolsep}{4.4pt}\renewcommand{\arraystretch}{1.16}
+\fontsize{10.1bp}{13.1bp}\selectfont
+\begin{tabular}{>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.44511\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.27594\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.27594\linewidth-2\tabcolsep\relax}}
+\toprule
+设置 & 求解器默认值 & 算例取值 \\
+\midrule
+前缘推进方式 & 预测–校正 & 隐式 \\
+时间步长缩放系数 & 0.8 & 0.5 \\
+最大重试次数 & 8 & 24 \\
+线性方程组迭代求解 & 否 & 是 \\
+自动重划网格 & 是 & 否 \\
+最大时间步数 & 2000 & 4000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{局部数值失效的识别与定位}\label{sec:2.4}
+
+为确定时间步求解失败的起点，将试算步中的两类情况定义为局部数值失效（以下简称局部失效），相应单元称为失效单元。其一，给定候选开度和滤失量后，单元在规定的压力下限内不能满足局部体积平衡。其二，迭代更新后，单元的绝对流体压力由非负转为负值。两类失效均出现在尚未收敛的试算步中，试算步是否舍弃由整个时间步的收敛判据决定。接触约束单元的释放属于接触状态调整，不计入数值失效。
+
+诊断模型的 51 个注入位置共用同一分层应力场，其中 36 个位置出现可定位的局部失效，涉及 2721 个起始状态，即失效试算步所依据的上一收敛状态。同一起始状态的重复试算中，同一单元只计一次，共得到 9120 个“状态—单元”样本。有效层界即第\ref{sec:2.2.8}节归并后的 24 个内部层界，其两侧的应力基值或滤失系数不同。对每个失效单元，计算其中心至最近有效层界的距离，并求该距离在同一起始状态全部尖端单元中的百分位，距离相同者取平均秩。百分位先在状态内取中位数，再在注入位置内取平均，最后对各位置等权汇总。百分位低于 0.5 表示失效单元较同状态的一般尖端更靠近层界。
+
+\section{层界附近的尖端入流不足与数值失效机理}\label{sec:2.5}
+
+\subsection{首次失效的空间分布}\label{sec:2.5.1}
+
+失效单元在空间上集中于层界附近。36 个位置中有 33 个位置的百分位低于 0.5，全部位置的均值为 0.302（图\ref{fig:2.13}）。仅统计各单元的首次失效时，均值为 0.283。以推进方向和速度相近的尖端作参照时，均值为 0.340。控制尖端推进方向和速度后，失效向层界集中的现象依然存在。
+
+首次失效偏向层界的高应力一侧。31 个位置给出 32 条首次失效记录，对应 23 个物理单元，其中 31 条位于最近层界的高应力一侧，1 条恰在界面上。1995~m 层界上方 1994.0~m 处的单元行在 7 个注入位置最先失效，2054~m 层界附近的同一单元在 4 个位置最先失效。另以起始状态为统计单位。2721 个起始状态中，5 个状态的失效单元与起始前缘的尖端单元没有交集，无法与同一状态的其余尖端比较。其余 2716 个起始状态中，失效尖端的应力扰动在同状态其余尖端中的百分位中位数为 0.8922，36 个位置中有 34 个的中位数高于 0.5，失效多出现在局部应力偏高处。各位置共用同一应力场和网格，重复出现的失效单元不宜视为相互独立的样本。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-13.png}
+  \caption[图2.13]{失效单元相对层界的位置及按尖端方向、速度分组的对比（每点代表一个注入位置，0.5 为同状态尖端的中性百分位）}\label{fig:2.13}
+\end{figure}
+
+\subsection{近尖端开度与单元间传导率}\label{sec:2.5.2}
+
+进入高应力层的尖端更易失效。在距层界 1~m 以内、沿近竖直方向（前缘法向与水平方向夹角不小于 \(60^{\circ}\)）穿层推进的尖端中，新进入高应力层的尖端占失效组的 73.9\%，在同状态、同方向的参照组中约占 34\%。为分析其原因，选取 24 个注入位置，各取一个起始状态，将首次失效的尖端单元与同一方程组中位于层界同侧、开度确定方式相同的未失效尖端配对比较。开度确定方式分为由渐近解给定、受接触约束固定和由弹性方程求解三类。
+
+缝内流动满足润滑近似，单元间传递给定流量所需的压差取决于连接处的开度。记 \(a_{ij}\) 为流动矩阵的非对角元，其与单元面积之积为单元间传导率，单位为 m\({}^{3}\)/(Pa·s)，表示缝内相邻单元之间的过流能力，与第\ref{sec:3}章的压后导流能力含义不同。网格和黏度给定时，传导率与连接处等效开度的三次方成正比。将新增开度与滤失所需的液量扣除注入量，并按面积和时间步长折算，得到单位面积的净入流需求 \(S_{i}\)，见式（\ref{eq:ch02-21}）。
+
+\ThesisEquation{eq:ch02-21}{%
+  S_{i}=\frac{w_{i}-w_{i}^{n}}{\Delta t}+\frac{\Delta V_{l,i}}{A_{i}\Delta t}-\frac{Q_{i}}{A_{i}}
+}
+
+式中，\(A_{i}\) 为单元面积，\(Q_{i}\) 为分配至该单元的注入速率，\(\Delta V_{l,i}\) 为该时间步内的实际滤失体积，\(S_{i}\) 的单位为 m/s。单元满足局部体积平衡所需的流体压力由式（\ref{eq:ch02-22}）确定。
+
+\ThesisEquation{eq:ch02-22}{%
+  \mathcal{K}_{i}=\sum _{j\in N_{i}}  a_{ij},\quad \overline{p}_{i}=\frac{\sum _{j\in N_{i}}  a_{ij}p_{f,j}}{\mathcal{K}_{i}},\quad p_{f,i}=\overline{p}_{i}-\frac{S_{i}}{\mathcal{K}_{i}}
+}
+
+式中，\(\mathcal{K}_{i}\) 为单元与各相邻单元的连接系数之和，单位为 m/(Pa·s)，\(\overline{p}_{i}\) 为以连接系数加权的邻域流体压力。邻域压力和净入流需求相同时，连接系数越小，所需压差越大。该压差超过邻域加权压力时，候选解出现负的绝对压力。连接系数之和同时受本单元开度和相邻连接的影响，以本单元半开度的立方和各边几何系数对其归一化，得到归一化传导率 \(\chi_{i}\)，见式（\ref{eq:ch02-23}）。
+
+\ThesisEquation{eq:ch02-23}{%
+  \chi_{i}=\frac{\mathcal{K}_{i}}{\sum _{j\in N_{i}}  c_{ij}(w_{i}/2)^{3}},\quad a_{ij}=c_{ij}w_{ij}^{3}
+}
+
+式中，\(c_{ij}\) 包含黏度、网格方向和间距，\(w_{ij}\) 为各边的等效开度。24 组配对中，失效尖端的连接系数之和全部低于参照尖端，本单元开度在 22 组中偏小，最小边开度比（各边等效开度的最小值与本单元平均开度之比）在 19 组中偏低。归一化后，仍有 18 组的 \(\chi_{i}\) 偏低，单位开度净入流需求 \(S_{i}/w_{i}\) 偏低和偏高的则分别为 10 组和 12 组（图\ref{fig:2.14}）。失效尖端的传导能力普遍不足，而净入流需求没有一致增大的趋势，多数位置的体积失衡首先表现为压力传递受限。
+
+将失效尖端的绝对压力置零，并保持邻域压力和矩阵系数不变，可得到邻域所能提供的最大净进液流量。24 组配对所含的 26 个失效尖端中，该流量均低于净入流需求，流量不足量的中位数为 3.91×10\({}^{-7}\) m\({}^{3}\)/s。按网格边分解，各组失效尖端与未失效尖端之间的最大单边流量差，均出现在通向已张开缝段的一侧。流体补给尖端的主要通道开度减小，所需压降随之增大，是尖端入流不足的直接原因。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-14.png}
+  \caption[图2.14]{失效尖端的归一化传导率与单位开度净入流需求（每点为同一起始状态内失效单元相对参照尖端百分位的中位数，虚线为 0.5）}\label{fig:2.14}
+\end{figure}
+
+\subsection{隔层应力对近尖端开度与首次失效的影响}\label{sec:2.5.3}
+
+为检验隔层应力的作用，选取 4 个注入位置，从相同的初始裂缝起算，仅降低指定隔层的最小水平主应力基值，网格、应力扰动、流体、断裂韧度和滤失参数均保持不变。2019~m 位置调整 2028.0～2028.5~m 的两层相邻夹矸（各厚 0.25~m），其余 3 个位置调整 2072～2074~m 的 C15 薄层灰岩。失效时刻取相应试算步的起点，对比时段的终点取基准首次失效时刻的 1.5 倍与该时刻加 5秒 中的较大值。
+
+降低隔层应力后，首次失效推迟或消失（表\ref{tab:2.6}）。2067~m 和 2070~m 两个位置在对比时段内未出现同类失效，2079~m 位置推迟至对比时段之后的 55.90秒。2019~m 位置的首次失效由 43.46秒 推迟至 50.15秒，发生深度由 2028.5~m 下移至 2031.5~m。隔层应力既影响失效发生的时间，也影响失效所在的层位。
+
+\begin{table}[!htbp]
+\centering
+\caption{降低隔层应力前后首次局部数值失效的时间与位置变化}\label{tab:2.6}
+\setlength{\tabcolsep}{3.2pt}\renewcommand{\arraystretch}{1.16}
+\fontsize{9.6bp}{12.5bp}\selectfont
+\begin{tabular}{>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.13962\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.16950\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.14950\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.16950\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.15950\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.20937\linewidth-2\tabcolsep\relax}}
+\toprule
+注入深度\,\slash{}m & 隔层应力\,\slash{}MPa & 基准首次失效\,\slash{}s & 降应力后首次失效\,\slash{}s & 对比时段终点\,\slash{}s & 响应 \\
+\midrule
+2019 & 36.5\(\to\)34.2 & 43.46 & 50.15 & 65.19 & 下移 3.0~m \\
+2067 & 42.0\(\to\)40.0 & 15.08 & 未出现 & 22.63 & 时段内未出现 \\
+2070 & 42.0\(\to\)40.0 & 5.64 & 未出现 & 10.64 & 时段内未出现 \\
+2079 & 42.0\(\to\)41.0 & 21.13 & 55.90 & 31.69 & 时段后出现 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+C15 灰岩内的 5 条首次失效记录集中于 2072.5~m 和 2073.0~m 两行单元。为说明隔层应力对开度的控制作用，沿穿过灰岩的竖向截面求解平面应变位移不连续问题（图\ref{fig:2.15}）。缝内压力取均匀的 41.0~MPa 时，前缘下移一行后 2072.5~m 处的开度为 0.353~mm。将 C15 的应力基值由 42.0~MPa 降至 40.0~MPa，该处开度增至 1.119~mm，与上方单元连接处的开度立方增至原值的 17.42 倍。保持原应力剖面并将缝内压力降至 40.6~MPa 时，不施加接触约束的弹性解在灰岩内给出 \(-0.065\)~mm 和 \(-0.117\)~mm 的负开度，全截面张开的假设不再成立，而缝内流体压力仍为正值。隔层应力升高首先使近尖端开度减小，削弱单元间的传导能力，进而在流动计算中引起局部压降增大和尖端入流不足。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.750\textheight,keepaspectratio]{figures/ch02/fig2-15.png}
+  \caption[图2.15]{首次局部数值失效的网格位置与定压截面的开度响应：（a）～（c）首次失效单元（红框），数字为注入深度（m），箭头标示接近方向，红色虚线为层界；（d）截面闭合应力与缝内压力，左侧竖条为前缘推进前、后的裂缝范围；（e）开度；（f）以原配置最大值归一化的上游连接传导率；（g）截面网格，单元高 0.5~m}\label{fig:2.15}
+\end{figure}
+
+\section{均质径向裂缝与局部离散精度检验}\label{sec:2.6}
+
+\subsection{均质径向裂缝的开度与半径误差}\label{sec:2.6.1}
+
+为评价前缘与开度的离散误差，以均质不可渗透岩体中轴对称径向裂缝的解析解为基准\cite{savitskiPropagationPennyshapedFluiddriven2002}。杨氏模量为 30~GPa，泊松比为 0.25，最小水平主应力为 30~MPa，排量为 10\({}^{-3}\) m\({}^{3}\)/s，初始半径为 3~m，计算域在两个面内方向均为 \(-12\)～12~m。黏性主导极限（M 极限）取断裂韧度为零、黏度为 10\({}^{-3}\) Pa·s。近韧性主导极限（近 K 极限）取断裂韧度为 3~MPa·m\({}^{1/2}\)，以 10\({}^{-6}\) Pa·s 的有限黏度逼近。
+
+采用 0.6~m 和 0.4~m 两级网格，在 8、16 和 30秒 比较等面积半径与单元平均开度的误差，见式（\ref{eq:ch02-24}）。解析开度在单元内以 12×12 点高斯积分求平均，裂缝外取零，使解析值与数值解具有相同的体积定义。
+
+\ThesisEquation{eq:ch02-24}{%
+  \begin{gathered}
+    R_{A}=\sqrt{A_{f}/\pi},\quad \varepsilon_{R}=\frac{|R_{A}-R_{\mathrm{ref}}|}{R_{\mathrm{ref}}} \\[2pt]
+    \varepsilon_{w}=\frac{[\sum _{e}  (\overline{w}_{e}-\overline{w}_{\mathrm{ref},e})^{2}A_{e}]^{1/2}}{[\sum _{e}  \overline{w}_{\mathrm{ref},e}^{2}A_{e}]^{1/2}}
+  \end{gathered}
+}
+
+两种工况的误差均随网格加密而减小（图\ref{fig:2.16}）。30秒 时，M 极限的半径误差由 1.74\% 降至 0.99\%，开度误差由 3.42\% 降至 1.96\%。近 K 极限的半径误差由 2.70\% 降至 1.85\%，开度误差由 7.20\% 降至 5.29\%，其中同时包含有限黏度近似和尖端离散的影响。各算例的累计体积相对误差不超过 5.81×10\({}^{-10}\)。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-16.png}
+  \caption[图2.16]{均质径向裂缝的开度剖面与网格误差：（a）、（b）30~s 时的中心剖面；（c）、（d）30~s 时的误差，开度参考值按单元取平均}\label{fig:2.16}
+\end{figure}
+
+\subsection{局部通量离散与单元体积平衡检验}\label{sec:2.6.2}
+
+试算步的收敛性受时间步长和传导率离散形式的共同影响。在相同起始状态下，将原步长分别乘以 0.8\({}^{3}\) 和 0.8\({}^{6}\)，采用前缘松弛的 3 个位置在两档步长下均完成内迭代，按共享边充液比例计算面通量的 4 个位置则均未收敛。减小步长能否恢复收敛取决于所用的离散形式。
+
+为检验舍入误差对局部平衡判定的影响，将流动矩阵与绝对压力的乘积改写为相邻单元的压差通量，见式（\ref{eq:ch02-25}）。
+
+\ThesisEquation{eq:ch02-25}{%
+  \Phi_{i}=\sum _{j\in N_{i}}  a_{ij}(p_{f,j}-p_{f,i})
+}
+
+式中，\(\Phi_{i}\) 为单位面积的净入流速率，共享边两侧的通量大小相等、方向相反。在 494 个固定当前迭代状态的线性方程组中，矩阵行和的最大相对残差为 2.17×10\({}^{-16}\)。两种形式引起的单元体积差最大为 4.82×10\({}^{-15}\) m\({}^{3}\)，相当于体积容差的 8.5\%，各方程组的局部体积可行性和接触约束释放判定均未改变。舍入误差对局部失效判定的影响可以忽略。
+
+对收敛的时间步，按式（\ref{eq:ch02-26}）逐单元检查体积残差。单元平均开度已计入尖端单元部分充液的影响，单元面积与开度增量之积即为缝内液量变化，可直接与通量、注入量和滤失量平衡。
+
+\ThesisEquation{eq:ch02-26}{%
+  R_{i}^{V}=A_{i}\left(w_{i}^{n+1}-w_{i}^{n}\right)-\Delta t\, A_{i}\Phi_{i}-\Delta t\, Q_{i}+\Delta V_{l,i}
+}
+
+\section{分层滤失条件下的前缘暂缓续算}\label{sec:2.7}
+
+\subsection{应用算例中的尖端入流不足}\label{sec:2.7.1}
+
+尖端入流不足同样出现在 B106 井长 7 段的预备计算中。1838~m、1870~m 和 1890~m 三个注入位置各有一个尖端单元，在实际滤失降至零后仍不能满足体积平衡（图\ref{fig:2.17}）。以 1838~m 位置为例，候选开度需新增液量 8.03×10\({}^{-7}\) m\({}^{3}\)。保持邻域状态不变，并将目标单元的绝对压力取为下限 1~Pa，可流入的液量为 6.19×10\({}^{-7}\) m\({}^{3}\)，液量不足量为 1.84×10\({}^{-7}\) m\({}^{3}\)。三个位置候选解的尖端绝对压力分别为 \(-6.55\)、\(-79.96\) 和 \(-15.17\)~MPa，试算步均被舍弃。此时仅减小滤失量已不能满足新增裂缝体积的需求，须重新求解开度与压力，或调整前缘位置。
+
+\subsection{单向滤失约束与前缘暂缓算法}\label{sec:2.7.2}
+
+滤失按 Carter 定律计算，两个缝面的流出量之和计入单元质量平衡\cite{ziaPyFracPlanar3D2020}。对内部全充液单元，将潜在通量在时间步内积分，得到滤失量的上限，见式（\ref{eq:ch02-27}）。
+
+\ThesisEquation{eq:ch02-27}{%
+  0\le \Delta V_{l,i}\le \Delta V_{C,i},\quad \Delta V_{C,i}=2C_{i}'A_{i}\left(\sqrt{\tau_{1}}-\sqrt{\tau_{0}}\right),\quad C_{i}'=2C_{L,i}
+}
+
+式中，\(\Delta V_{l,i}\) 为单元在该时间步内的实际滤失体积，\(\Delta V_{C,i}\) 为其上限，\(A_{i}\) 为单面投影面积，\(\tau_{0}\) 和 \(\tau_{1}\) 为步首和步末距首次充液的时长，\(C_{L}\) 为单面滤失系数，双面求和与时间积分各引入一个因子 2。尖端单元内各点的充液时间不同，潜在滤失量在实际占据区域内按暴露时长积分。缝内压力高于地层孔隙压力时，实际滤失量取上限。两者相等时，滤失量在零与上限之间取值。缝内压力低于孔隙压力时，滤失量取零。模型只考虑缝内液体向地层的单向滤失，不计地层流体向缝内的回流。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-17.png}
+  \caption[图2.17]{B106 井三个注入位置的尖端新增液量需求、邻域流入与候选压力：（a）新增储液需求与目标单元压力取 1~Pa 时的邻域流入；（b）被舍弃试算步中负绝对压力的幅值}\label{fig:2.17}
+\end{figure}
+
+滤失有效集与压力、开度联立求解。在既有轮廓上重新求解时，部分充液的尖端单元按面积占据比例 \(f_{i}\) 缩放开度下限，见式（\ref{eq:ch02-28}），使接触条件与体积积分采用同一面积。\(\underline{w}_{i}\) 为第 \(i\) 个单元平均开度的下限，\(w_{c}\) 为全充液单元的开度下限。
+
+\ThesisEquation{eq:ch02-28}{%
+  \underline{w}_{i}=f_{i}w_{c},\quad 0<f_{i}\le 1
+}
+
+常规扩展试算步经缩短步长后仍不收敛时，保留上一收敛状态的前缘，在既有轮廓内重新求解压力、开度和滤失量，见式（\ref{eq:ch02-29}），其中 \(\mathcal{F}\) 表示轮廓固定条件下的流固耦合求解。若该步满足体积平衡、压力、接触和几何约束，物理时间推进一个步长，随后重新检验前缘能否扩展（图\ref{fig:2.18}）。前缘触及计算域边界时单独标识，以区分人工边界与地层遮挡的作用。
+
+\ThesisEquation{eq:ch02-29}{%
+  \left(w^{n+1},\, p^{n+1},\, \Delta V_{l}^{n+1}\right)=\mathcal{F}\left(\Gamma^{n},\, w^{n},\, Q\Delta t\right),\quad \Gamma^{n+1}=\Gamma^{n}
+}
+
+暂缓算法描述裂缝在高应力隔层前的停滞与再启动。近尖端开度减小后，邻近通道难以及时供给扩展所需的液量，注入液体先储存于已张开的缝段，缝内压力随之调整。若压力回升并使通道开度增大，尖端进液得以恢复，裂缝才能继续穿层。算法以时间步内固定的轮廓近似这一过程，所得暂缓时长依赖于算法，不等同于裂缝突破隔层的实际时间。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-18.png}
+  \caption[图2.18]{常规前缘推进与暂缓续算的计算流程}\label{fig:2.18}
+\end{figure}
+
+单向滤失约束用于全部 134 个位置，开度下限的缩放用于其中 24 个位置。另有 4 个位置在同一离散算子上采用备用线性求解器，非线性迭代上限由 140 次减为 20 次，收敛判据与约束条件不变。
+
+\subsection{暂缓时长的沿井分布与收敛解的检验}\label{sec:2.7.3}
+
+134 个位置均计算至 120秒。1871~m 和 1890~m 两处由常规算法完成，其余 132 处采用续算，其中 131 处出现前缘暂缓。全部位置累计暂缓时长的中位数为 17.1秒，四分位数为 2.1秒 和 29.5秒（图\ref{fig:2.19}）。长时暂缓集中在储层段顶部，1818～1836~m 的 19 个注入位置累计暂缓时长均超过 60秒，最长为 76.1秒。1912、1918 和 1919~m 三处的前缘触及计算域边界，其影响由第\ref{sec:2.8}节的扩域计算评价。
+
+收敛解满足体积平衡与物理约束。全部时间步的累计体积相对误差不超过 3.65×10\({}^{-8}\)，各时间步方程组装配残差的 \(L_{1}\) 范数与该步注入量之比不超过 9.50×10\({}^{-4}\)，低于 10\({}^{-3}\) 的收敛阈值。各位置开度非负，绝对流体压力最低为 0.071~MPa，滤失量满足有效集约束，重构前缘保持连续。120秒 时有效单元（裂缝占据的网格单元）的最高压力为 45.04~MPa。局部瞬态压力可能受极小占据比例的影响，1838~m 位置的一组补充计算在 118秒 有一个尖端单元出现 1.06×10\({}^{17}\) Pa 的非物理压力，而该时刻有效单元压力的第 99 百分位仅为 27.80~MPa。近尖端瞬时压力不单独用于结果解释。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-19.png}
+  \caption[图2.19]{沿井前缘累计暂缓时长与终态体积平衡相对误差（浅灰色为底部赋值段，虚线分别为 60~s 和 10\({}^{-8}\)）}\label{fig:2.19}
+\end{figure}
+
+\section{离散敏感性与结果的适用条件}\label{sec:2.8}
+
+\subsection{对比方案与评价指标}\label{sec:2.8.1}
+
+选取 1850、1860、1890 和 1893~m 四个位置，考察网格与时间步长的影响。四处包括基础扩展型和工字型两种形态，注入层在第\ref{sec:3}章的储层分类中依次为Ⅳ、Ⅰ、Ⅳ和Ⅰ类。基础扩展型指裂缝轮廓为单一主体，工字型指上下两个膨大区由较窄的缝段相连。竖向网格由 0.50~m 加密至 0.25~m。时间步长缩放系数由 0.5 减至 0.25，最大步长相应由 0.5秒 减至 0.25秒。对前缘触及边界的 1912、1918 和 1919~m 三个位置，将计算域向下扩展 20~m。另对 15 个位置由初始状态重算，考察时间步序列的影响。前三组以同一位置由初始状态重算的结果为基准，重算组以原算例为基准。
+
+评价指标为裂缝面积、逐层接触面积向量、缝内液量、前缘平均距离和形态类别，对应阈值依次为面积相对差 5\%、接触面积向量的相对 \(L_{1}\) 偏差（各层面积差绝对值之和与基准总接触面积之比）10\%、液量相对差 3\%、双向平均距离 1~m 和类别一致。对产能评价的影响以 30天 累计产油量（简称 30天 累产）和压降加权供液量 \(P_{C}\) 衡量。前者由有限导流条件下的生产模拟得到，后者按 \(P_{C}=\sum _{i} A_{i} g_{i}d_{i}\) 计算，单位为 m\({}^{3}\)。式中，\(A_{i}\) 为接触单元面积，\(g_{i}\) 为该层标准裂缝单位接触面积的 30天 累产，\(d_{i}\) 为单元压降与射孔压降之比，推导见第\ref{sec:3.8.1}节。
+
+\subsection{裂缝形态、分层接触与产能指标的响应}\label{sec:2.8.2}
+
+各组计算均保持原有的形态类别和主体层段，几何量和产能指标则有不同程度的变化（表\ref{tab:2.7}、图\ref{fig:2.20}）。竖向加密时，前缘平均距离仅为 0.29～0.69~m，逐层接触面积的相对 \(L_{1}\) 偏差达到 5.85\%～11.90\%。前缘的小幅移动即可改变各地质层的接触面积，1890~m 和 1893~m 处接触面积减小最多的均为 K109、K112 和 K114 层（图\ref{fig:2.21}）。
+
+面积差随时间的演化与暂缓历程有关。1860~m 处竖向加密的面积差由 60秒 的 9.8\% 减至 120秒 的 3.6\%。1890~m 处在 90秒 以前不足 1\%，120秒 时增至 10.1\%，其基准、网格加密和步长减半算例的累计暂缓时长分别为 0.01、25.9 和 30.5秒。末态差异同时反映空间离散、时间步长和暂缓历程的影响。由初始状态重算的 15 个位置中，13 处的面积差不超过 0.9\%，最大的 1843~m 处为 6.59\%，差异源于前缘扩展步与暂缓步的先后次序不同。扩大计算域后，三个位置均不再触及边界，面积变化不超过 1.66\%，人工边界对末态结果的影响有限。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-20.png}
+  \caption[图2.20]{网格、时间步长与计算域变化引起的末态差异及裂缝面积差的演化：（a）各指标差异与对应阈值之比，30~d 累产以 5\% 为参照值，测深下方的符号同图\ref{fig:2.19}；（b）四个位置的裂缝面积差随时间的变化}\label{fig:2.20}
+\end{figure}
+
+产能指标的变化会影响相近位置的排序。竖向加密后，1850~m 和 1860~m 的 \(P_{C}\) 由相差约 2.6\% 变为次序互换，四个位置中累产最高者仍为 1860~m。\(P_{C}\) 接近的位置不宜按名次区分。
+
+\begin{table}[!htbp]
+\centering
+\caption{120~s 末态对网格、时间步长、计算域和初始状态重算的响应}\label{tab:2.7}
+\setlength{\tabcolsep}{3.2pt}\renewcommand{\arraystretch}{1.16}
+\fontsize{9.6bp}{12.5bp}\selectfont
+\begin{tabular}{>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.34913\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.16197\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.16197\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.16197\linewidth-2\tabcolsep\relax}>{\hspace{0pt}\centering\arraybackslash}m{\dimexpr 0.16197\linewidth-2\tabcolsep\relax}}
+\toprule
+指标 & 竖向加密（4 组） & 步长减半（4 组） & 向下扩域（3 组） & 初态重算（15 组） \\
+\midrule
+裂缝面积相对差 / \% & 3.63～10.09 & 0.43～10.62 & 0～1.66 & 0～6.59 \\
+逐层接触面积 \(L_{1}\) 偏差 / \% & 5.85～11.90 & 0.72～10.62 & 0～1.66 & 0～6.59 \\
+缝内液量相对差 / \% & 0.94～6.80 & 0.52～5.83 & 0～0.20 & 0～1.59 \\
+前缘平均距离 / m & 0.29～0.69 & 0.06～0.73 & 0～0.16 & 0～0.51 \\
+\(P_{C}\) 相对变化 / \% & \(-3.28\)～5.26 & \(-2.05\)～4.37 & \(-0.06\)～0 & \(-1.90\)～2.62 \\
+30~d 累产相对变化 / \% & \(-2.33\)～9.89 & \(-1.00\)～4.14 & \(-0.03\)～0 & \(-1.70\)～0.93 \\
+满足全部阈值的组数 & 1 & 2 & 3 & 14 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.990\linewidth,height=0.790\textheight,keepaspectratio]{figures/ch02/fig2-21.png}
+  \caption[图2.21]{竖向网格加密前后的裂缝前缘及各地质层的接触面积：（a）～（d）120~s 的基准与加密前缘，横向点线为注入深度；（e）～（h）按同一套地质层界统计的接触面积}\label{fig:2.21}
+\end{figure}
+
+\subsection{计算结果的适用条件}\label{sec:2.8.3}
+
+依据上述对比确定裂缝计算结果的使用方式。形态类别和主体层段对离散参数不敏感，可在各位置间直接比较。逐层接触面积和产能指标按分级区间解释，\(P_{C}\) 相差在 10\% 以内的位置视为同一级，储层段选点采用前 10\% 和前 25\% 两级。10\% 的分级阈值只反映离散误差，应力扰动引起的变化见第\ref{sec:2.2.7}节。累计暂缓超过 60秒 的 19 个位置和触及计算域边界的 3 个位置单独标识，并给出剔除后的对比结果。
+
+第\ref{sec:3}章以时变裂缝几何形态为输入，逐时间步计算支撑剂运移，再求压后导流能力和产能。裂缝扩展与支撑剂运移为单向耦合，其中 62 个位置在开度减小时对支撑剂作守恒重分配，固相体积相对误差不超过 7.67×10\({}^{-15}\)。
+
+\section{讨论}\label{sec:2.9}
+
+上述结果对尖端入流不足及其引起的数值失效给出了一致的解释。隔层应力升高使近尖端开度减小，传导率随连接开度的三次方下降，相同净入流需求下所需的压降增大。应当注意，失效组按负绝对压力或体积不可行筛选，样本本身偏向入流不足的单元。在 26 个失效单元的分项比较中，仅 5 个在两种参照下均以传导项的贡献最大，局部体积失衡的程度还取决于邻域压力和新增液量。
+
+层界在网格上的赋值会改变失效的具体位置。保持物理层界和应力扰动不变，仅将指定界面所在单元行的应力改取上覆层值，9 个注入位置中有 4 处的首次失效整体下移一行（0.5~m），2 处仍位于原单元行，2 处转移至 C15 灰岩，1 处在不同试算步中分别触及两行。对 7 个位置的全部层界同时改变赋值，4 处下移一行，2 处仍位于原单元行，1 处两行同时失效。在当前竖向分辨率下，层间应力差决定易失效的层界，层界赋值和时间步长影响最先失效的单元。
+
+暂缓算法使整个轮廓同时停止推进一个时间步，实际裂缝则可能在局部停滞的同时沿其他方向扩展。对累计暂缓超过 60秒 的 19 个位置，末态形态与主体层段可用于比较，层界突破时刻和暂缓期间的前缘速度尚缺独立约束。
+
+本章采用固定裂缝平面、均匀介质弹性积分核和单向滤失，并忽略流体滞后，两组算例各取一个应力场实现，其中 B106 井扰动取值的影响见第\ref{sec:2.2.7}节。应力层修正渐近解能够显式考虑尖端前方的应力跃变\cite{valovLayerCrossingProblem2023,valovImplicitLevelSet2023}。在局部加密网格上将该修正与部分充液单元的体积和传导率计算相结合，可进一步辨别层界附近的离散误差。
+
+\Needspace{.46\textheight}
+\section{本章小结}\label{sec:2.10}
+
+本章建立了 B106 井长 7 段二维层状非均质地质模型，分析了平面三维裂缝计算在层界附近的失效机理，建立了前缘暂缓续算方法，并检验了结果对离散参数的敏感性，主要结论如下。
+
+（1）二维模型由地质剖面和测井资料确定地层格架与分层地应力，层内扰动的幅度由同组相邻层的应力统计核对。叠加扰动后，应力与地质剖面的相关系数为 0.958，跃变超过 1~MPa 的砂泥岩界面应力高低次序不变，35~Hz 合成记录与地质剖面记录的相关系数不低于 0.991。四个代表位置的对比表明，扰动取值不改变裂缝的形态类别和主体层段，但影响单个位置的接触面积、产能指标及其分级。
+
+（2）局部数值失效集中于层界的高应力一侧。36 个可定位失效的注入位置中，33 处的失效单元较一般尖端更靠近层界。24 组配对中，失效尖端的连接系数之和均低于参照尖端，最大单边流量差均出现在通向已张开缝段的一侧。近尖端通道变窄引起压力传递不足，是尖端入流不足的主要成因。
+
+（3）隔层应力通过近尖端开度影响单元间传导率。C15 灰岩应力由 42~MPa 降至 40~MPa 时，上游连接处的开度立方增至原值的 17.42 倍。四组隔层应力对比中，三处在对比时段内未出现首次失效，一处推迟并转移至另一层位。
+
+（4）引入单向滤失约束、按面积占据比例缩放的开度下限和前缘暂缓算法后，134 个应用位置均计算至 120秒，累计体积相对误差不超过 3.65×10\({}^{-8}\)，单步归一化残差不超过 9.50×10\({}^{-4}\)。0.4~m 网格上，径向裂缝 M 极限和近 K 极限的半径误差分别为 0.99\% 和 1.85\%。
+
+（5）网格、时间步长和计算域的变化均未改变裂缝的形态类别与主体层段，竖向加密引起的逐层接触面积相对 \(L_{1}\) 偏差最大为 11.90\%。后续评价以形态类别和主体层段为主要依据，产能指标按分级区间比较，其适用范围限于所用应力场。
+
+\FloatBarrier

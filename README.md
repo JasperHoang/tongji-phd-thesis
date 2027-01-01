@@ -3,15 +3,27 @@
 **层间应力非连续控制下水力裂缝扩展与储层衰竭应力演化**  
 以鄂尔多斯盆地长7段为例
 
-同济大学 · 海洋与地球科学学院 · 地球物理学　|　私有研究档案　|　2026 年 12 月 22 日整理
+同济大学 · 海洋与地球科学学院 · 地球物理学
+
+## 当前 LaTeX 正式稿
+
+[阅读完整 PDF（262 页）](latex/graduate.pdf) · [浏览整个工程](latex/) · [主文件 graduate.tex](latex/graduate.tex) · [七章正文与附录](latex/chapters/) · [编译指南](latex/README.md)
+
+2026 年 12 月 31 日合稿。含中英文摘要、七章正文、附录 A–D、126 幅图、37 张表、129 组编号公式及 160 条参考文献。第四章采用下载目录修订稿，第五章采用同济修订 v3。完整稿含作者个人信息，请勿擅自转发。
+
+- [图件与绘图源文件](latex/figures/) · [Zotero 导出书目](latex/bib/references.bib) · [补充数据](latex/supplement/) · [章节来源与核对记录](latex/records/编译与核对说明.md)
+- 进入 `latex` 目录，用 TeXstudio 打开 `graduate.tex`。本机使用 XeLaTeX 和 Biber，也可运行 `latexmk -xelatex graduate.tex`。
+- PDF 使用 Git LFS 保存。下载 PDF 可打开上面的链接并选择下载。使用 Git 克隆后若仅得到 PDF 指针，在已安装 Git LFS 的环境中进入仓库根目录，执行 `git lfs pull --include="latex/graduate.pdf"` 即可取回原件。
+
+## 早期 Word 稿与研究资料
 
 [下载整稿 Word v16](https://github.com/JasperHoang/tongji-phd-thesis/releases/download/thesis-2026-12-22/thesis-v16.docx)　·　[阅读整稿 PDF，276 页](thesis/thesis-v16.pdf)　·　[第二章独立稿 v19](thesis/ch02/chapter-2-v19.docx)　·　[本次版本及附件](https://github.com/JasperHoang/tongji-phd-thesis/releases/tag/thesis-2026-12-22)
 
-> **整篇通读用 v16，修改第二章用 v19，第六章请同时参照[第 6.3 节释义修订稿](thesis/ch06/chapter-6-section-6.3.docx)。** 完整稿 v16 于 11 月 22 日导出，未合入上述两份独立修订。第三章 12 月补充的算法和图版单列保存。本文为研究工作稿，留待审阅。
+> 早期整合稿为 v16。第二章另有 v19，第六章另有[第 6.3 节释义修订稿](thesis/ch06/chapter-6-section-6.3.docx)。 完整稿 v16 于 11 月 22 日导出，未合入上述两份独立修订。第三章 12 月补充的算法和图版单列保存。本文为研究工作稿，留待审阅。
 
-## 七章正文
+### 早期整稿的七章正文
 
-表中页码为整稿正文的印刷页码。分章 PDF 保留原页眉和页码。第二、三章的题名取自正文章标题，原稿对应页眉还沿用旧题名。
+下表页码为 Word v16 整稿的印刷页码。分章 PDF 保留原页眉和页码。第二、三章的题名取自正文章标题，原稿对应页眉还沿用旧题名。
 
 | 章 | 研究内容与分章 PDF | 正文页 | 可编辑稿和配套资料 |
 |---|---|---:|---|
@@ -36,4 +48,4 @@
 
 [逐项版本说明](thesis/README.md) · [文件与 SHA-256 清单](thesis/manifest.csv) · [原第二、三章资料导航](B106-README.md) · [原资料权利与来源](RIGHTS_AND_SOURCES.md)
 
-继续使用原 B106 仓库的历史。原第二、三章目录、图鉴和模拟结果保持原路径。独立稿、研究图版与计算文件对应各自阶段，引用时按版本核对。完整 Word 和两份大附件放在私有版本发布页，使用有权限的账号下载。请勿公开分发含个人信息或受限资料的原件。
+继续使用原 B106 仓库的历史。原第二、三章目录、图鉴和模拟结果保持原路径。独立稿、研究图版与计算文件对应各自阶段，引用时按版本核对。旧版完整 Word 和配套附件见对应版本发布页。请勿公开分发含个人信息或受限资料的原件。

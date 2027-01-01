@@ -1,0 +1,95 @@
+% !TeX program = xelatex
+% !TeX encoding = UTF-8
+% 主文档。编译命令 latexmk -xelatex graduate.tex
+\documentclass[
+  doctype=thesis,oneside,degree=doctor,
+  algo=algpseudocode,minted=false,biblatex=true,
+  fontset=auto,times=false,fullwidthstop=circle,
+  blind=false,pdfa=false
+]{tongjithesis}
+\usepackage{placeins}
+% 中文储层分级符号由系统中文字体排印，避免拉丁字体缺字。
+\xeCJKDeclareCharClass{CJK}{"2160 -> "2163}
+\usepackage{float,needspace}
+\usepackage{xurl}
+\usepackage{array,booktabs,multirow,longtable,trimclip,adjustbox}
+\usepackage{mathtools}
+% 公式只在正文章节维护，附录 D 直接调用正文的数学表达式。
+\newcommand{\ThesisEquation}[2]{%
+  \expandafter\gdef\csname thEq#1\endcsname{#2}%
+  \begin{equation}\label{#1}#2\end{equation}%
+}
+\newcommand{\RepeatEquation}[1]{%
+  \begin{equation*}\csname thEq#1\endcsname\tag{\ref{#1}}\end{equation*}%
+}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\widowpenalty=5500
+\clubpenalty=5500
+\setcounter{tocdepth}{2}
+\makeatletter
+\setlength{\@fpsep}{13pt plus .20fil}
+\makeatother
+
+\input{front/metadata}
+\setlength{\biblabelsep}{.65em}
+\tjbibresource{bib/references.bib}
+\input{bib/metadata-supplement}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
+\renewcommand{\topfraction}{.92}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.075}
+\renewcommand{\floatpagefraction}{.73}
+\setlength{\textfloatsep}{11pt plus 3pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\setlength{\floatsep}{10pt plus 2pt minus 2pt}
+\setlength{\emergencystretch}{2em}
+\AtBeginBibliography{%
+  \interlinepenalty=10000\relax
+  \clubpenalty=10000\relax
+  \widowpenalty=10000\relax
+  \setlength{\emergencystretch}{3em}%
+  \setlength{\bibitemsep}{2pt plus .5pt minus .5pt}%
+  \setlength{\bibparsep}{0pt}%
+}
+\hypersetup{hidelinks,hypertexnames=false}
+\captionsetup[figure]{singlelinecheck=false,justification=justified}
+\begin{document}
+\raggedbottom
+\MakeCover
+
+\frontmatter
+\input{front/abstract}
+\renewcommand{\tjtoclinespread}{1.18}
+\tableofcontents
+\input{front/notation}
+
+\mainmatter
+% 保持正文版心位置与尺寸，给页首图表留出与页眉线的间隔。
+\addtolength{\topmargin}{-10bp}
+\addtolength{\headsep}{10bp}
+\input{chapters/ch01}
+\input{chapters/ch02}
+\input{chapters/ch03}
+\input{chapters/ch04}
+\input{chapters/ch05}
+\input{chapters/ch06}
+\input{chapters/ch07}
+
+\FloatBarrier
+\makereferences
+
+\appendix
+\input{chapters/appA}
+\input{chapters/appB}
+\input{chapters/appC}
+\input{chapters/appD}
+\FloatBarrier
+
+\backmatter
+\input{back/ack}
+\input{back/resume}
+\MakeDeclarations
+\end{document}

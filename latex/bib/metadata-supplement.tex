@@ -1,0 +1,37 @@
+% 三条原 Zotero 题录缺少 DOI，按指定 Word 书目在 Biber 读入时补足，不改库内条目。
+\DeclareSourcemap{
+  \maps[datatype=bibtex]{
+    \map{
+      \step[fieldsource=entrykey,match=\regexp{^LiShuaiXinXingShanXingJingWangTiJiYaLieLieFengKuoZhanGuiLuJiFengXianQuHua2025$},final]
+      \step[fieldset=url,null]
+      \step[fieldset=doi,fieldvalue={10.3969/j.issn.1673-5005.2025.05.017}]
+    }
+    \map{
+      \step[fieldsource=entrykey,match=\regexp{^segallEarthquakesTriggeredFluid1989$},final]
+      \step[fieldset=doi,fieldvalue={10.1130/0091-7613(1989)017<0942:ETBFE>2.3.CO;2}]
+    }
+    \map{
+      \step[fieldsource=entrykey,match=\regexp{^thomsenWeakElasticAnisotropy1986$},final]
+      \step[fieldset=url,null]
+      \step[fieldset=doi,fieldvalue={10.1190/1.1442051}]
+    }
+    % 第三章修订稿的个人著者署名及英文题名大小写，保留原始引用键。
+    \map[overwrite]{
+      \step[fieldsource=entrykey,match=\regexp{^cincol\.TransientPressureBehavior1978$},final]
+      \step[fieldset=title,fieldvalue={Transient pressure behavior for a well with a finite-conductivity vertical fracture}]
+      \step[fieldset=author,fieldvalue={Cinco-Ley, Heber and Samaniego-V., F. and Dominguez-A., N.}]
+    }
+    \map[overwrite]{
+      \step[fieldsource=entrykey,match=\regexp{^gaoClassificationEvaluationShale2022$},final]
+      \step[fieldset=title,fieldvalue={Classification and evaluation of shale oil reservoirs of the Chang 7\textsubscript{1--2} sub-member in the Longdong area}]
+    }
+    \map[overwrite]{
+      \step[fieldsource=entrykey,match=\regexp{^wangGeologicalModelingShale2024$},final]
+      \step[fieldset=title,fieldvalue={Geological modeling of shale oil in Member 7 of the Yanchang Formation, Heshui south area, Ordos Basin}]
+    }
+    \map[overwrite]{
+      \step[fieldsource=entrykey,match=\regexp{^howardOptimumFluidCharacteristics1957$},final]
+      \step[fieldset=title,fieldvalue={Optimum fluid characteristics for fracture extension}]
+    }
+  }
+}

@@ -1,0 +1,271 @@
+% !TeX root = ../graduate.tex
+% !TeX encoding = UTF-8
+
+\chapter{绪论}\label{sec:1}
+
+\section{研究背景与意义}\label{sec:1.1}
+
+\subsection{层状储层地应力的层间跃变特征}\label{sec:1.1.1}
+
+非常规油气是我国油气增储上产的重要领域，水平井多段多簇压裂是实现其有效开发的关键技术\cite{LeiQunYeYanYouQiShuiPingJingYaLieJiShuJinZhanYuZhanWang2022}。鄂尔多斯盆地三叠系延长组长7段沉积于半深湖至深湖环境，富有机质泥页岩与重力流砂体频繁互层，形成源储共生的页岩油层系，是陆相页岩油勘探开发的重点层系\cite{FuJinHuaEErDuoSiPenDiZhongShengJieYanChangZuChang7DuanYeYanYouDiZhiTeZhengJiKanTanKaiFaJinZhan2019,GuoQiHengEErDuoSiPenDiYanChangZuChang73YaDuanYeYanYouTeZhengJiKanTanFangXiang2023,heDevelopmentTechnologiesTriassic2023}。长7段页岩油主要分布在伊陕斜坡中南部\cite{FuJinHuaEErDuoSiPenDiZhongShengJieYanChangZuChang7DuanYeYanYouDiZhiTeZhengJiKanTanKaiFaJinZhan2019}，如图\ref{fig:ch01-1}（a）所示，本文研究的B106井位于伊陕斜坡西南部的庆城油田。庆城油田西233区块的测井剖面显示，分支水道、朵叶体和滑塌体砂岩与泥岩交替出现，朵叶侧缘的砂体厚度一般小于1.5~m\cite{LiuMingChengEErDuoSiPenDiQingChengYouTianYanChangZuYeYanCengXiCengXuDiCengYuChenJiXiangTeZheng2024}，如图\ref{fig:ch01-1}（b）、（c）所示。湖盆中部的重力流砂体呈透镜状夹于泥页岩中，如图\ref{fig:ch01-1}（d）所示，横向连续性差。与厚层均质储层相比，薄互层储层的岩性、物性、岩石力学性质和地应力沿纵向变化剧烈，水力裂缝的扩展、支撑及压后导流能力均受层间力学差异影响。
+
+地应力是控制水力裂缝扩展方向和几何形态的主要力学因素。沉积盆地中最小水平主应力随岩性变化，在岩性界面附近常出现跃变\cite{zobackReservoirGeomechanics2007}。相邻地层最小水平主应力的相对大小取决于地层变形机制：黏土含量较高的泥页岩经黏塑性应力松弛后可具有较高的最小水平主应力，对裂缝垂向扩展起遮挡作用\cite{zobackUnconventionalReservoirGeomechanics2019}；在构造挤压应变作用下，弹性模量较高的砂岩承担更高的水平应力，其最小水平主应力反而高于相邻泥质层\cite{zobackReservoirGeomechanics2007}。长7段现今地应力随层位变化明显\cite{juPredictingPresentdaySitu2020}。本文研究的B106井长7段表现为砂质层高应力、泥质层低应力的分布特征，例如该井长7\(_{1}\)亚段一处砂质层的最小水平主应力为27.62~MPa，其下方泥质层为20.72~MPa，与常规压裂设计中泥岩作为高应力隔层遮挡裂缝的情形不同。仅依据岩性将泥岩划为高应力隔层，可能误判裂缝的扩展层位。
+
+本文将相邻地层与目标层最小水平主应力之差定义为层间应力差，将最小水平主应力在层界面处的突变称为层间应力跃变。层间应力差约束裂缝的垂向扩展，并与水平井方位共同影响裂缝的产状、几何形态和开度分布，是压裂阶段裂缝形成的关键控制因素。
+
+\begin{figure}[!htbp]
+  \centering
+  \vspace*{9pt}
+  \includegraphics[width=0.970\linewidth,height=0.625\textheight,keepaspectratio]{figures/ch01/fig1-01.png}
+  \caption[鄂尔多斯盆地构造区划与长7段沉积特征]{鄂尔多斯盆地构造区划与长7段沉积特征。（a）盆地构造区划，红框为长7段页岩油发育区（引自付金华等\cite{FuJinHuaEErDuoSiPenDiZhongShengJieYanChangZuChang7DuanYeYanYouDiZhiTeZhengJiKanTanKaiFaJinZhan2019}）；（b）、（c）X233井滑塌体和朵叶体测井剖面（引自刘明成等\cite{LiuMingChengEErDuoSiPenDiQingChengYouTianYanChangZuYeYanCengXiCengXuDiCengYuChenJiXiangTeZheng2024}）；（d）长7段页岩油分布模式（引自郭芪恒等\cite{GuoQiHengEErDuoSiPenDiYanChangZuChang73YaDuanYeYanYouTeZhengJiKanTanFangXiang2023}）}\label{fig:ch01-1}
+\end{figure}
+
+\subsection{薄互层储层射孔层位优选面临的问题}\label{sec:1.1.2}
+
+射孔层位优选是薄互层储层压裂设计的基础。地质甜点以孔隙度、渗透率和含油饱和度等参数表征储层的储集与供液能力，工程甜点反映储层形成有效改造裂缝的能力，两者的叠合段通常作为优先改造层段。现有工程甜点评价多以射孔所在深度的脆性、断裂韧性和水平应力差等参数加权计算\cite{YuanJunLiangYeYanQiChuCengKeYaLieXingPingJieJiShu2013,JiangMaoZhiMiQiBuTongLeiXingTianDianDuiShuiPingJingYaLieChanNengYingXiangGuiLu2025}，反映的是射孔层自身的可压裂性，邻层应力遮挡和层间应力差对缝高与裂缝穿层的控制作用在工程甜点评价中难以反映。实际上，裂缝的缝高、主要发育层位和支撑剂铺置层位均受上下邻层厚度、层间应力差及其组合关系控制，储层改造效果并不完全取决于射孔层的岩石力学性质。当优质砂体的最小水平主应力高于邻层时，在砂体内射孔形成的裂缝可能穿过层界面，主要在低应力泥质层内扩展；在低应力夹层内射孔，也可能通过裂缝穿层沟通多套砂体。庆城油田华H100平台针对水平段钻遇泥岩的情况开展了穿层压裂先导性试验\cite{ZhangYeYanYouShuiPingJingChuanCengYaLieXianDaoXingShiYanYiEErDuoSiPenDiQingChengYouTianHuaH100PingTaiWeiLi2023}，射孔层位与裂缝改造层位的空间关系已成为长7段压裂设计需要考虑的问题。
+
+室内试验和数值模拟反映了层间应力差和射孔位置对裂缝穿层的影响。谢锦阳等\cite{XieJinYangSuLiGeShaNiBoHuChuCengFengKongYaLieZaoFengJiZhiJiChuanCengPanBieZhunZe2024}针对苏里格砂泥薄互储层开展了真三轴压裂试验，层间应力差为10~MPa时，裂缝在层界面处钝化，未能穿过泥岩层，如图\ref{fig:ch01-2}（a）所示；层间应力差为5~MPa时，裂缝先激活层间缝，憋压后穿透泥岩层并沟通天然裂缝，如图\ref{fig:ch01-2}（b）所示。张云逸\cite{ZhangYeYanYouShuiPingJingChuanCengYaLieXianDaoXingShiYanYiEErDuoSiPenDiQingChengYouTianHuaH100PingTaiWeiLi2023}模拟了泥岩段起裂的穿层压裂，井筒距砂体顶面的距离由3~m增至7~m时，井筒位置导流能力的降幅由36\%增至73\%，如图\ref{fig:ch01-2}（c）所示，表明起裂位置影响支撑剂在各层的铺置。缝高计算还与模型对层间应力的处理方式有关，拟三维模型只考虑上、下缝尖附近的垂向压力梯度，易高估缝高，叠置式模型则在岩性界面处划分裂缝单元并分别计算\cite{XieJinYangSuLiGeShaNiBoHuChuCengFengKongYaLieZaoFengJiZhiJiChuanCengPanBieZhunZe2024}，如图\ref{fig:ch01-2}（d）所示。
+
+\begin{figure}[!htbp]
+  \centering
+  \vspace*{9pt}
+  \includegraphics[width=0.990\linewidth,height=0.500\textheight,keepaspectratio]{figures/ch01/fig1-02.png}
+  \caption[层间应力差与起裂位置对裂缝穿层的影响]{层间应力差与起裂位置对裂缝穿层的影响。（a）层间应力差10~MPa时砂岩、泥岩拼接试样的裂缝形态（引自谢锦阳等\cite{XieJinYangSuLiGeShaNiBoHuChuCengFengKongYaLieZaoFengJiZhiJiChuanCengPanBieZhunZe2024}）；（b）层间应力差5~MPa时砂泥岩互层露头试样的裂缝形态（引自谢锦阳等\cite{XieJinYangSuLiGeShaNiBoHuChuCengFengKongYaLieZaoFengJiZhiJiChuanCengPanBieZhunZe2024}）；（c）泥岩段起裂时的裂缝形态与支撑剂浓度分布（引自张云逸\cite{ZhangYeYanYouShuiPingJingChuanCengYaLieXianDaoXingShiYanYiEErDuoSiPenDiQingChengYouTianHuaH100PingTaiWeiLi2023}）；（d）拟三维模型与叠置式模型的裂缝扩展方式（引自谢锦阳等\cite{XieJinYangSuLiGeShaNiBoHuChuCengFengKongYaLieZaoFengJiZhiJiChuanCengPanBieZhunZe2024}）}\label{fig:ch01-2}
+\end{figure}
+
+因此，有必要在统一的地质模型和施工参数下，沿井逐深度模拟裂缝扩展与支撑剂运移，以压裂改造效果刻画工程甜点，再与地质甜点进行匹配，优选不同类型储层的射孔深度。该方法对地质模型和裂缝扩展模型均提出了较高要求。一方面，长7段重力流薄砂体的厚度常低于常规地震资料的垂向分辨率\cite{wangThinGravityflowSands2025}，需要在井震约束的基础上表征层内横向非均质性；另一方面，B106井长7段发育90余个层界面，裂缝扩展过程中需连续穿越多个应力跃变界面。平面三维模型采用的尖端渐近解以前缘附近应力均匀分布为前提，在应力跃变界面附近易出现非物理的负流体压力（绝对压力小于零）和迭代不收敛，使部分射孔位置无法获得完整的裂缝扩展结果，影响工程甜点评价的连续性。提高非均质层状地层中裂缝扩展计算的稳定性，是开展逐深度工程甜点评价的前提。
+
+\subsection{斜交水平井多簇裂缝扩展与监测面临的问题}\label{sec:1.1.3}
+
+水平井通常沿最小水平主应力方向部署，以形成垂直于井筒的横向裂缝。鄂尔多斯盆地庆城、合水等地区受黄土塬地貌、林缘区及水源区限制，部分平台采用扇形井网，水平段与最小水平主应力方向存在不同程度的夹角\cite{TangJiZhouShanXingJingWangTiJiYaLieDiZhiGongChengYiTiHuaCanShuYouHuaFangFa2023,CaoWeiEErDuoSiPenDiYeYanYouShuiPingJingShanXingJingWangDiZhiGongChengYiTiHuaKaiFaShiJian2024,ZhangTaoYeYanYouDuoCengXiLiTiKaiFaShanXingJingWangBuJingFangFaYanJiu2024}。如图\ref{fig:ch01-3}（a）所示，林缘区内可用井场少，扇形平台由同一井场向多个方向布设水平井；图\ref{fig:ch01-3}（b）中，传统水平井近似沿最小水平主应力方向部署，扇形水平井和斜交水平井则不同程度地偏离该方向。
+
+\begin{figure}[!htbp]
+  \centering
+  \vspace*{9pt}
+  \includegraphics[width=0.990\linewidth,height=0.420\textheight,keepaspectratio]{figures/ch01/fig1-03.png}
+  \caption[受限井场扇形平台布井与主应力方位]{受限井场扇形平台布井与主应力方位。（a）林缘区限制下的扇形平台布置（引自曹炜等\cite{CaoWeiEErDuoSiPenDiYeYanYouShuiPingJingShanXingJingWangDiZhiGongChengYiTiHuaKaiFaShiJian2024}）；（b）扇形平台水平井轨迹与主应力方位，数字为井号，\(\sigma_H\)和\(\sigma_h\)分别为最大、最小水平主应力（引自汤继周等\cite{TangJiZhouShanXingJingWangTiJiYaLieDiZhiGongChengYiTiHuaCanShuYouHuaFangFa2023}）}\label{fig:ch01-3}
+\end{figure}
+
+本文将水平段井筒轴向与初始最小水平主应力方向在水平面内的夹角定义为井筒应力偏离角（wellbore–stress deviation angle，WSDA）。在斜交水平井中，裂缝在近井地带受井筒和射孔方位影响，向远场扩展时逐渐转向垂直于最小水平主应力的方向；多簇裂缝之间的诱导应力干扰进一步引起裂缝偏转、弯曲和非均匀扩展\cite{wangNumericalInvestigationHydraulic2023,LiShuaiXinXingShanXingJingWangTiJiYaLieLieFengKuoZhanGuiLuJiFengXianQuHua2025}。层间应力差与井筒应力偏离角共同作用，使裂缝的垂向穿层、平面偏转和开度分布呈现明显的三维非平面特征，平面裂缝模型难以描述。
+
+地下裂缝形态难以直接观测，微地震监测是获取裂缝扩展方位、范围和过程信息的主要地球物理方法\cite{maxwellImpactMicroseismicLocation2010,baigMicroseismicMomentTensors2010,shapiroCharacterizationFluidTransport2002}。微地震事件反映岩体破裂或滑移发生的位置，并不直接给出裂缝面的几何形态，其解释结果还受观测系统、检测能力和定位误差影响\cite{maxwellImpactMicroseismicLocation2010}。由裂缝扩展数值模拟计算合成微地震事件，并与现场监测事件在空间、时间和震级上进行对比，是检验非平面裂缝扩展模型的有效途径。
+
+\subsection{储层压力衰竭引起的裂缝闭合与导流能力降低问题}\label{sec:1.1.4}
+
+压裂形成的裂缝在开采阶段继续发生变形。水力裂缝是储层流体流入井筒的主要通道。对于未支撑裂缝或以等效水力开度表征的裂缝，导流能力近似与水力开度的三次方成正比\cite{witherspoonValidityCubicLaw1980}；支撑裂缝的导流能力还受支撑剂铺置状态影响\cite{wangRoleProppantDistribution2018}。油气开采使储层孔隙压力降低，作用于裂缝壁面的有效法向应力增大，裂缝开度减小，导流能力随之降低。因此，储层压力衰竭是开采阶段裂缝闭合和导流能力降低的主要原因。
+
+裂缝闭合程度取决于裂缝壁面有效法向应力的变化过程。根据孔隙弹性理论，储层孔隙压力降低后产生收缩，并通过储层与围岩的变形协调引起总应力重分布，在储层外围形成应力集中，甚至诱发断层活动\cite{biotGeneralTheoryThreeDimensional1941,segallEarthquakesTriggeredFluid1989,segallNoteInducedStress1998a,zobackProductioninducedNormalFaulting2002,altmannPoroelasticContributionReservoir2010a}。常规导流能力计算通常假定裂缝壁面总闭合应力保持不变，有效闭合应力随缝内压力降低等量增大。实际上，裂缝壁面总法向应力同样随储层压力衰竭发生变化，且非平面裂缝各部位的法向不同，对应的应力路径也存在差异。外围应力集中加剧还是减缓裂缝闭合，难以仅由储层应力分布判断。因此，有必要将压裂形成的非平面裂缝引入储层孔隙弹性模型，研究裂缝壁面应力路径的演化规律及其对导流能力的影响。
+
+\subsection{研究目的与意义}\label{sec:1.1.5}
+
+本文以鄂尔多斯盆地长7段层状储层的水力裂缝为研究对象，围绕裂缝形态在压裂与开采两个阶段的演化开展研究。本文所称裂缝形态，包括裂缝的产状、几何尺寸、开度分布及簇间空间关系。针对压裂阶段，研究层间应力差与井筒应力偏离角影响下裂缝的穿层扩展、非平面延伸和结构表征；针对开采阶段，研究储层压力衰竭引起的裂缝壁面应力变化、裂缝闭合与导流能力降低。理论上，研究有助于认识层状地应力场中水力裂缝形成与闭合的力学机理，以及压裂形成的裂缝形态对后期闭合过程的影响；方法上，研究建立了适用于非均质层状地层的平面三维裂缝求解算法、非平面裂缝曲面重构方法，以及以裂缝面作为网格内部界面的三维嵌入式裂缝油藏孔隙弹性有限元法；应用上，研究可为薄互层储层射孔层位优选和受限井场水平井方位设计提供地质力学依据。
+
+\section{国内外研究现状}\label{sec:1.2}
+
+\subsection{层状储层地应力表征与甜点评价研究}\label{sec:1.2.1}
+
+单井地应力剖面通常由测井资料结合孔隙弹性模型计算，并利用小型压裂和漏失试验等实测结果标定\cite{zobackReservoirGeomechanics2007}。在区块尺度上，测井解释与地震资料共同约束三维地质属性模型，Wang和Li\cite{wangGeologicalModelingShale2024}据此建立了合水南区长7段页岩油地质模型。长7段重力流砂体单层厚度薄，常规地震资料主频低、频带窄，难以直接识别单砂体，需通过拓频处理与井震联合反演提高砂体预测精度\cite{wangThinGravityflowSands2025}。Bérard和Desroches\cite{berardGeologicalStructureGeomechanical2021}分析了地质构造和地质力学扰动对压裂效果差异的影响，表明仅依据井点模型难以反映井间应力变化。现有地质属性模型的横向网格尺寸通常大于单条裂缝范围内的砂泥岩变化尺度，裂缝尺度的层内应力非均质性仍需进一步表征。
+
+甜点评价一般综合储层品质、工程品质和开发条件。Qian等\cite{qianIntelligentPredictionIntegral2018}利用多属性智能预测方法评价页岩油气甜点；Hou等\cite{houQuantitativeAssessmentSweet2021}从地质、工程和经济三方面定量评价了Eagle Ford海相页岩油气甜点；夏宏泉等\cite{XiaHongQuanJiYuCeJingZiLiaoDeYeYanYouChuCengTianDianYuCe2021}联合烃源岩品质、储层品质和完井品质预测了页岩油储层甜点。工程甜点多以可压裂性表征。袁俊亮等\cite{YuanJunLiangYeYanQiChuCengKeYaLieXingPingJieJiShu2013}基于岩石力学参数和测井资料建立了页岩气储层可压裂性评价方法。江锚等\cite{JiangMaoZhiMiQiBuTongLeiXingTianDianDuiShuiPingJingYaLieChanNengYingXiangGuiLu2025}由可压裂性指数和破裂压力梯度确定工程甜点，并结合地质甜点划分了不同的压裂模式。Bai\cite{baiWhyAreBrittleness2016}指出岩石脆性与可压裂性并不等价。Yan等\cite{yanFracabilityEvaluationModel2024}从水力压裂效果出发评价储层可压裂性，使评价依据由岩石力学性质扩展至压裂改造效果。
+
+层间应力差是控制水力裂缝垂向扩展的主要因素\cite{simonsonContainmentMassiveHydraulic1978,warpinskiInSituStressesPredominant1982}。Adachi等\cite{adachiAnalysisClassicalPseudo3D2010}采用拟三维模型分析了对称应力遮挡条件下裂缝缝高的平衡扩展。侯冰等\cite{HouBingYeYanYouChuCengDuoTianDianYaLieLieFengChuiXiangKuoZhanShiYanYanJiu2021,houPerforationOptimizationLayerpenetration2022}先后通过室内试验和三维离散格子数值模拟，研究了页岩油储层多甜点压裂裂缝的垂向扩展和煤系地层穿层压裂的射孔位置优化。谢锦阳等\cite{XieJinYangSuLiGeShaNiBoHuChuCengFengKongYaLieZaoFengJiZhiJiChuanCengPanBieZhunZe2024}建立了苏里格砂泥薄互储层裂缝穿层判别准则。Long等\cite{longHydraulicFractureCrosslayer2025}分析了砂泥岩互层储层的裂缝穿层扩展特征。Singh等\cite{singhOptimizationMultistageHydraulic2020}指出最小水平主应力随深度的变化与多簇应力干扰共同决定目标层内的裂缝面积和支撑面积。Fischer等\cite{fischerCreationAsymmetricHydraulic2009}从驱动应力梯度解释了裂缝的非对称扩展。裂缝闭合后的导流能力还与支撑剂沉降和铺置\cite{wangRoleProppantDistribution2018,dontsovSlurryFlowGravitational2014,shiozawaSimulationProppantTransport2016}以及裂缝有限导流特征\cite{cincol.TransientPressureBehavior1978}有关。
+
+综上，层间应力差对缝高和支撑面积的控制作用已得到认识，但多在裂缝扩展研究中针对给定射孔层位或少量工况单独分析，尚未转化为沿井连续的工程甜点评价指标；工程甜点评价仍以射孔深度处的岩石力学参数为主，难以反映裂缝穿层引起的改造层位变化。由此，层间应力差、裂缝穿层、改造效果与双甜点匹配之间缺少统一的定量评价方法。
+
+\subsection{平面三维水力裂缝模型及其数值稳定性研究}\label{sec:1.2.2}
+
+平面三维模型假定裂缝在预设平面内扩展，采用三维边界积分方程描述裂缝开度与缝内压力的关系，并与缝内流动方程耦合求解。该模型能够描述任意形状的裂缝前缘，计算量又明显低于全三维模型，适用于压裂设计和参数分析\cite{adachiComputerSimulationHydraulic2007b,detournayMechanicsHydraulicFractures2016b}。针对层状地层，Siebrits和Peirce\cite{siebritsEfficientMultilayerPlanar2002}采用固定矩形网格和傅里叶变换方法，建立了多层弹性介质中平面三维裂缝的扩展算法；陈铭等\cite{ChenMingShuiPingJingFenDuanYaLiePingMianSanWeiDuoLieFengKuoZhanMoXingQiuJieSuanFa2020}提出了多簇平面三维裂缝扩展模型的显式积分算法，提高了计算效率。
+
+裂缝尖端附近的开度分布受断裂韧性、流体黏度和滤失共同控制，具有多尺度渐近特征\cite{detournayMechanicsHydraulicFractures2016b}。Peirce和Detournay\cite{peirceImplicitLevelSet2008}提出隐式水平集算法（ILSA），利用尖端渐近解确定裂缝前缘位置；Dontsov和Peirce\cite{dontsovMultiscaleImplicitLevel2017}将同时考虑韧性、黏性和滤失的渐近解引入该算法，在较粗网格上即可描述裂缝的多尺度扩展行为；Zia和Lecampion\cite{ziaPyFracPlanar3D2020}开发了开源平面三维模拟程序PyFrac，并对比了显式与隐式前缘推进格式\cite{ziaExplicitImplicitFront2019}。
+
+上述算法采用的渐近解以裂缝前缘附近应力均匀分布为前提，裂缝穿越应力跃变界面时该条件不再满足。Valov和Dontsov\cite{valovLayerCrossingProblem2023}分析了半无限裂缝穿越应力层的问题，指出直接采用标准渐近解会明显降低穿层计算精度；Valov等\cite{valovImplicitLevelSet2023}将考虑应力层影响的修正渐近解引入ILSA；Dontsov\cite{dontsovContinuousFractureFront2022}针对平面应变裂缝提出多层尖端单元算法，使较粗网格也能描述薄层应力变化。现有改进主要面向穿层计算精度，而裂缝进入高应力层后，近尖端开度减小引起流体补给不足，进而导致压力与开度迭代不收敛的问题，尚缺少系统研究。对于纵向应力跃变与层内横向非均质性并存的二维非均质层状地层，如何在保证体积守恒的前提下稳定求解各射孔位置的裂缝扩展，仍有待解决。
+
+\subsection{斜交水平井多簇裂缝非平面扩展与形态表征研究}\label{sec:1.2.3}
+
+Weijers等\cite{weijersGeometryHydraulicFractures1994}和Abass等\cite{abassNonplanarFracturePropagation1996}通过室内试验研究了水平井筒起裂的裂缝形态，揭示了井筒方位对近井裂缝非平面扩展的影响。多簇压裂条件下，裂缝间应力干扰和各簇流量分配进一步影响裂缝形态，Wu和Olson\cite{wuSimultaneousMultifractureTreatments2015a}建立了井筒流动、缝内流动与岩石变形完全耦合的多裂缝扩展模型，分析了各簇裂缝的非均匀扩展和非平面延伸。针对扇形井网，汤继周等\cite{TangJiZhouShanXingJingWangTiJiYaLieDiZhiGongChengYiTiHuaCanShuYouHuaFangFa2023}和曹炜等\cite{CaoWeiEErDuoSiPenDiYeYanYouShuiPingJingShanXingJingWangDiZhiGongChengYiTiHuaKaiFaShiJian2024}结合诱导应力计算与离散格子法优化了压裂参数，李帅等\cite{LiShuaiXinXingShanXingJingWangTiJiYaLieLieFengKuoZhanGuiLuJiFengXianQuHua2025}通过多裂缝诱导应力解析模型和室内试验分析了变井距条件下的裂缝干扰特征，Wang等\cite{wangNumericalInvestigationHydraulic2023}采用离散格子法研究了水平应力差、排量、簇间距和井筒方位对裂缝偏转角和偏转距离的影响。
+
+室内试验、数值模拟和现场监测均显示了井筒偏离最小水平主应力方向引起的裂缝偏转。李帅等\cite{LiShuaiXinXingShanXingJingWangTiJiYaLieLieFengKuoZhanGuiLuJiFengXianQuHua2025}的试验中，偏离角小于\(45^{\circ}\)时，裂缝近似为垂直于井筒的对称双翼缝；偏离角为\(55^{\circ}\)～\(65^{\circ}\)时，裂缝发生非平面偏转；偏离角大于\(75^{\circ}\)时，出现单侧双向起裂和同井相邻两段裂缝窜通，如图\ref{fig:ch01-4}（a）所示。曹炜等\cite{CaoWeiEErDuoSiPenDiYeYanYouShuiPingJingShanXingJingWangDiZhiGongChengYiTiHuaKaiFaShiJian2024}的模拟表明，裂缝总体沿最大水平主应力方向延伸，裂缝交互重叠程度随偏转角度增大而提高，如图\ref{fig:ch01-4}（b）所示；H1-22井的微地震事件在压裂前期沿近垂直于井筒的方向分布，中、后期逐渐向最大水平主应力方向偏转，如图\ref{fig:ch01-4}（c）所示。
+
+\begin{figure}[!htbp]
+  \centering
+  \vspace*{9pt}
+  \includegraphics[width=0.970\linewidth,height=0.590\textheight,keepaspectratio]{figures/ch01/fig1-04.png}
+  \caption[斜交水平井裂缝偏转的室内试验、数值模拟与现场监测结果]{斜交水平井裂缝偏转的室内试验、数值模拟与现场监测结果。（a）不同井筒偏离角下的试验裂缝形态与风险分区（引自李帅等\cite{LiShuaiXinXingShanXingJingWangTiJiYaLieLieFengKuoZhanGuiLuJiFengXianQuHua2025}）；（b）不同井筒偏转角度下的裂缝扩展模拟结果（引自曹炜等\cite{CaoWeiEErDuoSiPenDiYeYanYouShuiPingJingShanXingJingWangDiZhiGongChengYiTiHuaKaiFaShiJian2024}）；（c）H1-22井第一段压裂不同时期的微地震事件分布，方块大小表示震级，颜色表示事件发生时间（引自曹炜等\cite{CaoWeiEErDuoSiPenDiYeYanYouShuiPingJingShanXingJingWangDiZhiGongChengYiTiHuaKaiFaShiJian2024}）}\label{fig:ch01-4}
+\end{figure}
+
+离散格子法由颗粒离散元法发展而来，将岩体离散为由弹簧连接的节点，以弹簧的拉伸和剪切破坏描述裂缝的形成与扩展，适用于求解三维非平面裂缝和多裂缝相互作用问题\cite{damjanacApplicationParticleLattice2016}。该方法的计算结果为离散破裂点及其开度，不包含连续的裂缝面，难以直接提取裂缝面积、产状等几何参数，也不能直接作为储层模型的裂缝输入。由离散点集重构曲面的方法已较为成熟\cite{hoppeSurfaceReconstructionUnorganized1992,bergerSurveySurfaceReconstruction2016}，Alpha形状（alpha shape）算法可用于恢复点集的凹形边界\cite{edelsbrunnerThreedimensionalAlphaShapes1994}。将其用于水力裂缝时，还需保留裂缝簇归属、分支边界和各点开度，并定量评价重构误差。在影响因素分析方面，结构方程模型能够区分变量之间的直接影响与间接影响\cite{rosseelLavaanPackageStructural2012}，可用于分析层间应力差和井筒应力偏离角对裂缝形态的综合作用。
+
+目前，斜交水平井裂缝研究多采用偏转角和偏转距离等指标，且多在单一储层或固定应力差条件下进行，层间应力差与井筒应力偏离角共同作用下裂缝三维形态的定量规律尚不明确。
+
+\subsection{水力压裂微地震监测与合成微地震研究}\label{sec:1.2.4}
+
+微地震监测已广泛用于评价水力裂缝的扩展方位、长度和高度。Maxwell\cite{maxwellImpactMicroseismicLocation2010}分析了事件定位误差对裂缝几何解释的影响；Shapiro等\cite{shapiroCharacterizationFluidTransport2002}利用诱发微地震的时空分布估算了储层渗流特性；Baig和Urbancic\cite{baigMicroseismicMomentTensors2010}通过矩张量反演表明，压裂诱发事件常包含明显的张性分量，不宜简单视为纯剪切破裂。
+
+在数值模拟方面，Hazzard和Young\cite{hazzardMomentTensorsMicromechanical2002}利用颗粒黏结破坏时的接触力变化计算矩张量，建立了离散元微震模拟方法；Zhao等\cite{zhaoNumericalSimulationHydraulic2014}采用有限元—离散元耦合方法模拟水力压裂及其伴生微地震，并通过震级—频度分布和事件聚类分析模拟结果；Zhang等\cite{zhangInvestigatingHydraulicFracturing2019}基于合成岩体方法模拟了天然裂缝性岩体中水力裂缝的多尺度扩展过程；Wang等\cite{wangNumericalInvestigationHydraulic2023}结合合成微地震与现场监测资料，分析了斜交水平井的近井裂缝偏转。上述研究多用于验证裂缝的总体扩展方位。在层间应力差和井筒应力偏离角同时变化的多簇压裂条件下，如何区分岩体破裂与裂缝面滑移两类震源并计算其能量和震级，如何建立事件分布与裂缝几何的对应关系，仍需进一步研究。
+
+\subsection{储层压力衰竭应力演化与裂缝性油藏数值模拟研究}\label{sec:1.2.5}
+
+开采引起的应力变化是储层地质力学的重要研究内容。Biot\cite{biotGeneralTheoryThreeDimensional1941}建立了三维固结理论，为孔隙弹性分析奠定了基础。Segall\cite{segallEarthquakesTriggeredFluid1989}、Segall和Fitzgerald\cite{segallNoteInducedStress1998a}据此分析了流体采出引起的应力变化及其与诱发地震的关系。Zoback和Zinke\cite{zobackProductioninducedNormalFaulting2002}研究了Valhall和Ekofisk油田开采诱发的正断层活动。Soltanzadeh和Hawkes\cite{soltanzadehSemianalyticalModelsStress2008}给出了储层开采与注入引起应力变化的半解析模型。Altmann等\cite{altmannPoroelasticContributionReservoir2010a}指出应力路径随空间位置和时间变化，并受储层几何形态和边界条件影响；Asaei等\cite{asaeiLaboratoryStudyStress2018a}通过室内试验研究了孔隙压力变化引起的应力拱效应；Wang等\cite{wangStressArchingEffect2015}分析了应力拱效应对苏里格气田渗透率应力敏感性和气井产量的影响。针对压裂水平井，Xiao等\cite{xiaoDepletioninducedStressChange2017}、Wang和Weijermars\cite{wangProductioninducedPressuredepletionStress2023}以及Yin等\cite{yinDynamicEvolutionMechanisms2025}分别研究了衰竭过程中的应力路径、应力各向异性变化和诱导应力动态演化。
+
+储层压降范围与压裂形成的裂缝形态密切相关。汤继周等\cite{TangJiZhouShanXingJingWangTiJiYaLieDiZhiGongChengYiTiHuaCanShuYouHuaFangFa2023}的模拟结果表明，不同压裂方案形成的裂缝形态不同，生产100天时的压降范围差异明显，如图\ref{fig:ch01-5}（a）所示；随开采时间延长，压降由裂缝附近向井间扩展，如图\ref{fig:ch01-5}（b）所示。储层因孔隙压力降低而压实后，其上方岩层的垂向应力减小，两侧岩层的垂向应力增大，形成应力拱\cite{wangStressArchingEffect2015}，如图\ref{fig:ch01-5}（c）所示。应力重分布同时改变裂缝壁面的总法向应力，因此评价裂缝闭合不能只考虑孔隙压力降低。
+
+\begin{figure}[!htbp]
+  \centering
+  \vspace*{9pt}
+  \includegraphics[width=0.990\linewidth,height=0.520\textheight,keepaspectratio]{figures/ch01/fig1-05.png}
+  \caption[储层压力衰竭与应力拱效应]{储层压力衰竭与应力拱效应。（a）四种压裂方案生产100~d的孔隙压力分布（引自汤继周等\cite{TangJiZhouShanXingJingWangTiJiYaLieDiZhiGongChengYiTiHuaCanShuYouHuaFangFa2023}）；（b）过井2和井3的AB路径上孔隙压力随开采时间的变化（引自汤继周等\cite{TangJiZhouShanXingJingWangTiJiYaLieDiZhiGongChengYiTiHuaCanShuYouHuaFangFa2023}）；（c）储层（Reservoir）压实（Compaction）引起的上覆岩层（Overburden）应力拱（Stress arching）与侧围岩层（Sideburden）应力增大，负号表示应力减小，正号表示应力增大（引自Wang等\cite{wangStressArchingEffect2015}）}\label{fig:ch01-5}
+\end{figure}
+
+裂缝性油藏数值模拟模型大致可分为连续介质模型和离散介质模型\cite{XiaYangLieFengXingChuCengLiuTiLiuDongShuZhiMoNiYanJiuJinZhan2021}。对于水力裂缝，常用方法包括局部网格加密、嵌入式离散裂缝模型、离散裂缝模型以及基于通用有限元软件的裂缝建模方法，各方法的主要区别在于裂缝几何的表征方式和裂缝力学行为的处理方式。以CMG为代表的商业油藏模拟器多采用局部网格加密描述水力裂缝，流体模型完善、计算效率高，但裂缝通常简化为与网格方向一致的平面缝，难以描述弯曲裂缝；裂缝闭合一般由导流能力随压力或有效应力变化的关系曲线表示，裂缝壁面应力不作为未知量求解。
+
+嵌入式离散裂缝模型（EDFM）将裂缝与基质网格分别离散，以多个平面单元近似非平面裂缝，并通过非相邻连接计算裂缝与基质之间的流量交换\cite{moinfarDevelopmentEfficientEmbedded2014}。该模型网格剖分简单，可与商业油藏模拟器结合，适用于裂缝数量较多的非平面裂缝流动模拟\cite{xuDiscretefractureModelingComplex2017,wangRobustImplementations3DEDFM2019}。在考虑地质力学作用方面，Sangnimnuan等\cite{sangnimnuanDevelopmentCoupledTwo2021}将该模型与两相渗流和地质力学模型耦合，分析了非平面裂缝周围的应力演化；Cusini等\cite{cusiniSimulationCoupledMultiphase2021}结合嵌入式有限元法描述裂缝变形；Liao等\cite{liaoIntegratedWorkflowProduction2025}考虑了非平面裂缝缝高和缝宽的变化。由于裂缝面与基质网格面不重合，裂缝变形的计算精度受裂缝与网格相对位置的影响。
+
+离散裂缝模型（DFM）以裂缝面作为基质网格的内部界面，裂缝面应力与变形可按接触问题求解。Garipov等\cite{garipovDiscreteFractureModel2016}据此在同一非结构网格上实现了渗流、变形与裂缝接触的耦合计算。该模型能够较准确地描述裂缝面受力，但复杂裂缝的网格剖分难度较大。COMSOL等通用有限元软件也可将裂缝定义为几何内部边界\cite{comsolFractureFlowInterface}，并组合孔隙弹性、接触等物理场，通用性强；复杂裂缝几何的构建，以及油水两相渗流、裂缝面接触与开度变化之间的耦合，则需根据具体问题自行实现。
+
+由此可见，非平面裂缝已能够引入油藏流动模拟，裂缝接触变形也可在裂缝与基质匹配的网格上求解。但现有研究主要关注裂缝几何对渗流和基质应力场的影响，将裂缝扩展模拟得到的多簇非平面裂缝及其开度分布完整引入分层油藏孔隙弹性模型，并逐面分析裂缝自身受力的研究仍较少。储层压力衰竭过程中不同法向的裂缝壁面经历何种应力路径，外围应力集中对裂缝闭合起何种作用，以及总闭合应力恒定假设引起多大误差，尚不明确。针对上述问题，本文将裂缝扩展模拟结果重构为非平面三角曲面，使其与油藏四面体网格面重合，并保留逐点开度和裂缝簇归属；在此基础上，由界面接触本构逐面求解裂缝壁面的总法向应力和有效法向应力，并据此更新水力开度，从而获得裂缝壁面应力路径的空间差异。
+
+\subsection{存在的主要问题}\label{sec:1.2.6}
+
+综合国内外研究现状，层状非均质储层水力裂缝扩展与压后应力演化研究仍存在以下问题：
+
+（1）层间应力差对缝高和裂缝穿层的控制作用在工程甜点评价中难以反映。现有评价以射孔深度处的岩石力学参数为主，较少考虑邻层应力遮挡，缺少以储层改造效果刻画工程甜点并与地质甜点相匹配的定量方法。
+
+（2）裂缝穿越应力跃变界面时的数值失效机理尚不清楚，缺少适用于二维非均质层状地层、能够同时保证计算稳定和体积守恒的平面三维裂缝求解方法，制约了沿井逐深度的改造效果评价。
+
+（3）层间应力差与井筒应力偏离角共同作用下多簇裂缝的三维形态缺少定量表征，其形成机理及微地震响应有待研究。
+
+（4）非平面裂缝壁面在储层压力衰竭过程中的应力路径，以及外围应力集中对裂缝闭合的作用尚不明确，导流能力评价中总闭合应力恒定假设的适用性有待检验。
+
+上述问题分别对应水力裂缝形态演化的两个阶段。前三个问题属于压裂阶段，层间应力差影响裂缝能否穿层、主要在何层发育以及形成何种形态；第四个问题属于开采阶段，储层压力衰竭使裂缝壁面有效法向应力增大，引起裂缝闭合和导流能力降低。压裂阶段形成的裂缝产状和开度分布是开采阶段裂缝闭合的初始条件，两个阶段由此相互衔接。
+
+\section{拟解决的关键科学问题}\label{sec:1.3}
+
+本文以储层改造形成的水力裂缝为核心，研究层状储层水力裂缝形态在压裂改造与油藏生产过程中如何演化。压裂阶段，层间应力差是控制裂缝形态的关键因素；开采阶段，储层压力衰竭是引起裂缝闭合和导流能力降低的主要原因。围绕这一核心问题，提出以下三个关键科学问题，其中前两个针对裂缝的形成，第三个针对裂缝的闭合。
+
+\subsection{层间应力差对裂缝穿层与改造效果的控制及双甜点匹配关系}\label{sec:1.3.1}
+
+层间应力差如何控制裂缝缝高与穿层行为，影响储层改造效果，进而决定工程甜点与地质甜点的匹配关系及不同类型储层的射孔深度优选？
+
+现有工程甜点评价主要依据射孔深度处的岩石力学参数，较少将邻层应力遮挡和层间应力差对裂缝扩展的影响直接纳入评价过程，由此确定的工程甜点反映射孔层自身的可压裂性，难以反映压裂后裂缝实际改造的层位和范围。当裂缝发生穿层时，射孔层位与改造层位不一致，工程甜点的位置和范围随之改变，直接将其与地质甜点叠合难以准确判断优质储层是否得到有效改造。
+
+解决这一问题，需要依次明确三方面关系。其一，层间应力差和邻层厚度如何控制裂缝的缝高、穿层方向和主要发育层位；其二，裂缝形态与支撑剂铺置如何决定有效支撑面积及其层位分布，并据此以储层改造效果刻画工程甜点；其三，工程甜点与反映分层供液能力的地质甜点在何种条件下重合或错位，如何据此划分匹配类型并优选不同类型储层的射孔深度。裂缝穿越应力跃变界面时的稳定求解，是沿井逐深度开展上述评价的数值基础。
+
+\subsection{层间应力差与井筒应力偏离角对多簇裂缝形态的控制机理}\label{sec:1.3.2}
+
+水平井偏离最小水平主应力方向时，层间应力差与井筒应力偏离角如何控制多簇裂缝的三维形态及其微地震响应？
+
+层间应力差约束裂缝垂向扩展，井筒应力偏离角改变近井起裂方向与远场扩展方向的几何关系，多簇裂缝间的诱导应力则引起局部应力重新分布。需要将离散的破裂信息转化为可定量描述的三维裂缝曲面，区分两种因素对缝高、水平展布和开度的直接影响与间接影响，并建立岩体破裂、裂缝面滑移与微地震事件之间的对应关系。
+
+\subsection{储层压力衰竭过程中裂缝壁面应力路径与导流能力演化机理}\label{sec:1.3.3}
+
+储层压力衰竭如何改变非平面裂缝壁面的应力路径，进而引起裂缝闭合和导流能力降低？
+
+孔隙压力降低使裂缝壁面有效法向应力增大，总法向应力变化则可能抵消部分闭合作用。需要在保留重构裂缝法向和开度分布的条件下，定量区分两者的贡献，明确储层外围应力集中对裂缝闭合的作用方向，并检验导流能力计算中总闭合应力恒定的假设。
+
+\section{主要研究内容}\label{sec:1.4}
+
+\subsection{层状非均质储层平面三维水力裂缝扩展的数值稳定性研究}\label{sec:1.4.1}
+
+建立纵向分层、层内应力横向变化的二维非均质地应力模型，采用平面三维模型耦合求解裂缝变形、缝内流动、滤失和前缘推进。统计失效尖端单元与层界面的空间关系，对比相同计算状态下失效尖端单元与正常尖端单元的流体补给能力，并通过改变高应力层的应力值分析层间应力差的影响，揭示裂缝穿层计算的数值失效机理。在此基础上，引入单向滤失约束、尖端单元最小开度约束和裂缝前缘暂缓推进算法，实现沿井各射孔位置裂缝扩展的稳定求解。采用均质地层径向裂缝解析解检验计算精度，并通过体积守恒检验以及网格尺寸、时间步长和计算域敏感性分析评价算法的稳定性。
+
+\subsection{基于水力压裂改造效果的工程甜点评价与射孔层位优选}\label{sec:1.4.2}
+
+以B106井长7段为研究对象，在统一的地质模型和施工参数下，沿井开展不同射孔深度的裂缝扩展与支撑剂运移模拟，分析层间应力差和层内应力非均质性对裂缝形态、主要发育层位及有效支撑面积的影响。以有效支撑面积表征基于改造效果的工程甜点，以标准裂缝条件下各层的单位面积供液量表征地质甜点，建立由有效支撑面积和支撑区平均供液能力构成的双甜点四象限评价图版，将射孔位置划分为双甜点、仅地质甜点、仅工程甜点和均未达标四种类型，优选不同类型储层的射孔深度。进一步考虑裂缝导流能力和沿缝压力损失，提出综合反映沿缝压降与分层供液能力的等效产能指标，即压降加权供液量\(P_{C}\)，并以压后产能数值模拟结果检验射孔位置的优选效果。
+
+\subsection{受限井场多簇压裂裂缝弯曲扩展行为与合成微地震响应研究}\label{sec:1.4.3}
+
+建立由目标层及上下邻层构成的三层地质力学模型，采用三维离散格子法模拟斜交水平井5簇压裂的裂缝扩展。设置6个井筒应力偏离角（\(0^{\circ}\)、\(15^{\circ}\)、\(30^{\circ}\)、\(45^{\circ}\)、\(60^{\circ}\)和\(75^{\circ}\)）和4个层间应力差（\(-5\)、0、5和10~MPa），共24组工况，分析层间应力差对裂缝垂向扩展的约束作用，以及井筒应力偏离角对裂缝偏转、簇间干扰和开度分布的影响。依据格子弹簧断裂释放的能量和已有裂缝面的剪切滑移量，分别计算微地震事件的能量与地震矩，提出合成微地震事件目录的构建与一致性检验方法，为与现场监测事件的空间、时间和震级对比提供依据。
+
+\subsection{非平面多簇裂缝曲面重构与形成机理研究}\label{sec:1.4.4}
+
+针对离散格子法输出的破裂点云，依次进行噪声剔除与裂缝簇划分、局部坐标拟合、边界约束三角剖分和开度映射，重构包含簇归属和逐点开度的三维裂缝曲面，并以点面距离、网格质量和参数敏感性评价重构精度。提取24组工况120条裂缝的缝高、面积、水平展布、开度和体积等几何参数，采用主成分分析和聚类方法划分典型裂缝形态，结合局部应力场和结构方程模型，分析层间应力差与井筒应力偏离角对裂缝形态的影响途径。
+
+\subsection{多簇裂缝储层开采诱导应力重分布与导流能力演化研究}\label{sec:1.4.5}
+
+将重构的非平面裂缝曲面作为内部界面嵌入三层储层四面体网格，建立三维嵌入式裂缝油藏孔隙弹性有限元模型，耦合求解基质变形、油水两相渗流、裂缝壁面接触和水力开度变化。模拟24组裂缝形态在365天开采过程中的孔隙压力扩散与应力重分布，逐面计算裂缝壁面的总法向应力、有效法向应力和有效闭合路径系数，揭示裂缝壁面应力路径的演化规律。选取6组代表工况，在相同孔隙压力条件下对比不同边界载荷作用下的裂缝壁面应力，分析储层外围应力集中对裂缝闭合的作用；以总法向应力恒定条件下的计算结果为对比基准，评价总法向应力变化对导流能力的影响，并分析压裂形成的初始开度与导流能力保持率的关系。
+
+\section{研究思路与技术路线}\label{sec:1.5}
+
+\subsection{研究思路}\label{sec:1.5.1}
+
+本文以水力裂缝形态的演化为主线，按压裂阶段的裂缝形成和开采阶段的裂缝闭合两部分开展研究，两部分通过裂缝几何与开度数据相互衔接。压裂阶段，首先采用平面三维模型研究单条裂缝在二维非均质层状地层中的穿层扩展，解决计算稳定性问题，在此基础上分析层间应力差对缝高和穿层的影响，以改造效果刻画工程甜点并与地质甜点匹配，优选射孔深度；其次，将平面裂缝拓展至斜交水平井的多簇非平面裂缝，采用三维离散格子法分析层间应力差与井筒应力偏离角的共同作用，通过曲面重构获得裂缝三维形态及其量化规律。开采阶段，将重构裂缝嵌入分层油藏孔隙弹性模型，研究储层压力衰竭引起的裂缝壁面应力路径演化、裂缝闭合与导流能力降低。
+
+储层改造效果由上述两个阶段共同决定。压裂阶段形成的裂缝形态和有效支撑范围决定初始改造效果，生产阶段的裂缝闭合和导流能力变化反映改造效果的保持程度。本文据此以有效支撑面积、支撑区平均供液能力和导流能力保持率为主要指标，形成考虑地质力学非均质性的层状储层改造效果评价方法。本文所称地质力学非均质性，主要指最小水平主应力的层间差异与层内横向变化，在储层压力衰竭分析中还包括储层与围岩弹性参数和渗透率的差异。
+
+各章之间具有明确的数据传递关系。第2章建立的稳定求解算法为第3章提供不同射孔深度的裂缝前缘、开度和分层接触面积；第3章得到的砂体与邻层应力差为第4章层间应力差的取值提供依据，其中负应力差对应水平段位于高应力砂体，正应力差对应水平段位于砂体间的低应力夹层；第4章的破裂点云经第5章重构为裂缝曲面，作为第6章的裂缝几何和初始开度；第6章得到的总法向应力变化规律用于检验第3章导流能力计算中总闭合应力恒定的假设。
+
+\subsection{主要物理量定义}\label{sec:1.5.2}
+
+全文应力以压缩为正。层间应力差定义为
+
+\ThesisEquation{eq:ch01-1}{%
+  \Delta S = \sigma_{h0,\mathrm{barrier}}-\sigma_{h0,\mathrm{reservoir}}
+}
+
+式中，\(\sigma_{h0,\mathrm{barrier}}\)和\(\sigma_{h0,\mathrm{reservoir}}\)分别为相邻层和目标层的初始最小水平主应力。\(\Delta S\)为正表示相邻层应力高于目标层，为负表示目标层应力较高。同一地层内的水平主应力差记为\(\sigma_H-\sigma_h\)，与层间应力差含义不同。井筒应力偏离角（WSDA）为水平段井筒轴向与初始最小水平主应力方向在水平面内所夹的锐角，区别于钻井工程中以地理正北为基准的井筒方位角。
+
+裂缝壁面指裂缝两侧岩石与缝内流体的接触面，数值模型中以三角形裂缝面单元离散。裂缝面单元\(f\)的有效法向应力定义为
+
+\ThesisEquation{eq:ch01-2}{%
+  \sigma'_{n,f}=\sigma_{n,f}-\alpha_f p_f
+}
+
+式中，\(\sigma_{n,f}\)为总法向应力，\(p_f\)为裂缝流体压力，\(\alpha_f\)为裂缝面有效应力系数。文中各增量均为当前值与初始值之差，裂缝流体压力增量为\(\Delta p_f=p_f-p_{f,0}\)，开采过程中取负值；裂缝面压降定义为\(D_{p,f}=-\Delta p_f=p_{f,0}-p_f\)。总法向应力增量和有效法向应力增量分别记为\(\Delta\sigma_{n,f}\)和\(\Delta\sigma'_{n,f}\)，总法向应力路径系数与有效闭合路径系数分别定义为
+
+\ThesisEquation{eq:ch01-3}{%
+  \gamma_{n,f}=\frac{\Delta\sigma_{n,f}}{\Delta p_f},\qquad \kappa_{n,f}=\frac{\Delta\sigma'_{n,f}}{D_{p,f}}=\alpha_f-\gamma_{n,f}
+}
+
+\Needspace{4\baselineskip}
+有效闭合路径系数表示单位压降引起的有效法向应力增量。\(\kappa_{n,f}<\alpha_f\)时，总法向应力降低抵消了部分孔隙压力下降引起的闭合作用；\(\kappa_{n,f}=\alpha_f\)时，总法向应力保持不变，对应常规导流能力计算采用的假设。
+
+本文所称三维嵌入式裂缝油藏孔隙弹性有限元法，是指将重构的裂缝曲面作为内部界面嵌入三维四面体网格，裂缝三角面与相邻四面体的公共面重合，并在裂缝两侧设置独立位移自由度的数值方法，与裂缝和基质网格相互独立的嵌入式离散裂缝模型（EDFM）不同。力学平衡方程采用有限元法离散，油水两相渗流方程采用满足局部质量守恒的有限体积格式离散。裂缝面流体压力取两侧基质单元压力的平均值，裂缝开度变化通过更新跨裂缝面的传导系数影响渗流计算。该方法侧重裂缝壁面的力学响应，未单独建立沿裂缝面的切向渗流方程。
+
+\subsection{技术路线与论文结构}\label{sec:1.5.3}
+
+本文技术路线如图\ref{fig:ch01-6}所示。图中自上而下依次为研究挑战、核心问题、科学问题、研究内容和创新成果，最终形成考虑地质力学非均质性的层状储层改造效果评价方法；三列分别对应三个科学问题，实线箭头表示研究推进与数据传递，虚线箭头表示规律衔接与假设检验。
+
+按照地质工程一体化的研究思路，图\ref{fig:ch01-7}进一步给出了各章的研究对象、计算方法与数据传递关系。目标层位优选部分沿直井剖面逐深度模拟裂缝扩展，根据有效支撑面积与支撑区平均供液能力的匹配关系确定目标层位和射孔深度，对应第2、3章。
+
+水平井段分析部分由直井剖面转向水平井段，水平段钻遇层位的变化决定层间应力差的取值，受限井场扇形布井决定井筒应力偏离角的取值，为第4章的工况设计提供依据。多簇裂缝表征部分模拟两种因素共同作用下的多簇裂缝弯曲扩展，并通过合成微地震计算与曲面重构表征裂缝的三维形态，对应第4、5章。
+
+导流能力评价部分将重构的裂缝曲面与开度嵌入分层油藏模型，分析储层压力衰竭引起的应力重分布、裂缝壁面应力路径与导流能力演化，对应第6章。
+
+\begin{figure}[H]
+  \centering
+  \vspace*{9pt}
+  \includegraphics[width=1.000\linewidth,height=0.690\textheight,keepaspectratio]{figures/ch01/fig1-06.png}
+  \captionsetup{justification=centering}
+  \caption[技术路线图]{技术路线图}\label{fig:ch01-6}
+\end{figure}
+
+全文共7章。第1章为绪论，介绍研究背景与意义、国内外研究现状、关键科学问题、研究内容和技术路线。第2章研究层状非均质储层平面三维水力裂缝扩展的数值稳定性。第3章开展基于水力压裂改造效果的工程甜点评价与射孔层位优选。第4章研究受限井场多簇压裂裂缝弯曲扩展行为与合成微地震响应。第5章开展非平面多簇裂缝曲面重构，分析裂缝形成机理。第6章比较不同井筒方位角下非平面裂缝的衰竭响应与有效法向应力演化，分析应力路径对局部导流能力的影响。第7章总结主要结论与创新成果，并对后续研究进行展望。
+
+\begin{figure}[p]
+  \centering
+  \includegraphics[width=1.000\linewidth,height=0.800\textheight,keepaspectratio]{figures/ch01/fig1-07.png}
+  \caption[非常规油气藏地质工程一体化研究技术流程图]{非常规油气藏地质工程一体化研究技术流程图。（a）、（d）中岩性依据第3章B106井长7段分层数据绘制，Ⅰ～Ⅲ类砂岩和泥岩依次对应第3章划分的Ⅰ～Ⅳ类储层，缺测段为长7\(_{3}\)底部孔隙度缺测层段；（b）为平面三维模型计算的裂缝形态；（d）中井轨迹及（f）、（h）为示意图；（e）据张云逸\cite{ZhangYeYanYouShuiPingJingChuanCengYaLieXianDaoXingShiYanYiEErDuoSiPenDiQingChengYouTianHuaH100PingTaiWeiLi2023}修改；（g）、（i）中颜色表示裂缝开度；（k）为层间应力差0~MPa工况开采第365~d的结果，色标为非线性刻度，负值表示应力降低；（l）中实线和阴影分别为24组工况的平均值和取值范围，横轴为对数刻度，标注时刻为2、30和365~d}\label{fig:ch01-7}
+\end{figure}
+\FloatBarrier
+\section{论文的主要创新成果}\label{sec:1.6}
+
+{\heiti （1）提出了适用于二维非均质层状地层的平面三维水力裂缝稳定求解算法，建立了基于压裂改造效果的双甜点评价方法。}\nopagebreak[3]
+
+在方法上，针对裂缝进入高应力层后近尖端开度减小、流体补给能力随开度的三次方下降而引起的数值失效，提出了单向滤失约束、基于充液比的尖端单元最小开度约束和裂缝前缘暂缓推进相结合的求解算法。该算法无需修改尖端渐近解，即可在满足体积守恒的条件下连续求解裂缝穿越多个应力跃变界面的扩展过程。在此基础上，以有效支撑面积表征工程甜点，以支撑区平均供液能力表征地质甜点，建立了双甜点四象限评价图版，将层间应力差对缝高和穿层的控制作用纳入射孔层位优选。
+
+在认识上，煤系地层剖面的计算表明，36个可定位数值失效的射孔位置中，33个的失效单元更靠近层界面，数值失效与层间应力跃变密切相关。采用所提算法，B106井134个射孔位置全部完成120秒的裂缝扩展计算，累计体积相对误差不超过\(3.65\times10^{-8}\)，0.4~m网格下均质地层径向裂缝半径误差小于2\%。在砂质层高应力、泥质层低应力条件下，53个位于Ⅰ、Ⅱ类储层的射孔位置，其裂缝主体均位于Ⅰ、Ⅱ类储层以外，裂缝主体所在层的最小水平主应力平均比射孔层低约5~MPa，有效支撑面积中Ⅰ、Ⅱ类储层所占比例的中位数仅约13\%，说明仅依据射孔深度处的岩石力学参数难以反映薄互层储层的实际改造效果。
+
+\medskip
+{\heiti （2）建立了多簇非平面裂缝的合成微地震计算与三维曲面重构方法，揭示了层间应力差与井筒应力偏离角对裂缝形态的控制规律。}\nopagebreak[3]
+
+在方法上，基于离散格子法中弹簧断裂和已有裂缝面剪切滑移两类震源机制，给出了合成微地震事件能量和地震矩的计算方法，建立了事件目录的构建与一致性检验流程。提出了由离散破裂点云重构三维裂缝曲面的方法，通过噪声剔除、裂缝簇划分、局部坐标拟合、边界约束三角剖分和开度映射，获得保留簇归属、凹形边界和逐点开度的连续裂缝曲面，平均点面距离为0.026～0.051~m，破裂点保留率不低于98.2\%。
+
+\Needspace{10\baselineskip}
+对24组工况下120条裂缝的分析表明，层间应力差主要控制裂缝的垂向扩展，由\(-5\)~MPa增至10~MPa时，平均缝高由45.7~m降至29.2~m，降幅约36\%。井筒应力偏离角主要控制裂缝的水平展布，偏离角增大使裂缝沿最小水平主应力方向的展布增大、沿最大水平主应力方向的延伸减小；偏离角为\(45^{\circ}\)时，部分簇间的高应力区相互连通。在层间应力差为5和10~MPa条件下，平均开度较\(30^{\circ}\)和\(60^{\circ}\)工况低约40\%～50\%。部分工况的注入排量与时长不同，现有比较尚不能分离井筒方位和注入制度对开度的影响。根据裂缝的偏转和穿层特征，将重构裂缝划分为纵向平面型、偏转受限型和偏转穿层型三类，并给出各类形态在层间应力差与井筒应力偏离角参数空间中的分布范围。
+
+\medskip
+{\heiti （3）建立了重构裂缝嵌入的三维油藏孔隙弹性有限元模型，揭示了储层压力衰竭过程中裂缝壁面应力路径的演化规律。}\nopagebreak[3]
+
+在方法上，将裂缝扩展模拟重构的多簇非平面裂缝三角曲面作为内部界面嵌入分层油藏四面体网格，保留各裂缝面单元的法向、初始开度和簇归属，实现了基质孔隙弹性变形、油水两相渗流、裂缝面接触和水力开度变化的耦合求解。与采用局部网格加密的商业油藏模拟器相比，该模型无需将弯曲裂缝简化为规则平面缝，也无需预先给定裂缝壁面的总闭合应力；与裂缝和基质网格相互独立的嵌入式离散裂缝模型相比，裂缝面与网格面重合，可逐面获取裂缝壁面应力路径；与通用有限元软件相比，建立了由裂缝扩展模拟结果到油藏模型的几何、开度和簇归属传递方法。
+
+在认识上，裂缝壁面应力路径表现为初期快速闭合、后期缓慢缓解两个阶段。开采初期缝内压力迅速降低而总法向应力变化较小，第2天有效法向应力增量已达8.9～9.1~MPa；此后压降范围向储层内部扩展，总法向应力逐渐降低，至第365天有效法向应力增量回落至7.0～7.5~MPa，面积加权有效闭合路径系数由0.90～0.92降至0.70～0.75，末期有效法向应力增量较总闭合应力恒定假设降低约25\%～30\%。相同孔隙压力条件下不同边界载荷的对比表明，储层外围应力变化在平均意义上减缓了裂缝闭合。导流能力保持率总体随压裂形成的初始开度减小而降低，说明压裂阶段形成的裂缝形态影响其在开采阶段的导流能力保持。
